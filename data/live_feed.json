@@ -1,20 +1,20 @@
 {
   "meta": {
-    "scan_completed_at": "2026-11-28T14:45:06Z",
-    "feed_published_at": "2026-11-28T14:45:06Z",
+    "scan_completed_at": "2026-11-28T21:57:20Z",
+    "feed_published_at": "2026-11-28T21:57:20Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
     "total_active": 1,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (29 إعلان)",
-        "count": 29
+        "label": "نجح (38 إعلان)",
+        "count": 38
       },
       "indeed_google": {
         "state": "OK",
-        "label": "نجح (14 إعلان)",
-        "count": 14
+        "label": "نجح (13 إعلان)",
+        "count": 13
       },
       "hiring_posts": {
         "state": "FAILED",
@@ -63,8 +63,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-11-28",
-        "discovered_at": "2026-11-28T14:44:43Z",
-        "last_verified": "2026-11-28T14:44:43Z",
+        "discovered_at": "2026-11-28T21:56:59Z",
+        "last_verified": "2026-11-28T21:56:59Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -95,42 +95,11 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-11-28T14:44:43Z"
+      "discovered_at": "2026-11-28T21:56:59Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-11-25T16:01:18Z",
-      "published_at": "2026-11-25T16:01:18Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 12
-    },
     {
       "completed_at": "2026-11-25T22:10:24Z",
       "published_at": "2026-11-25T22:10:24Z",
@@ -444,6 +413,37 @@
     {
       "completed_at": "2026-11-28T14:45:06Z",
       "published_at": "2026-11-28T14:45:06Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 1
+    },
+    {
+      "completed_at": "2026-11-28T21:57:20Z",
+      "published_at": "2026-11-28T21:57:20Z",
       "queries_executed": [
         "Junior Reporting Analyst",
         "Reporting Analyst",
