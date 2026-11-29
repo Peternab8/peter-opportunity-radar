@@ -1,20 +1,20 @@
 {
   "meta": {
-    "scan_completed_at": "2026-11-29T11:14:14Z",
-    "feed_published_at": "2026-11-29T11:14:14Z",
+    "scan_completed_at": "2026-11-29T19:42:11Z",
+    "feed_published_at": "2026-11-29T19:42:11Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 3,
+    "total_active": 7,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (42 إعلان)",
-        "count": 42
+        "label": "نجح (29 إعلان)",
+        "count": 29
       },
       "indeed_google": {
         "state": "OK",
-        "label": "نجح (14 إعلان)",
-        "count": 14
+        "label": "نجح (12 إعلان)",
+        "count": 12
       },
       "hiring_posts": {
         "state": "FAILED",
@@ -44,27 +44,27 @@
     }
   },
   "jobs": {
-    "3a5a51eca39fd77b": {
-      "id": "3a5a51eca39fd77b",
-      "family_id": "2c830b5e3759",
+    "8d84339315fcf9ac": {
+      "id": "8d84339315fcf9ac",
+      "family_id": "3b679e125b3c",
       "probable_duplicate_of": null,
-      "company": "DataSoft",
-      "title": "ERP Next Implementer",
+      "company": "Alstom",
+      "title": "Data Analyst",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/erp-next-implementer-at-datasoft-4496067587"
+        "https://eg.linkedin.com/jobs/view/data-analyst-at-alstom-4494297025"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/erp-next-implementer-at-datasoft-4496067587",
-      "location": "Qesm 1st 6 October, Al Jizah, Egypt",
+      "primary_url": "https://eg.linkedin.com/jobs/view/data-analyst-at-alstom-4494297025",
+      "location": "Cairo, Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-11-29",
-        "discovered_at": "2026-11-29T11:13:57Z",
-        "last_verified": "2026-11-29T11:13:57Z",
+        "discovered_at": "2026-11-29T19:41:48Z",
+        "last_verified": "2026-11-29T19:41:48Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -73,20 +73,20 @@
         "egypt_status": "CONFIRMED"
       },
       "fit": {
-        "score": 37,
+        "score": 38,
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "ERP Next Implementer (Qesm 1st 6 October, Al Jizah, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "reason_first": "Data Analyst (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
         "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Junior Systems Analyst",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+            "quote": "Junior SFE Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
           }
         ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
       },
       "commute": {
         "score": null,
@@ -95,29 +95,29 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-11-29T11:13:57Z"
+      "discovered_at": "2026-11-29T19:41:48Z"
     },
-    "57f0f0edc41292e6": {
-      "id": "57f0f0edc41292e6",
-      "family_id": "4f2c891dc7f8",
+    "64fd5b9a06a97cb0": {
+      "id": "64fd5b9a06a97cb0",
+      "family_id": "4b5a56a3b0ec",
       "probable_duplicate_of": null,
-      "company": "Orion Digital Solutions",
-      "title": "Integration Consultant (OMP)",
+      "company": "EGBANK",
+      "title": "Assistant Analyst - Credit School Program",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/integration-consultant-omp-at-orion-digital-solutions-4496068585"
+        "https://eg.linkedin.com/jobs/view/assistant-analyst-credit-school-program-at-egbank-4495606790"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/integration-consultant-omp-at-orion-digital-solutions-4496068585",
-      "location": "Heliopolis, Cairo, Egypt",
+      "primary_url": "https://eg.linkedin.com/jobs/view/assistant-analyst-credit-school-program-at-egbank-4495606790",
+      "location": "New Cairo, Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-11-29",
-        "discovered_at": "2026-11-29T11:13:57Z",
-        "last_verified": "2026-11-29T11:13:57Z",
+        "discovered_at": "2026-11-29T19:41:48Z",
+        "last_verified": "2026-11-29T19:41:48Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -126,51 +126,104 @@
         "egypt_status": "CONFIRMED"
       },
       "fit": {
-        "score": 37,
+        "score": 38,
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "Integration Consultant (OMP) (Heliopolis, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "reason_first": "Assistant Analyst - Credit School Program (New Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
         "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Junior Systems Analyst",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+            "quote": "Junior SFE Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
           }
         ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
       },
       "commute": {
-        "score": 80,
-        "one_way_min": 45,
+        "score": 52,
+        "one_way_min": 78,
         "days_per_week": null,
         "status": "ESTIMATED",
-        "summary": "تقدير: مصر الجديدة · حوالي ٤٥ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
+        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
       },
-      "discovered_at": "2026-11-29T11:13:57Z"
+      "discovered_at": "2026-11-29T19:41:48Z"
     },
-    "dfb7f13084f22dfb": {
-      "id": "dfb7f13084f22dfb",
-      "family_id": "1c1d3d5607ca",
+    "4666cb5c9c2bd0b2": {
+      "id": "4666cb5c9c2bd0b2",
+      "family_id": "e9b7b3942d20",
       "probable_duplicate_of": null,
-      "company": "Marketeers Research",
-      "title": "Junior AI/ML Engineer – Applied AI & Intelligent Systems",
+      "company": "The HR Game",
+      "title": "HR Payroll& Personnel (Odoo)",
       "sources": [
-        "Indeed Egypt"
+        "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.indeed.com/viewjob?jk=13a5c28e796ae42c"
+        "https://eg.linkedin.com/jobs/view/hr-payroll-personnel-odoo-at-the-hr-game-4496069912"
       ],
-      "primary_url": "https://eg.indeed.com/viewjob?jk=13a5c28e796ae42c",
-      "location": "مدينة نصر, C, Egypt",
+      "primary_url": "https://eg.linkedin.com/jobs/view/hr-payroll-personnel-odoo-at-the-hr-game-4496069912",
+      "location": "Nasr City, Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-11-29",
-        "discovered_at": "2026-11-29T11:13:57Z",
-        "last_verified": "2026-11-29T11:13:57Z",
+        "discovered_at": "2026-11-29T19:41:48Z",
+        "last_verified": "2026-11-29T19:41:48Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "HR Payroll& Personnel (Odoo) (Nasr City, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Junior SFE Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": 80,
+        "one_way_min": 52,
+        "days_per_week": null,
+        "status": "ESTIMATED",
+        "summary": "تقدير: مدينة نصر · حوالي ٥٢ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
+      },
+      "discovered_at": "2026-11-29T19:41:48Z"
+    },
+    "5367c1d612cbd296": {
+      "id": "5367c1d612cbd296",
+      "family_id": "02cc5a4ac902",
+      "probable_duplicate_of": null,
+      "company": "Ahram Security Group",
+      "title": "Junior Oracle Developer",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/junior-oracle-developer-at-ahram-security-group-4494292022"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/junior-oracle-developer-at-ahram-security-group-4494292022",
+      "location": "10th of Ramadan, Sharkia, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-11-29",
+        "discovered_at": "2026-11-29T19:41:48Z",
+        "last_verified": "2026-11-29T19:41:48Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -195,42 +248,152 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-11-29T11:13:57Z"
+      "discovered_at": "2026-11-29T19:41:48Z"
+    },
+    "52e93c416711af4f": {
+      "id": "52e93c416711af4f",
+      "family_id": "656ce96fac35",
+      "probable_duplicate_of": null,
+      "company": "The American University in Cairo",
+      "title": "Junior Analyst, AI-Assisted Reporting - Office of Innovative Learning Experiences",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/junior-analyst-ai-assisted-reporting-office-of-innovative-learning-experiences-at-the-american-university-in-cairo-4495602646"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/junior-analyst-ai-assisted-reporting-office-of-innovative-learning-experiences-at-the-american-university-in-cairo-4495602646",
+      "location": "Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-11-29",
+        "discovered_at": "2026-11-29T19:41:48Z",
+        "last_verified": "2026-11-29T19:41:48Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-11-29T19:41:48Z"
+    },
+    "598e9bb18abe71ad": {
+      "id": "598e9bb18abe71ad",
+      "family_id": "d3b3b5b0c885",
+      "probable_duplicate_of": null,
+      "company": "NOK Human Capital",
+      "title": "AI & Analytics Engineer – Business Automation",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/ai-analytics-engineer-%E2%80%93-business-automation-at-nok-human-capital-4496083357"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/ai-analytics-engineer-%E2%80%93-business-automation-at-nok-human-capital-4496083357",
+      "location": "New Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-11-29",
+        "discovered_at": "2026-11-29T19:41:48Z",
+        "last_verified": "2026-11-29T19:41:48Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": 52,
+        "one_way_min": 78,
+        "days_per_week": null,
+        "status": "ESTIMATED",
+        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
+      },
+      "discovered_at": "2026-11-29T19:41:48Z"
+    },
+    "dfb7f13084f22dfb": {
+      "id": "dfb7f13084f22dfb",
+      "family_id": "1c1d3d5607ca",
+      "probable_duplicate_of": null,
+      "company": "Marketeers Research",
+      "title": "Junior AI/ML Engineer – Applied AI & Intelligent Systems",
+      "sources": [
+        "Indeed Egypt"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.indeed.com/viewjob?jk=13a5c28e796ae42c"
+      ],
+      "primary_url": "https://eg.indeed.com/viewjob?jk=13a5c28e796ae42c",
+      "location": "مدينة نصر, C, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-11-29",
+        "discovered_at": "2026-11-29T19:41:48Z",
+        "last_verified": "2026-11-29T19:41:48Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-11-29T19:41:48Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-11-26T07:59:51Z",
-      "published_at": "2026-11-26T07:59:51Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 13
-    },
     {
       "completed_at": "2026-11-26T14:37:19Z",
       "published_at": "2026-11-26T14:37:19Z",
@@ -571,6 +734,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 3
+    },
+    {
+      "completed_at": "2026-11-29T19:42:11Z",
+      "published_at": "2026-11-29T19:42:11Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 7
     }
   ]
 }
