@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-11-30T01:42:55Z",
-    "feed_published_at": "2026-11-30T01:42:55Z",
+    "scan_completed_at": "2026-11-30T10:47:41Z",
+    "feed_published_at": "2026-11-30T10:47:41Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 0,
+    "total_active": 5,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (34 إعلان)",
-        "count": 34
+        "label": "نجح (55 إعلان)",
+        "count": 55
       },
       "indeed_google": {
         "state": "OK",
@@ -43,40 +43,257 @@
       }
     }
   },
-  "jobs": {},
+  "jobs": {
+    "d9aebf796c8dc461": {
+      "id": "d9aebf796c8dc461",
+      "family_id": "4c83a2c9ffae",
+      "probable_duplicate_of": null,
+      "company": "HiredBuddy",
+      "title": "Data Analyst",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/data-analyst-at-hiredbuddy-4495694087"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/data-analyst-at-hiredbuddy-4495694087",
+      "location": "Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-11-30",
+        "discovered_at": "2026-11-30T10:47:13Z",
+        "last_verified": "2026-11-30T10:47:13Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 39,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Data Analyst (Cairo, Egypt) · SQL & قواعد البيانات العلائقية",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "SQL Analyst",
+            "cv": "تصميم قاعدة بيانات 6+ كيانات (ERD) في مشروع NTI + تحليل 5,000 معاملة دفع رقمي بـ SQL"
+          }
+        ],
+        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-11-30T10:47:13Z"
+    },
+    "52630d70751f4bdc": {
+      "id": "52630d70751f4bdc",
+      "family_id": "9f95bf92d40c",
+      "probable_duplicate_of": null,
+      "company": "Schneider Electric",
+      "title": "Customer Satisfaction and Quality Coordinator",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/customer-satisfaction-and-quality-coordinator-at-schneider-electric-4494519558"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/customer-satisfaction-and-quality-coordinator-at-schneider-electric-4494519558",
+      "location": "Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-11-30",
+        "discovered_at": "2026-11-30T10:47:13Z",
+        "last_verified": "2026-11-30T10:47:13Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 37,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Customer Satisfaction and Quality Coordinator (Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Junior Business Analyst",
+            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+          }
+        ],
+        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-11-30T10:47:13Z"
+    },
+    "7916e6585ec94c29": {
+      "id": "7916e6585ec94c29",
+      "family_id": "d3ea05362a2f",
+      "probable_duplicate_of": null,
+      "company": "EFG Holding",
+      "title": "Associate, Operational Risk",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/associate-operational-risk-at-efg-holding-4496325611"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/associate-operational-risk-at-efg-holding-4496325611",
+      "location": "Giza, Al Jizah, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-11-30",
+        "discovered_at": "2026-11-30T10:47:13Z",
+        "last_verified": "2026-11-30T10:47:13Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": 80,
+        "one_way_min": 38,
+        "days_per_week": null,
+        "status": "ESTIMATED",
+        "summary": "تقدير: الجيزة · حوالي ٣٨ دقيقة من شبرا (مترو خط ٢ مباشر) · أيام المكتب محتاجة تأكيد"
+      },
+      "discovered_at": "2026-11-30T10:47:13Z"
+    },
+    "8837d97d1709ecec": {
+      "id": "8837d97d1709ecec",
+      "family_id": "38cb03530531",
+      "probable_duplicate_of": null,
+      "company": "El Ezaby Pharmacy",
+      "title": "FP&A Section Head",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/fp-a-section-head-at-el-ezaby-pharmacy-4496335286"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/fp-a-section-head-at-el-ezaby-pharmacy-4496335286",
+      "location": "Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-11-30",
+        "discovered_at": "2026-11-30T10:47:13Z",
+        "last_verified": "2026-11-30T10:47:13Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-11-30T10:47:13Z"
+    },
+    "4889bb4ece1cf39c": {
+      "id": "4889bb4ece1cf39c",
+      "family_id": "6aa5a202067e",
+      "probable_duplicate_of": null,
+      "company": "United Nations Volunteers",
+      "title": "Monitoring and Data Specialist",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/monitoring-and-data-specialist-at-united-nations-volunteers-4495900956"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/monitoring-and-data-specialist-at-united-nations-volunteers-4495900956",
+      "location": "Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-11-30",
+        "discovered_at": "2026-11-30T10:47:13Z",
+        "last_verified": "2026-11-30T10:47:13Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-11-30T10:47:13Z"
+    }
+  },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-11-26T23:26:15Z",
-      "published_at": "2026-11-26T23:26:15Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 36
-    },
     {
       "completed_at": "2026-11-27T05:02:19Z",
       "published_at": "2026-11-27T05:02:19Z",
@@ -417,6 +634,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 0
+    },
+    {
+      "completed_at": "2026-11-30T10:47:41Z",
+      "published_at": "2026-11-30T10:47:41Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 5
     }
   ]
 }
