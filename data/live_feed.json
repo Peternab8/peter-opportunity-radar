@@ -1,25 +1,25 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-01T12:59:57Z",
-    "feed_published_at": "2026-12-01T12:59:57Z",
+    "scan_completed_at": "2026-12-02T11:38:14Z",
+    "feed_published_at": "2026-12-02T11:38:14Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 7,
+    "total_active": 2,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (45 إعلان)",
-        "count": 45
+        "label": "نجح (37 إعلان)",
+        "count": 37
       },
       "indeed_google": {
         "state": "OK",
-        "label": "نجح (12 إعلان)",
-        "count": 12
+        "label": "نجح (13 إعلان)",
+        "count": 13
       },
       "hiring_posts": {
-        "state": "FAILED",
-        "label": "تعذّر الوصول للبوستات",
-        "count": 0
+        "state": "OK",
+        "label": "نجح (2 بوست)",
+        "count": 2
       },
       "egypt_companies": {
         "state": "OK_ZERO",
@@ -44,30 +44,30 @@
     }
   },
   "jobs": {
-    "45621e4628fd1e9e": {
-      "id": "45621e4628fd1e9e",
-      "family_id": "394da69cd6f2",
+    "445eee7a05c82691": {
+      "id": "445eee7a05c82691",
+      "family_id": "ed11f2d9649a",
       "probable_duplicate_of": null,
-      "company": "PepsiCo",
-      "title": "Sales Operations Analyst",
+      "company": "بوست توظيف (بحث مباشر)",
+      "title": "Dell Keyboard : تسوق اونلاين بأفضل الاسعار في مصر- سوق.كوم الان اصبحت ...",
       "sources": [
-        "LinkedIn Jobs"
+        "بوستات التوظيف"
       ],
-      "source_category": "job_board",
+      "source_category": "hiring_posts",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/sales-operations-analyst-at-pepsico-4487196096"
+        "https://www.amazon.eg/dell-keyboard/s?k=dell+keyboard"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/sales-operations-analyst-at-pepsico-4487196096",
-      "location": "New Cairo, Cairo, Egypt",
+      "primary_url": "https://www.amazon.eg/dell-keyboard/s?k=dell+keyboard",
+      "location": "مصر",
       "work_mode": null,
       "is_training": false,
       "receipt": {
-        "first_published": "2026-12-01",
-        "discovered_at": "2026-12-01T12:59:37Z",
-        "last_verified": "2026-12-01T12:59:37Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
+        "first_published": null,
+        "discovered_at": "2026-12-02T11:37:55Z",
+        "last_verified": "2026-12-02T11:37:55Z",
+        "apply_state": "NEEDS_VERIFICATION",
+        "apply_state_ar": "محتاج تحقق",
+        "action_label": "افتح الرابط",
         "is_company_page": false,
         "egypt_eligibility": "مؤكد: داخل مصر",
         "egypt_status": "CONFIRMED"
@@ -77,169 +77,69 @@
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "Sales Operations Analyst (New Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "reason_first": "Dell Keyboard : تسوق اونلاين بأفضل الاسعار في مصر- سوق.كوم الان اصبحت ... (مصر) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
         "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Sales Operations Analyst.",
+            "quote": "site:linkedin.com/posts (\"hiring\" OR \"we are hiring\" OR \"send your cv\" OR \"send cv\" OR \"dm me\") (\"data analyst\" OR \"bi analyst\" OR \"business intelligence\" OR \"r",
             "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
           }
         ],
         "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
       },
       "commute": {
-        "score": 52,
-        "one_way_min": 78,
+        "score": null,
+        "one_way_min": null,
         "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-01T12:59:37Z"
+      "discovered_at": "2026-12-02T11:37:55Z"
     },
-    "fd9e5351e86d6d30": {
-      "id": "fd9e5351e86d6d30",
-      "family_id": "0a300b42fa14",
+    "9d83baefa17f3915": {
+      "id": "9d83baefa17f3915",
+      "family_id": "87a0fb06f4fe",
       "probable_duplicate_of": null,
-      "company": "Technosat Company for Communications and Information Technology",
-      "title": "Microsoft Dynamics 365 Consultant",
+      "company": "بوست توظيف (بحث مباشر)",
+      "title": "كيبورد كمبيوتر : تسوق اونلاين بأفضل الاسعار في مصر- سوق.كوم الان اصبحت ...",
       "sources": [
-        "LinkedIn Jobs"
+        "بوستات التوظيف"
       ],
-      "source_category": "job_board",
+      "source_category": "hiring_posts",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/microsoft-dynamics-365-consultant-at-technosat-company-for-communications-and-information-technology-4494839307"
+        "https://www.amazon.eg/%D9%83%D9%8A%D8%A8%D9%88%D8%B1%D8%AF-%D9%83%D9%85%D8%A8%D9%8A%D9%88%D8%AA%D8%B1/s?k=%D9%83%D9%8A%D8%A8%D9%88%D8%B1%D8%AF+%D9%83%D9%85%D8%A8%D9%8A%D9%88%D8%AA%D8%B1"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/microsoft-dynamics-365-consultant-at-technosat-company-for-communications-and-information-technology-4494839307",
-      "location": "New Cairo, Cairo, Egypt",
+      "primary_url": "https://www.amazon.eg/%D9%83%D9%8A%D8%A8%D9%88%D8%B1%D8%AF-%D9%83%D9%85%D8%A8%D9%8A%D9%88%D8%AA%D8%B1/s?k=%D9%83%D9%8A%D8%A8%D9%88%D8%B1%D8%AF+%D9%83%D9%85%D8%A8%D9%8A%D9%88%D8%AA%D8%B1",
+      "location": "مصر",
       "work_mode": null,
       "is_training": false,
       "receipt": {
-        "first_published": "2026-12-01",
-        "discovered_at": "2026-12-01T12:59:37Z",
-        "last_verified": "2026-12-01T12:59:37Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
+        "first_published": null,
+        "discovered_at": "2026-12-02T11:37:55Z",
+        "last_verified": "2026-12-02T11:37:55Z",
+        "apply_state": "NEEDS_VERIFICATION",
+        "apply_state_ar": "محتاج تحقق",
+        "action_label": "افتح الرابط",
         "is_company_page": false,
         "egypt_eligibility": "مؤكد: داخل مصر",
         "egypt_status": "CONFIRMED"
       },
       "fit": {
-        "score": 37,
+        "score": 38,
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "Microsoft Dynamics 365 Consultant (New Cairo, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "reason_first": "كيبورد كمبيوتر : تسوق اونلاين بأفضل الاسعار في مصر- سوق.كوم الان اصبحت ... (مصر) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
         "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Systems Analyst",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+            "quote": "site:linkedin.com/posts (\"hiring\" OR \"we are hiring\" OR \"send your cv\" OR \"send cv\" OR \"dm me\") (\"data analyst\" OR \"bi analyst\" OR \"business intelligence\" OR \"r",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
           }
         ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
-      },
-      "commute": {
-        "score": 52,
-        "one_way_min": 78,
-        "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
-      },
-      "discovered_at": "2026-12-01T12:59:37Z"
-    },
-    "591f1c604cb78c60": {
-      "id": "591f1c604cb78c60",
-      "family_id": "0fd8f57b1854",
-      "probable_duplicate_of": null,
-      "company": "LEONI EGYPT",
-      "title": "HRBP Trainee (Full-time annual contract)",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/hrbp-trainee-full-time-annual-contract-at-leoni-egypt-4496299901"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/hrbp-trainee-full-time-annual-contract-at-leoni-egypt-4496299901",
-      "location": "Nasr City, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": true,
-      "receipt": {
-        "first_published": "2026-12-01",
-        "discovered_at": "2026-12-01T12:59:37Z",
-        "last_verified": "2026-12-01T12:59:37Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 35,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "HRBP Trainee (Full-time annual contract) (Nasr City, Cairo, Egypt) · مهام تقارير وتحليل",
-        "caveat_first": "يقبل حديثي التخرج صراحة",
-        "evidence_pairs": [
-          {
-            "tag": "قبول فريش",
-            "quote": "HRBP Trainee (Full-time annual contract).",
-            "cv": "خريج حديث مع 3+ مشاريع تحليل بيانات وتدريبات CIB وبنك القاهرة والبنك المركزي"
-          }
-        ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
-      },
-      "commute": {
-        "score": 80,
-        "one_way_min": 52,
-        "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: مدينة نصر · حوالي ٥٢ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
-      },
-      "discovered_at": "2026-12-01T12:59:37Z"
-    },
-    "00e2f4a54bdd6a32": {
-      "id": "00e2f4a54bdd6a32",
-      "family_id": "4e1aab5103f4",
-      "probable_duplicate_of": null,
-      "company": "PwC Egypt Technology and Innovation Centre (ETIC)",
-      "title": "ETIC, SAP - SAC Consultant - Associate",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/etic-sap-sac-consultant-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4487149679"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/etic-sap-sac-consultant-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4487149679",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-01",
-        "discovered_at": "2026-12-01T12:59:37Z",
-        "last_verified": "2026-12-01T12:59:37Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
       },
       "commute": {
         "score": null,
@@ -248,183 +148,11 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-01T12:59:37Z"
-    },
-    "25c2cbe653bfce9e": {
-      "id": "25c2cbe653bfce9e",
-      "family_id": "f61cae2a2a4c",
-      "probable_duplicate_of": null,
-      "company": "BlackStone eIT",
-      "title": "Oracle Analytics Specialist (FDI / OAC)",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/oracle-analytics-specialist-fdi-oac-at-blackstone-eit-4496718016"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/oracle-analytics-specialist-fdi-oac-at-blackstone-eit-4496718016",
-      "location": "Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-01",
-        "discovered_at": "2026-12-01T12:59:37Z",
-        "last_verified": "2026-12-01T12:59:37Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-01T12:59:37Z"
-    },
-    "c546d98c6349102c": {
-      "id": "c546d98c6349102c",
-      "family_id": "882f19cd0789",
-      "probable_duplicate_of": null,
-      "company": "Tabby | تابي",
-      "title": "Risk Data Analyst",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/risk-data-analyst-at-tabby-%D8%AA%D8%A7%D8%A8%D9%8A-4484449012"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/risk-data-analyst-at-tabby-%D8%AA%D8%A7%D8%A8%D9%8A-4484449012",
-      "location": "New Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-01",
-        "discovered_at": "2026-12-01T12:59:37Z",
-        "last_verified": "2026-12-01T12:59:37Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": 52,
-        "one_way_min": 78,
-        "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
-      },
-      "discovered_at": "2026-12-01T12:59:37Z"
-    },
-    "ad739528ce3b0983": {
-      "id": "ad739528ce3b0983",
-      "family_id": "cee763f206ce",
-      "probable_duplicate_of": null,
-      "company": "PepsiCo",
-      "title": "Production Planning and Scheduling Assistant Analyst",
-      "sources": [
-        "Indeed Egypt"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.indeed.com/viewjob?jk=d216a1a44d27f219"
-      ],
-      "primary_url": "https://eg.indeed.com/viewjob?jk=d216a1a44d27f219",
-      "location": "القاهرة الجديدة, C, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-01",
-        "discovered_at": "2026-12-01T12:59:37Z",
-        "last_verified": "2026-12-01T12:59:37Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-01T12:59:37Z"
+      "discovered_at": "2026-12-02T11:37:55Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-11-27T15:49:15Z",
-      "published_at": "2026-11-27T15:49:15Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 6
-    },
     {
       "completed_at": "2026-11-27T23:50:30Z",
       "published_at": "2026-11-27T23:50:30Z",
@@ -765,6 +493,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 7
+    },
+    {
+      "completed_at": "2026-12-02T11:38:14Z",
+      "published_at": "2026-12-02T11:38:14Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 2
     }
   ]
 }
