@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-04T08:42:46Z",
-    "feed_published_at": "2026-12-04T08:42:46Z",
+    "scan_completed_at": "2026-12-04T17:33:07Z",
+    "feed_published_at": "2026-12-04T17:33:07Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 0,
+    "total_active": 4,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (45 إعلان)",
-        "count": 45
+        "label": "نجح (42 إعلان)",
+        "count": 42
       },
       "indeed_google": {
         "state": "OK",
@@ -43,40 +43,222 @@
       }
     }
   },
-  "jobs": {},
+  "jobs": {
+    "8f758dfb08513114": {
+      "id": "8f758dfb08513114",
+      "family_id": "3493247db29d",
+      "probable_duplicate_of": null,
+      "company": "Visa",
+      "title": "Marketing Operations Analyst, B2B Marketing",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/marketing-operations-analyst-b2b-marketing-at-visa-4482084842"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/marketing-operations-analyst-b2b-marketing-at-visa-4482084842",
+      "location": "Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-04",
+        "discovered_at": "2026-12-04T17:32:48Z",
+        "last_verified": "2026-12-04T17:32:48Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Marketing Operations Analyst, B2B Marketing (Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Marketing Operations Analyst, B2B Marketing.",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-04T17:32:48Z"
+    },
+    "37578677b017c9c8": {
+      "id": "37578677b017c9c8",
+      "family_id": "61deec4c312b",
+      "probable_duplicate_of": null,
+      "company": "Alstom",
+      "title": "Requirements and Configuration Engineer",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/requirements-and-configuration-engineer-at-alstom-4490454969"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/requirements-and-configuration-engineer-at-alstom-4490454969",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-04",
+        "discovered_at": "2026-12-04T17:32:48Z",
+        "last_verified": "2026-12-04T17:32:48Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Requirements and Configuration Engineer (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Junior SFE Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-04T17:32:48Z"
+    },
+    "9c34ff8b70306859": {
+      "id": "9c34ff8b70306859",
+      "family_id": "c0ad339297d3",
+      "probable_duplicate_of": null,
+      "company": "Zoho",
+      "title": "Techno-Functional Consultant",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/techno-functional-consultant-at-zoho-4498534999"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/techno-functional-consultant-at-zoho-4498534999",
+      "location": "Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-04",
+        "discovered_at": "2026-12-04T17:32:48Z",
+        "last_verified": "2026-12-04T17:32:48Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 37,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Techno-Functional Consultant (Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Business Analyst",
+            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+          }
+        ],
+        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-04T17:32:48Z"
+    },
+    "8d353ee10ac7dd7e": {
+      "id": "8d353ee10ac7dd7e",
+      "family_id": "cdcd4782623e",
+      "probable_duplicate_of": null,
+      "company": "PepsiCo",
+      "title": "L6: Mfg. Process. Ops. Assoc. Analyst",
+      "sources": [
+        "Indeed Egypt"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.indeed.com/viewjob?jk=a4b49b342e7f7cda"
+      ],
+      "primary_url": "https://eg.indeed.com/viewjob?jk=a4b49b342e7f7cda",
+      "location": "القاهرة الجديدة, C, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-04",
+        "discovered_at": "2026-12-04T17:32:48Z",
+        "last_verified": "2026-12-04T17:32:48Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 35,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "L6: Mfg. Process. Ops. Assoc. Analyst (القاهرة الجديدة, C, Egypt) · تصميم لوحات المتابعة والتقارير (Dashboards)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "In addition the role holder will be supporting on tasks related to KPI monitoring and performance assessment and coordinating the team’s work with the BU stakeh",
+            "cv": "خبرة عملية في بناء لوحات تفاعلية عبر Power BI وTableau وExcel"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-04T17:32:48Z"
+    }
+  },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-11-28T14:45:06Z",
-      "published_at": "2026-11-28T14:45:06Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 1
-    },
     {
       "completed_at": "2026-11-28T21:57:20Z",
       "published_at": "2026-11-28T21:57:20Z",
@@ -417,6 +599,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 0
+    },
+    {
+      "completed_at": "2026-12-04T17:33:07Z",
+      "published_at": "2026-12-04T17:33:07Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 4
     }
   ]
 }
