@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-05T08:38:18Z",
-    "feed_published_at": "2026-12-05T08:38:18Z",
+    "scan_completed_at": "2026-12-05T17:37:39Z",
+    "feed_published_at": "2026-12-05T17:37:39Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 3,
+    "total_active": 2,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (65 إعلان)",
-        "count": 65
+        "label": "نجح (34 إعلان)",
+        "count": 34
       },
       "indeed_google": {
         "state": "OK",
@@ -17,9 +17,9 @@
         "count": 9
       },
       "hiring_posts": {
-        "state": "OK",
-        "label": "نجح (1 بوست)",
-        "count": 1
+        "state": "FAILED",
+        "label": "تعذّر الوصول للبوستات",
+        "count": 0
       },
       "egypt_companies": {
         "state": "OK_ZERO",
@@ -44,59 +44,6 @@
     }
   },
   "jobs": {
-    "9222f863da816f7b": {
-      "id": "9222f863da816f7b",
-      "family_id": "d4fbb7f4c189",
-      "probable_duplicate_of": null,
-      "company": "بوست توظيف (بحث مباشر)",
-      "title": "الرئيسية – مؤسسة ويكيميديا",
-      "sources": [
-        "بوستات التوظيف"
-      ],
-      "source_category": "hiring_posts",
-      "all_urls": [
-        "https://wikimediafoundation.org/ar/"
-      ],
-      "primary_url": "https://wikimediafoundation.org/ar/",
-      "location": null,
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": null,
-        "discovered_at": "2026-12-05T08:37:55Z",
-        "last_verified": "2026-12-05T08:37:55Z",
-        "apply_state": "NEEDS_VERIFICATION",
-        "apply_state_ar": "محتاج تحقق",
-        "action_label": "افتح الرابط",
-        "is_company_page": false,
-        "egypt_eligibility": "العنوان غير مذكور",
-        "egypt_status": "UNKNOWN"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "الرئيسية – مؤسسة ويكيميديا · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "site:linkedin.com/posts (\"hiring\" OR \"we are hiring\" OR \"send your cv\" OR \"send cv\" OR \"dm me\") (\"data analyst\" OR \"bi analyst\" OR \"business intelligence\" OR \"r",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "UNKNOWN",
-        "summary": "العنوان غير مذكور"
-      },
-      "discovered_at": "2026-12-05T08:37:55Z"
-    },
     "e778481a75d3ecf8": {
       "id": "e778481a75d3ecf8",
       "family_id": "a2ceb71fbf89",
@@ -116,8 +63,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-05",
-        "discovered_at": "2026-12-05T08:37:55Z",
-        "last_verified": "2026-12-05T08:37:55Z",
+        "discovered_at": "2026-12-05T17:37:18Z",
+        "last_verified": "2026-12-05T17:37:18Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -142,29 +89,29 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-05T08:37:55Z"
+      "discovered_at": "2026-12-05T17:37:18Z"
     },
-    "7d56dbb97234fac1": {
-      "id": "7d56dbb97234fac1",
-      "family_id": "f3f00de81bb5",
+    "db4afa46f60ffaaf": {
+      "id": "db4afa46f60ffaaf",
+      "family_id": "5cccf1a04829",
       "probable_duplicate_of": null,
-      "company": "NUT Botanicals",
-      "title": "Growth & Retention Specialist",
+      "company": "Gini Talent",
+      "title": "Data Operations Specialist",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/growth-retention-specialist-at-nut-botanicals-4496157532"
+        "https://eg.linkedin.com/jobs/view/data-operations-specialist-at-gini-talent-4498891889"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/growth-retention-specialist-at-nut-botanicals-4496157532",
-      "location": "Qesm El Sheikh Zaid, Al Jizah, Egypt",
+      "primary_url": "https://eg.linkedin.com/jobs/view/data-operations-specialist-at-gini-talent-4498891889",
+      "location": "Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-05",
-        "discovered_at": "2026-12-05T08:37:55Z",
-        "last_verified": "2026-12-05T08:37:55Z",
+        "discovered_at": "2026-12-05T17:37:18Z",
+        "last_verified": "2026-12-05T17:37:18Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -189,42 +136,11 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-05T08:37:55Z"
+      "discovered_at": "2026-12-05T17:37:18Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-11-29T11:14:14Z",
-      "published_at": "2026-11-29T11:14:14Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 3
-    },
     {
       "completed_at": "2026-11-29T19:42:11Z",
       "published_at": "2026-11-29T19:42:11Z",
@@ -565,6 +481,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 3
+    },
+    {
+      "completed_at": "2026-12-05T17:37:39Z",
+      "published_at": "2026-12-05T17:37:39Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 2
     }
   ]
 }
