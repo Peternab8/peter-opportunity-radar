@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-05T23:37:25Z",
-    "feed_published_at": "2026-12-05T23:37:25Z",
+    "scan_completed_at": "2026-12-06T04:49:58Z",
+    "feed_published_at": "2026-12-06T04:49:58Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 1,
+    "total_active": 0,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (29 إعلان)",
-        "count": 29
+        "label": "نجح (45 إعلان)",
+        "count": 45
       },
       "indeed_google": {
         "state": "OK",
@@ -43,88 +43,9 @@
       }
     }
   },
-  "jobs": {
-    "e778481a75d3ecf8": {
-      "id": "e778481a75d3ecf8",
-      "family_id": "a2ceb71fbf89",
-      "probable_duplicate_of": null,
-      "company": "Living Stones Group",
-      "title": "IT Operations and Process Coordinator",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/it-operations-and-process-coordinator-at-living-stones-group-4497738018"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/it-operations-and-process-coordinator-at-living-stones-group-4497738018",
-      "location": "Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-05",
-        "discovered_at": "2026-12-05T23:37:11Z",
-        "last_verified": "2026-12-05T23:37:11Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-05T23:37:11Z"
-    }
-  },
+  "jobs": {},
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-11-30T01:42:55Z",
-      "published_at": "2026-11-30T01:42:55Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 0
-    },
     {
       "completed_at": "2026-11-30T10:47:41Z",
       "published_at": "2026-11-30T10:47:41Z",
@@ -465,6 +386,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 1
+    },
+    {
+      "completed_at": "2026-12-06T04:49:58Z",
+      "published_at": "2026-12-06T04:49:58Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 0
     }
   ]
 }
