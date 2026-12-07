@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-07T03:54:00Z",
-    "feed_published_at": "2026-12-07T03:54:00Z",
+    "scan_completed_at": "2026-12-07T14:27:17Z",
+    "feed_published_at": "2026-12-07T14:27:17Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 1,
+    "total_active": 9,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (35 إعلان)",
-        "count": 35
+        "label": "نجح (40 إعلان)",
+        "count": 40
       },
       "indeed_google": {
         "state": "OK",
@@ -44,27 +44,297 @@
     }
   },
   "jobs": {
-    "7158b93ff14e3ab3": {
-      "id": "7158b93ff14e3ab3",
-      "family_id": "195577e2eeb4",
+    "a3fdf7648a7c0a59": {
+      "id": "a3fdf7648a7c0a59",
+      "family_id": "0d99771d0976",
       "probable_duplicate_of": null,
-      "company": "PepsiCo",
-      "title": "Production Planning and Scheduling Associate Analyst",
+      "company": "Orange Business",
+      "title": "QOS & UX business analyst",
       "sources": [
-        "Indeed Egypt"
+        "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.indeed.com/viewjob?jk=1c6f8262876b6eb8"
+        "https://eg.linkedin.com/jobs/view/qos-ux-business-analyst-at-orange-business-4498417644"
       ],
-      "primary_url": "https://eg.indeed.com/viewjob?jk=1c6f8262876b6eb8",
-      "location": "القاهرة الجديدة, C, Egypt",
+      "primary_url": "https://eg.linkedin.com/jobs/view/qos-ux-business-analyst-at-orange-business-4498417644",
+      "location": "Cairo, Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-07",
-        "discovered_at": "2026-12-07T03:53:39Z",
-        "last_verified": "2026-12-07T03:53:39Z",
+        "discovered_at": "2026-12-07T14:26:57Z",
+        "last_verified": "2026-12-07T14:26:57Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 53,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "QOS & UX business analyst (Cairo, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "QOS & UX business analyst.",
+            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+          },
+          {
+            "tag": "شرط أساسي",
+            "quote": "Business Operations Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-07T14:26:57Z"
+    },
+    "0088d249449ec4b4": {
+      "id": "0088d249449ec4b4",
+      "family_id": "555d3d691776",
+      "probable_duplicate_of": null,
+      "company": "The American University in Cairo",
+      "title": "Specialist, Supply Chain Operation Excellence - Office of Procurement Services",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/specialist-supply-chain-operation-excellence-office-of-procurement-services-at-the-american-university-in-cairo-4498094900"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/specialist-supply-chain-operation-excellence-office-of-procurement-services-at-the-american-university-in-cairo-4498094900",
+      "location": "New Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-07",
+        "discovered_at": "2026-12-07T14:26:57Z",
+        "last_verified": "2026-12-07T14:26:57Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Specialist, Supply Chain Operation Excellence - Office of Procurement Services (New Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Business Operations Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": 52,
+        "one_way_min": 78,
+        "days_per_week": null,
+        "status": "ESTIMATED",
+        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
+      },
+      "discovered_at": "2026-12-07T14:26:57Z"
+    },
+    "529afba1a870bac2": {
+      "id": "529afba1a870bac2",
+      "family_id": "86fe99509a0a",
+      "probable_duplicate_of": null,
+      "company": "Viatris",
+      "title": "CRM & Sample Specialist (Contractor)",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/crm-sample-specialist-contractor-at-viatris-4447550761"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/crm-sample-specialist-contractor-at-viatris-4447550761",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-07",
+        "discovered_at": "2026-12-07T14:26:57Z",
+        "last_verified": "2026-12-07T14:26:57Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "CRM & Sample Specialist (Contractor) (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Sales Force Effectiveness",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-07T14:26:57Z"
+    },
+    "11894930660abc9e": {
+      "id": "11894930660abc9e",
+      "family_id": "0d99771d0976",
+      "probable_duplicate_of": "a3fdf7648a7c0a59",
+      "company": "Orange Business",
+      "title": "QOS & UX business analyst",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/qos-ux-business-analyst-at-orange-business-4498420561"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/qos-ux-business-analyst-at-orange-business-4498420561",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-07",
+        "discovered_at": "2026-12-07T14:26:57Z",
+        "last_verified": "2026-12-07T14:26:57Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 37,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "QOS & UX business analyst (Cairo, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "QOS & UX business analyst.",
+            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+          }
+        ],
+        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-07T14:26:57Z"
+    },
+    "88f0240eeedb3151": {
+      "id": "88f0240eeedb3151",
+      "family_id": "0277f1f327dd",
+      "probable_duplicate_of": null,
+      "company": "DataSoft",
+      "title": "ERP Next Implementer \"Business Background\"",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/erp-next-implementer-business-background-at-datasoft-4499252500"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/erp-next-implementer-business-background-at-datasoft-4499252500",
+      "location": "Qesm 1st 6 October, Al Jizah, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-07",
+        "discovered_at": "2026-12-07T14:26:57Z",
+        "last_verified": "2026-12-07T14:26:57Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 37,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "ERP Next Implementer \"Business Background\" (Qesm 1st 6 October, Al Jizah, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Junior Business Analyst",
+            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+          }
+        ],
+        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-07T14:26:57Z"
+    },
+    "4ddd8cb5456cc43b": {
+      "id": "4ddd8cb5456cc43b",
+      "family_id": "081c426eb029",
+      "probable_duplicate_of": null,
+      "company": "Palm Outsourcing",
+      "title": "Paid Media Reporting Coordinator",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/paid-media-reporting-coordinator-at-palm-outsourcing-4461986735"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/paid-media-reporting-coordinator-at-palm-outsourcing-4461986735",
+      "location": "Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-07",
+        "discovered_at": "2026-12-07T14:26:57Z",
+        "last_verified": "2026-12-07T14:26:57Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -89,42 +359,152 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-07T03:53:39Z"
+      "discovered_at": "2026-12-07T14:26:57Z"
+    },
+    "47d8c8028c50ddcd": {
+      "id": "47d8c8028c50ddcd",
+      "family_id": "19388ed7bdce",
+      "probable_duplicate_of": null,
+      "company": "RATP Dev Mobility Cairo",
+      "title": "Application Support Specialist",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/application-support-specialist-at-ratp-dev-mobility-cairo-4483373936"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/application-support-specialist-at-ratp-dev-mobility-cairo-4483373936",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-07",
+        "discovered_at": "2026-12-07T14:26:57Z",
+        "last_verified": "2026-12-07T14:26:57Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-07T14:26:57Z"
+    },
+    "ff36880ac45df299": {
+      "id": "ff36880ac45df299",
+      "family_id": "47cd5830239a",
+      "probable_duplicate_of": null,
+      "company": "MTS Globe",
+      "title": "Controlling Specialist",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/controlling-specialist-at-mts-globe-4496423583"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/controlling-specialist-at-mts-globe-4496423583",
+      "location": "Hurghada, Al Bahr al Ahmar, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-07",
+        "discovered_at": "2026-12-07T14:26:57Z",
+        "last_verified": "2026-12-07T14:26:57Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-07T14:26:57Z"
+    },
+    "7158b93ff14e3ab3": {
+      "id": "7158b93ff14e3ab3",
+      "family_id": "195577e2eeb4",
+      "probable_duplicate_of": null,
+      "company": "PepsiCo",
+      "title": "Production Planning and Scheduling Associate Analyst",
+      "sources": [
+        "Indeed Egypt"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.indeed.com/viewjob?jk=1c6f8262876b6eb8"
+      ],
+      "primary_url": "https://eg.indeed.com/viewjob?jk=1c6f8262876b6eb8",
+      "location": "القاهرة الجديدة, C, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-07",
+        "discovered_at": "2026-12-07T14:26:57Z",
+        "last_verified": "2026-12-07T14:26:57Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-07T14:26:57Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-02T11:38:14Z",
-      "published_at": "2026-12-02T11:38:14Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 2
-    },
     {
       "completed_at": "2026-12-03T14:07:45Z",
       "published_at": "2026-12-03T14:07:45Z",
@@ -465,6 +845,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 1
+    },
+    {
+      "completed_at": "2026-12-07T14:27:17Z",
+      "published_at": "2026-12-07T14:27:17Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 9
     }
   ]
 }
