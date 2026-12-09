@@ -1,25 +1,25 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-08T15:01:16Z",
-    "feed_published_at": "2026-12-08T15:01:16Z",
+    "scan_completed_at": "2026-12-09T01:31:54Z",
+    "feed_published_at": "2026-12-09T01:31:54Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 5,
+    "total_active": 1,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (49 إعلان)",
-        "count": 49
+        "label": "نجح (29 إعلان)",
+        "count": 29
       },
       "indeed_google": {
         "state": "OK",
-        "label": "نجح (8 إعلان)",
-        "count": 8
+        "label": "نجح (6 إعلان)",
+        "count": 6
       },
       "hiring_posts": {
-        "state": "FAILED",
-        "label": "تعذّر الوصول للبوستات",
-        "count": 0
+        "state": "OK",
+        "label": "نجح (1 بوست)",
+        "count": 1
       },
       "egypt_companies": {
         "state": "OK_ZERO",
@@ -44,46 +44,56 @@
     }
   },
   "jobs": {
-    "c7071f4075f2155c": {
-      "id": "c7071f4075f2155c",
-      "family_id": "a1410ae82d14",
+    "b3aff67fac83c4b1": {
+      "id": "b3aff67fac83c4b1",
+      "family_id": "72ea919a8abb",
       "probable_duplicate_of": null,
-      "company": "Ingram Micro",
-      "title": "Sales Operation Specialist",
+      "company": "بوست توظيف (بحث مباشر)",
+      "title": "القائمة الكاملة لأهم أعمال سعيد صالح فى السينما والمسرح والدراما",
       "sources": [
-        "LinkedIn Jobs"
+        "بوستات التوظيف"
       ],
-      "source_category": "job_board",
+      "source_category": "hiring_posts",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/sales-operation-specialist-at-ingram-micro-4498673993"
+        "https://www.gomhuriaonline.com/1674966"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/sales-operation-specialist-at-ingram-micro-4498673993",
-      "location": "Cairo, Cairo, Egypt",
+      "primary_url": "https://www.gomhuriaonline.com/1674966",
+      "location": "مصر",
       "work_mode": null,
       "is_training": false,
       "receipt": {
-        "first_published": "2026-12-08",
-        "discovered_at": "2026-12-08T15:00:47Z",
-        "last_verified": "2026-12-08T15:00:47Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
+        "first_published": null,
+        "discovered_at": "2026-12-09T01:31:34Z",
+        "last_verified": "2026-12-09T01:31:34Z",
+        "apply_state": "NEEDS_VERIFICATION",
+        "apply_state_ar": "محتاج تحقق",
+        "action_label": "افتح الرابط",
         "is_company_page": false,
         "egypt_eligibility": "مؤكد: داخل مصر",
         "egypt_status": "CONFIRMED"
       },
       "fit": {
-        "score": 38,
+        "score": 77,
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "Sales Operation Specialist (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "reason_first": "القائمة الكاملة لأهم أعمال سعيد صالح فى السينما والمسرح والدراما (مصر) · متابعة الأداء والتقارير التجارية (SFE / Operations) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "caveat_first": "يقبل حديثي التخرج صراحة",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Sales Operations Analyst",
+            "quote": "site:linkedin.com/posts (\"fresh\" OR \"junior\" OR \"entry level\" OR \"intern\" OR \"internship\" OR \"graduate\" OR \"0-1\") (\"data\" OR \"bi\" OR \"analytics\" OR \"business an",
             "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          },
+          {
+            "tag": "شرط أساسي",
+            "quote": "site:linkedin.com/posts (\"fresh\" OR \"junior\" OR \"entry level\" OR \"intern\" OR \"internship\" OR \"graduate\" OR \"0-1\") (\"data\" OR \"bi\" OR \"analytics\" OR \"business an",
+            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+          },
+          {
+            "tag": "قبول فريش",
+            "quote": "site:linkedin.com/posts (\"fresh\" OR \"junior\" OR \"entry level\" OR \"intern\" OR \"internship\" OR \"graduate\" OR \"0-1\") (\"data\" OR \"bi\" OR \"analytics\" OR \"business an",
+            "cv": "خريج حديث مع 3+ مشاريع تحليل بيانات وتدريبات CIB وبنك القاهرة والبنك المركزي"
           }
         ],
         "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
@@ -95,230 +105,11 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-08T15:00:47Z"
-    },
-    "9254406e1dbff120": {
-      "id": "9254406e1dbff120",
-      "family_id": "dcfba119d2be",
-      "probable_duplicate_of": null,
-      "company": "innovaDigits",
-      "title": "ESG Data & Operations Specialist",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/esg-data-operations-specialist-at-innovadigits-4499848039"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/esg-data-operations-specialist-at-innovadigits-4499848039",
-      "location": "Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-08",
-        "discovered_at": "2026-12-08T15:00:47Z",
-        "last_verified": "2026-12-08T15:00:47Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-08T15:00:47Z"
-    },
-    "bf09d74a2be7e506": {
-      "id": "bf09d74a2be7e506",
-      "family_id": "566b46f41693",
-      "probable_duplicate_of": null,
-      "company": "PwC",
-      "title": "PwC, ETIC - SAP FICO - Associate",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/pwc-etic-sap-fico-associate-at-pwc-4499468835"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/pwc-etic-sap-fico-associate-at-pwc-4499468835",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-08",
-        "discovered_at": "2026-12-08T15:00:47Z",
-        "last_verified": "2026-12-08T15:00:47Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-08T15:00:47Z"
-    },
-    "e405aeed1efa7084": {
-      "id": "e405aeed1efa7084",
-      "family_id": "23d813496046",
-      "probable_duplicate_of": null,
-      "company": "etisalat cx solutions",
-      "title": "Data Governance Engineer",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/data-governance-engineer-at-etisalat-cx-solutions-4499845587"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/data-governance-engineer-at-etisalat-cx-solutions-4499845587",
-      "location": "Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-08",
-        "discovered_at": "2026-12-08T15:00:47Z",
-        "last_verified": "2026-12-08T15:00:47Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-08T15:00:47Z"
-    },
-    "3cdebc735874cafe": {
-      "id": "3cdebc735874cafe",
-      "family_id": "9f131a20b227",
-      "probable_duplicate_of": null,
-      "company": "Johnson & Johnson",
-      "title": "ESO/EMEA Decision Science Partner",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/eso-emea-decision-science-partner-at-johnson-johnson-4496849866"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/eso-emea-decision-science-partner-at-johnson-johnson-4496849866",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-08",
-        "discovered_at": "2026-12-08T15:00:47Z",
-        "last_verified": "2026-12-08T15:00:47Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-08T15:00:47Z"
+      "discovered_at": "2026-12-09T01:31:34Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-04T17:33:07Z",
-      "published_at": "2026-12-04T17:33:07Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 4
-    },
     {
       "completed_at": "2026-12-05T00:22:04Z",
       "published_at": "2026-12-05T00:22:04Z",
@@ -659,6 +450,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 5
+    },
+    {
+      "completed_at": "2026-12-09T01:31:54Z",
+      "published_at": "2026-12-09T01:31:54Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 1
     }
   ]
 }
