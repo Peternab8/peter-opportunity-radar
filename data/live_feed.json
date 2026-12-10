@@ -1,25 +1,25 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-09T13:55:37Z",
-    "feed_published_at": "2026-12-09T13:55:37Z",
+    "scan_completed_at": "2026-12-10T04:48:57Z",
+    "feed_published_at": "2026-12-10T04:48:57Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 6,
+    "total_active": 2,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (33 إعلان)",
-        "count": 33
+        "label": "نجح (22 إعلان)",
+        "count": 22
       },
       "indeed_google": {
         "state": "OK",
-        "label": "نجح (6 إعلان)",
-        "count": 6
+        "label": "نجح (10 إعلان)",
+        "count": 10
       },
       "hiring_posts": {
-        "state": "OK",
-        "label": "نجح (2 بوست)",
-        "count": 2
+        "state": "FAILED",
+        "label": "تعذّر الوصول للبوستات",
+        "count": 0
       },
       "egypt_companies": {
         "state": "OK_ZERO",
@@ -44,249 +44,27 @@
     }
   },
   "jobs": {
-    "f03bd5dd28693d31": {
-      "id": "f03bd5dd28693d31",
-      "family_id": "3acbc1c31e23",
+    "6d7b204646f33c36": {
+      "id": "6d7b204646f33c36",
+      "family_id": "11dfd24d68b9",
       "probable_duplicate_of": null,
-      "company": "بوست توظيف (بحث مباشر)",
-      "title": "إشتر اونلاين بأفضل سعر لـ TCL L75C728 4K QLED Android Television 75inch ...",
-      "sources": [
-        "بوستات التوظيف"
-      ],
-      "source_category": "hiring_posts",
-      "all_urls": [
-        "https://egypt.sharafdg.com/ar/product/tcl-l75c728-4k-qled-android-television-75inch/"
-      ],
-      "primary_url": "https://egypt.sharafdg.com/ar/product/tcl-l75c728-4k-qled-android-television-75inch/",
-      "location": "مصر",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": null,
-        "discovered_at": "2026-12-09T13:55:17Z",
-        "last_verified": "2026-12-09T13:55:17Z",
-        "apply_state": "NEEDS_VERIFICATION",
-        "apply_state_ar": "محتاج تحقق",
-        "action_label": "افتح الرابط",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 55,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "إشتر اونلاين بأفضل سعر لـ TCL L75C728 4K QLED Android Television 75inch ... (مصر) · SQL & قواعد البيانات العلائقية · Excel المتقدم وPower Query وVBA",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "site:linkedin.com/posts (\"مطلوب\" OR \"فرصة عمل\" OR \"توظيف\" OR \"ابعت\" OR \"سي في\" OR \"cv\") (\"بيانات\" OR \"تحليل\" OR \"تقارير\" OR \"data\" OR \"bi\" OR \"excel\" OR \"sql\") ",
-            "cv": "تصميم قاعدة بيانات 6+ كيانات (ERD) في مشروع NTI + تحليل 5,000 معاملة دفع رقمي بـ SQL"
-          },
-          {
-            "tag": "شرط أساسي",
-            "quote": "site:linkedin.com/posts (\"مطلوب\" OR \"فرصة عمل\" OR \"توظيف\" OR \"ابعت\" OR \"سي في\" OR \"cv\") (\"بيانات\" OR \"تحليل\" OR \"تقارير\" OR \"data\" OR \"bi\" OR \"excel\" OR \"sql\") ",
-            "cv": "نظام حجز فعاليات فعلي بـ Excel/VBA وأتمتة رسائل التأكيد لـ 500–1,000 مشارك"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-09T13:55:17Z"
-    },
-    "46db0e95a4f1e808": {
-      "id": "46db0e95a4f1e808",
-      "family_id": "f831e5fbae44",
-      "probable_duplicate_of": null,
-      "company": "بوست توظيف (بحث مباشر)",
-      "title": "tcl+728+سعر في مصر - تليفونات وعناوين | يلوبيدجز مصر",
-      "sources": [
-        "بوستات التوظيف"
-      ],
-      "source_category": "hiring_posts",
-      "all_urls": [
-        "https://yellowpages.com.eg/ar/search/TCL+728+%D8%B3%D8%B9%D8%B1"
-      ],
-      "primary_url": "https://yellowpages.com.eg/ar/search/TCL+728+%D8%B3%D8%B9%D8%B1",
-      "location": "مصر",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": null,
-        "discovered_at": "2026-12-09T13:55:17Z",
-        "last_verified": "2026-12-09T13:55:17Z",
-        "apply_state": "NEEDS_VERIFICATION",
-        "apply_state_ar": "محتاج تحقق",
-        "action_label": "افتح الرابط",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 55,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "tcl+728+سعر في مصر - تليفونات وعناوين | يلوبيدجز مصر (مصر) · SQL & قواعد البيانات العلائقية · Excel المتقدم وPower Query وVBA",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "site:linkedin.com/posts (\"مطلوب\" OR \"فرصة عمل\" OR \"توظيف\" OR \"ابعت\" OR \"سي في\" OR \"cv\") (\"بيانات\" OR \"تحليل\" OR \"تقارير\" OR \"data\" OR \"bi\" OR \"excel\" OR \"sql\") ",
-            "cv": "تصميم قاعدة بيانات 6+ كيانات (ERD) في مشروع NTI + تحليل 5,000 معاملة دفع رقمي بـ SQL"
-          },
-          {
-            "tag": "شرط أساسي",
-            "quote": "site:linkedin.com/posts (\"مطلوب\" OR \"فرصة عمل\" OR \"توظيف\" OR \"ابعت\" OR \"سي في\" OR \"cv\") (\"بيانات\" OR \"تحليل\" OR \"تقارير\" OR \"data\" OR \"bi\" OR \"excel\" OR \"sql\") ",
-            "cv": "نظام حجز فعاليات فعلي بـ Excel/VBA وأتمتة رسائل التأكيد لـ 500–1,000 مشارك"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-09T13:55:17Z"
-    },
-    "cd914b8c5be655f6": {
-      "id": "cd914b8c5be655f6",
-      "family_id": "0dfa1fb6c030",
-      "probable_duplicate_of": null,
-      "company": "Holcim Egypt",
-      "title": "Workforce Planner (Sokhna Plant)",
+      "company": "Operion For Smart Solutions",
+      "title": "ERPNext Implementor",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/workforce-planner-sokhna-plant-at-holcim-egypt-4497130532"
+        "https://eg.linkedin.com/jobs/view/erpnext-implementor-at-operion-for-smart-solutions-4500623197"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/workforce-planner-sokhna-plant-at-holcim-egypt-4497130532",
-      "location": "Suez, As Suways, Egypt",
+      "primary_url": "https://eg.linkedin.com/jobs/view/erpnext-implementor-at-operion-for-smart-solutions-4500623197",
+      "location": "Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
-        "first_published": "2026-12-09",
-        "discovered_at": "2026-12-09T13:55:17Z",
-        "last_verified": "2026-12-09T13:55:17Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Workforce Planner (Sokhna Plant) (Suez, As Suways, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "SFE Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-09T13:55:17Z"
-    },
-    "13edd12ede612f16": {
-      "id": "13edd12ede612f16",
-      "family_id": "4f71ff040752",
-      "probable_duplicate_of": null,
-      "company": "inflexion - SAP Gold Partner",
-      "title": "SAP SF PMGM / SPCDP Consultant",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/sap-sf-pmgm-spcdp-consultant-at-inflexion-sap-gold-partner-4497967790"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/sap-sf-pmgm-spcdp-consultant-at-inflexion-sap-gold-partner-4497967790",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-09",
-        "discovered_at": "2026-12-09T13:55:17Z",
-        "last_verified": "2026-12-09T13:55:17Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "SAP SF PMGM / SPCDP Consultant (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "SFE Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-09T13:55:17Z"
-    },
-    "e3fa56f08709d5c3": {
-      "id": "e3fa56f08709d5c3",
-      "family_id": "410ed1b010d9",
-      "probable_duplicate_of": null,
-      "company": "DataSoft",
-      "title": "ERPNext Implementer Functional (Accounting)",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/erpnext-implementer-functional-accounting-at-datasoft-4500253397"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/erpnext-implementer-functional-accounting-at-datasoft-4500253397",
-      "location": "Qesm 1st 6 October, Al Jizah, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-09",
-        "discovered_at": "2026-12-09T13:55:17Z",
-        "last_verified": "2026-12-09T13:55:17Z",
+        "first_published": "2026-12-10",
+        "discovered_at": "2026-12-10T04:48:43Z",
+        "last_verified": "2026-12-10T04:48:43Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -299,7 +77,7 @@
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "ERPNext Implementer Functional (Accounting) (Qesm 1st 6 October, Al Jizah, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "reason_first": "ERPNext Implementor (Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
         "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
@@ -317,29 +95,29 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-09T13:55:17Z"
+      "discovered_at": "2026-12-10T04:48:43Z"
     },
-    "01901334da4ad48f": {
-      "id": "01901334da4ad48f",
-      "family_id": "ad0e581d6109",
+    "c817e6bd68be16a0": {
+      "id": "c817e6bd68be16a0",
+      "family_id": "5db06a439805",
       "probable_duplicate_of": null,
-      "company": "Prometeia",
-      "title": "Consultant in Credit Digitalization",
+      "company": "PepsiCo",
+      "title": "Talent Acquisition Associate Analyst",
       "sources": [
-        "LinkedIn Jobs"
+        "Indeed Egypt"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/consultant-in-credit-digitalization-at-prometeia-4489442867"
+        "https://eg.indeed.com/viewjob?jk=6268bed96fe68a0d"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/consultant-in-credit-digitalization-at-prometeia-4489442867",
-      "location": "Cairo, Cairo, Egypt",
+      "primary_url": "https://eg.indeed.com/viewjob?jk=6268bed96fe68a0d",
+      "location": "القاهرة الجديدة, C, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
-        "first_published": "2026-12-09",
-        "discovered_at": "2026-12-09T13:55:17Z",
-        "last_verified": "2026-12-09T13:55:17Z",
+        "first_published": "2026-12-10",
+        "discovered_at": "2026-12-10T04:48:43Z",
+        "last_verified": "2026-12-10T04:48:43Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -348,20 +126,14 @@
         "egypt_status": "CONFIRMED"
       },
       "fit": {
-        "score": 37,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
         "has_mandatory_conflict": false,
-        "reason_first": "Consultant in Credit Digitalization (Cairo, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Junior Business Analyst",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
-          }
-        ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
       },
       "commute": {
         "score": null,
@@ -370,42 +142,11 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-09T13:55:17Z"
+      "discovered_at": "2026-12-10T04:48:43Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-05T08:38:18Z",
-      "published_at": "2026-12-05T08:38:18Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 3
-    },
     {
       "completed_at": "2026-12-05T17:37:39Z",
       "published_at": "2026-12-05T17:37:39Z",
@@ -746,6 +487,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 6
+    },
+    {
+      "completed_at": "2026-12-10T04:48:57Z",
+      "published_at": "2026-12-10T04:48:57Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 2
     }
   ]
 }
