@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-10T04:48:57Z",
-    "feed_published_at": "2026-12-10T04:48:57Z",
+    "scan_completed_at": "2026-12-10T20:27:03Z",
+    "feed_published_at": "2026-12-10T20:27:03Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 2,
+    "total_active": 9,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (22 إعلان)",
-        "count": 22
+        "label": "نجح (27 إعلان)",
+        "count": 27
       },
       "indeed_google": {
         "state": "OK",
@@ -28,8 +28,8 @@
       },
       "remotive": {
         "state": "OK",
-        "label": "نجح (2 وظيفة)",
-        "count": 2
+        "label": "نجح (4 وظيفة)",
+        "count": 4
       },
       "wuzzuf": {
         "state": "EMAIL_ALERT_ONLY",
@@ -44,27 +44,244 @@
     }
   },
   "jobs": {
-    "6d7b204646f33c36": {
-      "id": "6d7b204646f33c36",
-      "family_id": "11dfd24d68b9",
+    "5c0cda468150f566": {
+      "id": "5c0cda468150f566",
+      "family_id": "34fa104ef551",
       "probable_duplicate_of": null,
-      "company": "Operion For Smart Solutions",
-      "title": "ERPNext Implementor",
+      "company": "Tawzef for Recruitment & HR Consultancy",
+      "title": "Business Analyst",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/erpnext-implementor-at-operion-for-smart-solutions-4500623197"
+        "https://eg.linkedin.com/jobs/view/business-analyst-at-tawzef-for-recruitment-hr-consultancy-4500860287"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/erpnext-implementor-at-operion-for-smart-solutions-4500623197",
+      "primary_url": "https://eg.linkedin.com/jobs/view/business-analyst-at-tawzef-for-recruitment-hr-consultancy-4500860287",
       "location": "Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-10",
-        "discovered_at": "2026-12-10T04:48:43Z",
-        "last_verified": "2026-12-10T04:48:43Z",
+        "discovered_at": "2026-12-10T20:26:42Z",
+        "last_verified": "2026-12-10T20:26:42Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 53,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Business Analyst (Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Business Analyst.",
+            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+          },
+          {
+            "tag": "شرط أساسي",
+            "quote": "Business Operations Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-10T20:26:42Z"
+    },
+    "dba8290c3e655efb": {
+      "id": "dba8290c3e655efb",
+      "family_id": "bc44c3adb952",
+      "probable_duplicate_of": null,
+      "company": "Visa",
+      "title": "Service Experience Analyst",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/service-experience-analyst-at-visa-4484451540"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/service-experience-analyst-at-visa-4484451540",
+      "location": "Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-10",
+        "discovered_at": "2026-12-10T20:26:42Z",
+        "last_verified": "2026-12-10T20:26:42Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Service Experience Analyst (Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Business Operations Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-10T20:26:42Z"
+    },
+    "2b2962b6542ab9ad": {
+      "id": "2b2962b6542ab9ad",
+      "family_id": "6ad53fc4bf9d",
+      "probable_duplicate_of": null,
+      "company": "Orange Business",
+      "title": "Pro Practice & Bus Sup Analyst",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/pro-practice-bus-sup-analyst-at-orange-business-4499637989"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/pro-practice-bus-sup-analyst-at-orange-business-4499637989",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-10",
+        "discovered_at": "2026-12-10T20:26:42Z",
+        "last_verified": "2026-12-10T20:26:42Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Pro Practice & Bus Sup Analyst (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Business Operations Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-10T20:26:42Z"
+    },
+    "e63d6b5ce889f15a": {
+      "id": "e63d6b5ce889f15a",
+      "family_id": "cd2801139570",
+      "probable_duplicate_of": null,
+      "company": "MBC GROUP",
+      "title": "Salesforce Developer",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/salesforce-developer-at-mbc-group-4498708535"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/salesforce-developer-at-mbc-group-4498708535",
+      "location": "6th of October, Al Jizah, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-10",
+        "discovered_at": "2026-12-10T20:26:42Z",
+        "last_verified": "2026-12-10T20:26:42Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Salesforce Developer (6th of October, Al Jizah, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Sales Force Effectiveness",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": 52,
+        "one_way_min": 85,
+        "days_per_week": null,
+        "status": "ESTIMATED",
+        "summary": "تقدير: ٦ أكتوبر · حوالي ٨٥ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
+      },
+      "discovered_at": "2026-12-10T20:26:42Z"
+    },
+    "624efa4deecaa74c": {
+      "id": "624efa4deecaa74c",
+      "family_id": "20a8dafdde89",
+      "probable_duplicate_of": null,
+      "company": "IBM",
+      "title": "Package Consultant - SuccessFactors Onboarding",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/package-consultant-successfactors-onboarding-at-ibm-4491319259"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/package-consultant-successfactors-onboarding-at-ibm-4491319259",
+      "location": "Giza, Al Jizah, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-10",
+        "discovered_at": "2026-12-10T20:26:42Z",
+        "last_verified": "2026-12-10T20:26:42Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -77,47 +294,47 @@
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "ERPNext Implementor (Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "reason_first": "Package Consultant - SuccessFactors Onboarding (Giza, Al Jizah, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
         "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Junior Business Analyst",
+            "quote": "Business Analyst",
             "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
           }
         ],
         "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
       },
       "commute": {
-        "score": null,
-        "one_way_min": null,
+        "score": 80,
+        "one_way_min": 38,
         "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+        "status": "ESTIMATED",
+        "summary": "تقدير: الجيزة · حوالي ٣٨ دقيقة من شبرا (مترو خط ٢ مباشر) · أيام المكتب محتاجة تأكيد"
       },
-      "discovered_at": "2026-12-10T04:48:43Z"
+      "discovered_at": "2026-12-10T20:26:42Z"
     },
-    "c817e6bd68be16a0": {
-      "id": "c817e6bd68be16a0",
-      "family_id": "5db06a439805",
+    "014e407b429f22be": {
+      "id": "014e407b429f22be",
+      "family_id": "43e28bf5d39e",
       "probable_duplicate_of": null,
-      "company": "PepsiCo",
-      "title": "Talent Acquisition Associate Analyst",
+      "company": "PwC Egypt Technology and Innovation Centre (ETIC)",
+      "title": "ETIC, SAP Datasphere Graduate Program (German Speaker)",
       "sources": [
-        "Indeed Egypt"
+        "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.indeed.com/viewjob?jk=6268bed96fe68a0d"
+        "https://eg.linkedin.com/jobs/view/etic-sap-datasphere-graduate-program-german-speaker-at-pwc-egypt-technology-and-innovation-centre-etic-4491341430"
       ],
-      "primary_url": "https://eg.indeed.com/viewjob?jk=6268bed96fe68a0d",
-      "location": "القاهرة الجديدة, C, Egypt",
+      "primary_url": "https://eg.linkedin.com/jobs/view/etic-sap-datasphere-graduate-program-german-speaker-at-pwc-egypt-technology-and-innovation-centre-etic-4491341430",
+      "location": "Cairo, Cairo, Egypt",
       "work_mode": null,
-      "is_training": false,
+      "is_training": true,
       "receipt": {
         "first_published": "2026-12-10",
-        "discovered_at": "2026-12-10T04:48:43Z",
-        "last_verified": "2026-12-10T04:48:43Z",
+        "discovered_at": "2026-12-10T20:26:42Z",
+        "last_verified": "2026-12-10T20:26:42Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -142,42 +359,152 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-10T04:48:43Z"
+      "discovered_at": "2026-12-10T20:26:42Z"
+    },
+    "94816d997e486263": {
+      "id": "94816d997e486263",
+      "family_id": "989b3e2144b8",
+      "probable_duplicate_of": null,
+      "company": "Z2Data",
+      "title": "Spanish News Researcher",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/spanish-news-researcher-at-z2data-4500667992"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/spanish-news-researcher-at-z2data-4500667992",
+      "location": "Qesm 1st Nasser City, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-10",
+        "discovered_at": "2026-12-10T20:26:42Z",
+        "last_verified": "2026-12-10T20:26:42Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-10T20:26:42Z"
+    },
+    "c817e6bd68be16a0": {
+      "id": "c817e6bd68be16a0",
+      "family_id": "5db06a439805",
+      "probable_duplicate_of": null,
+      "company": "PepsiCo",
+      "title": "Talent Acquisition Associate Analyst",
+      "sources": [
+        "Indeed Egypt"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.indeed.com/viewjob?jk=6268bed96fe68a0d"
+      ],
+      "primary_url": "https://eg.indeed.com/viewjob?jk=6268bed96fe68a0d",
+      "location": "القاهرة الجديدة, C, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-10",
+        "discovered_at": "2026-12-10T20:26:42Z",
+        "last_verified": "2026-12-10T20:26:42Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-10T20:26:42Z"
+    },
+    "8b5d838f82d0ff23": {
+      "id": "8b5d838f82d0ff23",
+      "family_id": "6ad53fc4bf9d",
+      "probable_duplicate_of": "2b2962b6542ab9ad",
+      "company": "Orange Business",
+      "title": "Pro Practice & Bus Sup Analyst",
+      "sources": [
+        "Indeed Egypt"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.indeed.com/viewjob?jk=c71154ebe1c0bbd9"
+      ],
+      "primary_url": "https://eg.indeed.com/viewjob?jk=c71154ebe1c0bbd9",
+      "location": "مصر الجديدة, C, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-10",
+        "discovered_at": "2026-12-10T20:26:42Z",
+        "last_verified": "2026-12-10T20:26:42Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-10T20:26:42Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-05T17:37:39Z",
-      "published_at": "2026-12-05T17:37:39Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 2
-    },
     {
       "completed_at": "2026-12-05T23:37:25Z",
       "published_at": "2026-12-05T23:37:25Z",
@@ -518,6 +845,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 2
+    },
+    {
+      "completed_at": "2026-12-10T20:27:03Z",
+      "published_at": "2026-12-10T20:27:03Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 9
     }
   ]
 }
