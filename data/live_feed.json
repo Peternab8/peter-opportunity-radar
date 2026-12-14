@@ -1,10 +1,10 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-13T08:18:59Z",
-    "feed_published_at": "2026-12-13T08:18:59Z",
+    "scan_completed_at": "2026-12-14T00:19:28Z",
+    "feed_published_at": "2026-12-14T00:19:28Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 2,
+    "total_active": 1,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
@@ -13,8 +13,8 @@
       },
       "indeed_google": {
         "state": "OK",
-        "label": "نجح (13 إعلان)",
-        "count": 13
+        "label": "نجح (12 إعلان)",
+        "count": 12
       },
       "hiring_posts": {
         "state": "OK",
@@ -28,8 +28,8 @@
       },
       "remotive": {
         "state": "OK",
-        "label": "نجح (2 وظيفة)",
-        "count": 2
+        "label": "نجح (4 وظيفة)",
+        "count": 4
       },
       "wuzzuf": {
         "state": "EMAIL_ALERT_ONLY",
@@ -44,27 +44,27 @@
     }
   },
   "jobs": {
-    "7b9730b2d7698aca": {
-      "id": "7b9730b2d7698aca",
-      "family_id": "72a1765aba57",
+    "7262153328533053": {
+      "id": "7262153328533053",
+      "family_id": "dc7f33eb89bf",
       "probable_duplicate_of": null,
       "company": "بوست توظيف (بحث مباشر)",
-      "title": "Keanu Reeves’ Constantine 2 Just Got ‘Renewed Hope’ After James Gunn’s ...",
+      "title": "نزل | محرك العمليات العقارية",
       "sources": [
         "بوستات التوظيف"
       ],
       "source_category": "hiring_posts",
       "all_urls": [
-        "https://www.comingsoon.net/movies/news/2222611-constantine-2-keanu-reeves-new-update-sequel-2"
+        "https://www.nuzul.com/"
       ],
-      "primary_url": "https://www.comingsoon.net/movies/news/2222611-constantine-2-keanu-reeves-new-update-sequel-2",
+      "primary_url": "https://www.nuzul.com/",
       "location": null,
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": null,
-        "discovered_at": "2026-12-13T08:18:39Z",
-        "last_verified": "2026-12-13T08:18:39Z",
+        "discovered_at": "2026-12-14T00:19:08Z",
+        "last_verified": "2026-12-14T00:19:08Z",
         "apply_state": "NEEDS_VERIFICATION",
         "apply_state_ar": "محتاج تحقق",
         "action_label": "افتح الرابط",
@@ -73,21 +73,26 @@
         "egypt_status": "UNKNOWN"
       },
       "fit": {
-        "score": 50,
+        "score": 77,
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "Keanu Reeves’ Constantine 2 Just Got ‘Renewed Hope’ After James Gunn’s ... · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "reason_first": "نزل | محرك العمليات العقارية · متابعة الأداء والتقارير التجارية (SFE / Operations) · تحليل الأعمال والنظم (Business & Systems Analysis)",
         "caveat_first": "يقبل حديثي التخرج صراحة",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "(\"send your cv\" OR \"send cv\" OR \"hiring\" OR \"apply here\") (\"junior\" OR \"entry level\" OR \"fresh\") (\"data analyst\" OR \"bi analyst\" OR \"reporting analyst\" OR \"mis ",
+            "quote": "site:linkedin.com/posts (\"fresh\" OR \"junior\" OR \"entry level\" OR \"intern\" OR \"internship\" OR \"graduate\" OR \"0-1\") (\"data\" OR \"bi\" OR \"analytics\" OR \"business an",
             "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
           },
           {
+            "tag": "شرط أساسي",
+            "quote": "site:linkedin.com/posts (\"fresh\" OR \"junior\" OR \"entry level\" OR \"intern\" OR \"internship\" OR \"graduate\" OR \"0-1\") (\"data\" OR \"bi\" OR \"analytics\" OR \"business an",
+            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+          },
+          {
             "tag": "قبول فريش",
-            "quote": "(\"send your cv\" OR \"send cv\" OR \"hiring\" OR \"apply here\") (\"junior\" OR \"entry level\" OR \"fresh\") (\"data analyst\" OR \"bi analyst\" OR \"reporting analyst\" OR \"mis ",
+            "quote": "site:linkedin.com/posts (\"fresh\" OR \"junior\" OR \"entry level\" OR \"intern\" OR \"internship\" OR \"graduate\" OR \"0-1\") (\"data\" OR \"bi\" OR \"analytics\" OR \"business an",
             "cv": "خريج حديث مع 3+ مشاريع تحليل بيانات وتدريبات CIB وبنك القاهرة والبنك المركزي"
           }
         ],
@@ -100,95 +105,11 @@
         "status": "UNKNOWN",
         "summary": "العنوان غير مذكور"
       },
-      "discovered_at": "2026-12-13T08:18:39Z"
-    },
-    "f8f90db72370c60a": {
-      "id": "f8f90db72370c60a",
-      "family_id": "38c46e65070a",
-      "probable_duplicate_of": null,
-      "company": "RMG | ريناد المجد",
-      "title": "#System Analyst # – Government Projects",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/%23system-analyst-%23-%E2%80%93-government-projects-at-rmg-%D8%B1%D9%8A%D9%86%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D8%AC%D8%AF-4501775123"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/%23system-analyst-%23-%E2%80%93-government-projects-at-rmg-%D8%B1%D9%8A%D9%86%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D8%AC%D8%AF-4501775123",
-      "location": "Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-13",
-        "discovered_at": "2026-12-13T08:18:39Z",
-        "last_verified": "2026-12-13T08:18:39Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 37,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "#System Analyst # – Government Projects (Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Junior Systems Analyst",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
-          }
-        ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-13T08:18:39Z"
+      "discovered_at": "2026-12-14T00:19:08Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-07T03:54:00Z",
-      "published_at": "2026-12-07T03:54:00Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 1
-    },
     {
       "completed_at": "2026-12-07T14:27:17Z",
       "published_at": "2026-12-07T14:27:17Z",
@@ -529,6 +450,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 2
+    },
+    {
+      "completed_at": "2026-12-14T00:19:28Z",
+      "published_at": "2026-12-14T00:19:28Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 1
     }
   ]
 }
