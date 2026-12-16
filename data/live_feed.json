@@ -1,20 +1,20 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-15T12:20:00Z",
-    "feed_published_at": "2026-12-15T12:20:00Z",
+    "scan_completed_at": "2026-12-16T06:13:15Z",
+    "feed_published_at": "2026-12-16T06:13:15Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 7,
+    "total_active": 2,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (33 إعلان)",
-        "count": 33
+        "label": "نجح (30 إعلان)",
+        "count": 30
       },
       "indeed_google": {
         "state": "OK",
-        "label": "نجح (9 إعلان)",
-        "count": 9
+        "label": "نجح (11 إعلان)",
+        "count": 11
       },
       "hiring_posts": {
         "state": "FAILED",
@@ -44,27 +44,27 @@
     }
   },
   "jobs": {
-    "27f9e7baa0c057a9": {
-      "id": "27f9e7baa0c057a9",
+    "b74c03e4d5c4d203": {
+      "id": "b74c03e4d5c4d203",
       "family_id": "b5661dd665a2",
       "probable_duplicate_of": null,
       "company": "PepsiCo",
       "title": "SC Ops Asst Analyst",
       "sources": [
-        "LinkedIn Jobs"
+        "Indeed Egypt"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/sc-ops-asst-analyst-at-pepsico-4500705969"
+        "https://eg.indeed.com/viewjob?jk=8dbe3ece8bbfa7ec"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/sc-ops-asst-analyst-at-pepsico-4500705969",
-      "location": "New Cairo, Cairo, Egypt",
+      "primary_url": "https://eg.indeed.com/viewjob?jk=8dbe3ece8bbfa7ec",
+      "location": "القاهرة الجديدة, C, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
-        "first_published": "2026-12-15",
-        "discovered_at": "2026-12-15T12:19:44Z",
-        "last_verified": "2026-12-15T12:19:44Z",
+        "first_published": "2026-12-16",
+        "discovered_at": "2026-12-16T06:12:57Z",
+        "last_verified": "2026-12-16T06:12:57Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -73,316 +73,51 @@
         "egypt_status": "CONFIRMED"
       },
       "fit": {
-        "score": 38,
+        "score": 35,
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "SC Ops Asst Analyst (New Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "reason_first": "SC Ops Asst Analyst (القاهرة الجديدة, C, Egypt) · تصميم لوحات المتابعة والتقارير (Dashboards)",
         "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Business Operations Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+            "quote": "Responsibilities: **Functional Responsibilities** **Monitor service quality Equipment,Spare part, Maintanance & Refurbishment:** * Prepare monthly performance r",
+            "cv": "خبرة عملية في بناء لوحات تفاعلية عبر Power BI وTableau وExcel"
           }
         ],
         "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
       },
       "commute": {
-        "score": 52,
-        "one_way_min": 78,
+        "score": null,
+        "one_way_min": null,
         "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-15T12:19:44Z"
+      "discovered_at": "2026-12-16T06:12:57Z"
     },
-    "af96ffc3cc7369d9": {
-      "id": "af96ffc3cc7369d9",
-      "family_id": "b2f9fc5fc45f",
+    "be8457bb8ac9605b": {
+      "id": "be8457bb8ac9605b",
+      "family_id": "a2fd9ddf3be6",
       "probable_duplicate_of": null,
       "company": "PepsiCo",
-      "title": "Order Management Analyst",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/order-management-analyst-at-pepsico-4500714561"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/order-management-analyst-at-pepsico-4500714561",
-      "location": "New Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-15",
-        "discovered_at": "2026-12-15T12:19:44Z",
-        "last_verified": "2026-12-15T12:19:44Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Order Management Analyst (New Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Business Operations Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": 52,
-        "one_way_min": 78,
-        "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
-      },
-      "discovered_at": "2026-12-15T12:19:44Z"
-    },
-    "8c96bad829134a04": {
-      "id": "8c96bad829134a04",
-      "family_id": "0871edf80d27",
-      "probable_duplicate_of": null,
-      "company": "PwC Egypt Technology and Innovation Centre (ETIC)",
-      "title": "ETIC, Oracle Financial Consultant, Associate",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/etic-oracle-financial-consultant-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4500712258"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/etic-oracle-financial-consultant-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4500712258",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-15",
-        "discovered_at": "2026-12-15T12:19:44Z",
-        "last_verified": "2026-12-15T12:19:44Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 37,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "ETIC, Oracle Financial Consultant, Associate (Cairo, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Junior Business Analyst",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
-          }
-        ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-15T12:19:44Z"
-    },
-    "f4161975899d292d": {
-      "id": "f4161975899d292d",
-      "family_id": "fa7f6f2802dd",
-      "probable_duplicate_of": null,
-      "company": "Network International",
-      "title": "Technical Business Analyst",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/technical-business-analyst-at-network-international-4502642691"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/technical-business-analyst-at-network-international-4502642691",
-      "location": "Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-15",
-        "discovered_at": "2026-12-15T12:19:44Z",
-        "last_verified": "2026-12-15T12:19:44Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 37,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Technical Business Analyst (Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Technical Business Analyst.",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
-          }
-        ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-15T12:19:44Z"
-    },
-    "6a7d14d449070c4e": {
-      "id": "6a7d14d449070c4e",
-      "family_id": "03d13674aec4",
-      "probable_duplicate_of": null,
-      "company": "GamaLearn",
-      "title": "Technical Business Analyst",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/technical-business-analyst-at-gamalearn-4501451078"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/technical-business-analyst-at-gamalearn-4501451078",
-      "location": "Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-15",
-        "discovered_at": "2026-12-15T12:19:44Z",
-        "last_verified": "2026-12-15T12:19:44Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 37,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Technical Business Analyst (Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Technical Business Analyst.",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
-          }
-        ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-15T12:19:44Z"
-    },
-    "cd890801bbe40bdd": {
-      "id": "cd890801bbe40bdd",
-      "family_id": "e7fc068539b3",
-      "probable_duplicate_of": null,
-      "company": "DXC Technology",
-      "title": "SAP Project System Consultant",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/sap-project-system-consultant-at-dxc-technology-4502646639"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/sap-project-system-consultant-at-dxc-technology-4502646639",
-      "location": "Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-15",
-        "discovered_at": "2026-12-15T12:19:44Z",
-        "last_verified": "2026-12-15T12:19:44Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 37,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "SAP Project System Consultant (Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Systems Analyst",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
-          }
-        ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-15T12:19:44Z"
-    },
-    "345d2bbd2b8d4d15": {
-      "id": "345d2bbd2b8d4d15",
-      "family_id": "c9769f650590",
-      "probable_duplicate_of": null,
-      "company": "PepsiCo",
-      "title": "Supply Chain Planning Assistant Analyst",
+      "title": "SC Ops Assoc Analyst",
       "sources": [
         "Indeed Egypt"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.indeed.com/viewjob?jk=eb7d7b587ed30b17"
+        "https://eg.indeed.com/viewjob?jk=378810c2d72d408c"
       ],
-      "primary_url": "https://eg.indeed.com/viewjob?jk=eb7d7b587ed30b17",
+      "primary_url": "https://eg.indeed.com/viewjob?jk=378810c2d72d408c",
       "location": "القاهرة الجديدة, C, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
-        "first_published": "2026-12-15",
-        "discovered_at": "2026-12-15T12:19:44Z",
-        "last_verified": "2026-12-15T12:19:44Z",
+        "first_published": "2026-12-16",
+        "discovered_at": "2026-12-16T06:12:57Z",
+        "last_verified": "2026-12-16T06:12:57Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -407,42 +142,11 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-15T12:19:44Z"
+      "discovered_at": "2026-12-16T06:12:57Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-08T15:01:16Z",
-      "published_at": "2026-12-08T15:01:16Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 5
-    },
     {
       "completed_at": "2026-12-09T01:31:54Z",
       "published_at": "2026-12-09T01:31:54Z",
@@ -783,6 +487,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 7
+    },
+    {
+      "completed_at": "2026-12-16T06:13:15Z",
+      "published_at": "2026-12-16T06:13:15Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 2
     }
   ]
 }
