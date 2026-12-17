@@ -1,20 +1,20 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-16T23:38:53Z",
-    "feed_published_at": "2026-12-16T23:38:53Z",
+    "scan_completed_at": "2026-12-17T03:53:41Z",
+    "feed_published_at": "2026-12-17T03:53:41Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 8,
+    "total_active": 0,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (32 إعلان)",
-        "count": 32
+        "label": "نجح (36 إعلان)",
+        "count": 36
       },
       "indeed_google": {
         "state": "OK",
-        "label": "نجح (10 إعلان)",
-        "count": 10
+        "label": "نجح (9 إعلان)",
+        "count": 9
       },
       "hiring_posts": {
         "state": "FAILED",
@@ -43,441 +43,9 @@
       }
     }
   },
-  "jobs": {
-    "c6c370fc8424e214": {
-      "id": "c6c370fc8424e214",
-      "family_id": "89b11227f24d",
-      "probable_duplicate_of": null,
-      "company": "SEP System House Factory For Electric Panels",
-      "title": "Warehouse & Inventory (SCM)",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/warehouse-inventory-scm-at-sep-system-house-factory-for-electric-panels-4501130316"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/warehouse-inventory-scm-at-sep-system-house-factory-for-electric-panels-4501130316",
-      "location": "Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-16",
-        "discovered_at": "2026-12-16T23:38:32Z",
-        "last_verified": "2026-12-16T23:38:32Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Warehouse & Inventory (SCM) (Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Operations Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-16T23:38:32Z"
-    },
-    "8b53413747fd01ea": {
-      "id": "8b53413747fd01ea",
-      "family_id": "fee000133d2b",
-      "probable_duplicate_of": null,
-      "company": "Orascom Investment Holding",
-      "title": "Sales Ops Agenet - Blu EV",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/sales-ops-agenet-blu-ev-at-orascom-investment-holding-4502166084"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/sales-ops-agenet-blu-ev-at-orascom-investment-holding-4502166084",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-16",
-        "discovered_at": "2026-12-16T23:38:32Z",
-        "last_verified": "2026-12-16T23:38:32Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Sales Ops Agenet - Blu EV (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Sales Operations Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-16T23:38:32Z"
-    },
-    "3c0fcfbaf1fc575b": {
-      "id": "3c0fcfbaf1fc575b",
-      "family_id": "d902cca1f87b",
-      "probable_duplicate_of": null,
-      "company": "maids.cc - AI & Tech",
-      "title": "AI Business/Data Analyst",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/ai-business-data-analyst-at-maids-cc-ai-tech-4502152451"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/ai-business-data-analyst-at-maids-cc-ai-tech-4502152451",
-      "location": "Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-16",
-        "discovered_at": "2026-12-16T23:38:32Z",
-        "last_verified": "2026-12-16T23:38:32Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 37,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "AI Business/Data Analyst (Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Junior Business Analyst",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
-          }
-        ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-16T23:38:32Z"
-    },
-    "b74c03e4d5c4d203": {
-      "id": "b74c03e4d5c4d203",
-      "family_id": "b5661dd665a2",
-      "probable_duplicate_of": null,
-      "company": "PepsiCo",
-      "title": "SC Ops Asst Analyst",
-      "sources": [
-        "Indeed Egypt"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.indeed.com/viewjob?jk=8dbe3ece8bbfa7ec"
-      ],
-      "primary_url": "https://eg.indeed.com/viewjob?jk=8dbe3ece8bbfa7ec",
-      "location": "القاهرة الجديدة, C, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-16",
-        "discovered_at": "2026-12-16T23:38:32Z",
-        "last_verified": "2026-12-16T23:38:32Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 35,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "SC Ops Asst Analyst (القاهرة الجديدة, C, Egypt) · تصميم لوحات المتابعة والتقارير (Dashboards)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Responsibilities: **Functional Responsibilities** **Monitor service quality Equipment,Spare part, Maintanance & Refurbishment:** * Prepare monthly performance r",
-            "cv": "خبرة عملية في بناء لوحات تفاعلية عبر Power BI وTableau وExcel"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-16T23:38:32Z"
-    },
-    "ae9aed999020f425": {
-      "id": "ae9aed999020f425",
-      "family_id": "e86c54f504c7",
-      "probable_duplicate_of": null,
-      "company": "Siemens",
-      "title": "Project Cost Controller @Siemens Mobility Egypt",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/project-cost-controller-%40siemens-mobility-egypt-at-siemens-4485740920"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/project-cost-controller-%40siemens-mobility-egypt-at-siemens-4485740920",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-16",
-        "discovered_at": "2026-12-16T23:38:32Z",
-        "last_verified": "2026-12-16T23:38:32Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-16T23:38:32Z"
-    },
-    "be8457bb8ac9605b": {
-      "id": "be8457bb8ac9605b",
-      "family_id": "a2fd9ddf3be6",
-      "probable_duplicate_of": null,
-      "company": "PepsiCo",
-      "title": "SC Ops Assoc Analyst",
-      "sources": [
-        "Indeed Egypt"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.indeed.com/viewjob?jk=378810c2d72d408c"
-      ],
-      "primary_url": "https://eg.indeed.com/viewjob?jk=378810c2d72d408c",
-      "location": "القاهرة الجديدة, C, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-16",
-        "discovered_at": "2026-12-16T23:38:32Z",
-        "last_verified": "2026-12-16T23:38:32Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-16T23:38:32Z"
-    },
-    "8ce143c084d5dfe0": {
-      "id": "8ce143c084d5dfe0",
-      "family_id": "2f150e03bb74",
-      "probable_duplicate_of": null,
-      "company": "DXC Technology",
-      "title": "Temenos Functional Test Engineer",
-      "sources": [
-        "Indeed Egypt"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.indeed.com/viewjob?jk=0b2065a3dceae266"
-      ],
-      "primary_url": "https://eg.indeed.com/viewjob?jk=0b2065a3dceae266",
-      "location": "القاهرة, C, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-16",
-        "discovered_at": "2026-12-16T23:38:32Z",
-        "last_verified": "2026-12-16T23:38:32Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-16T23:38:32Z"
-    },
-    "b5b1c868d69d8a4c": {
-      "id": "b5b1c868d69d8a4c",
-      "family_id": "18d0c5ee9368",
-      "probable_duplicate_of": null,
-      "company": "NielsenIQ",
-      "title": "Project Coordinator",
-      "sources": [
-        "Indeed Egypt"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.indeed.com/viewjob?jk=a867566d8ee92ad9"
-      ],
-      "primary_url": "https://eg.indeed.com/viewjob?jk=a867566d8ee92ad9",
-      "location": "القاهرة, C, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-16",
-        "discovered_at": "2026-12-16T23:38:32Z",
-        "last_verified": "2026-12-16T23:38:32Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-16T23:38:32Z"
-    }
-  },
+  "jobs": {},
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-10T04:48:57Z",
-      "published_at": "2026-12-10T04:48:57Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 2
-    },
     {
       "completed_at": "2026-12-10T20:27:03Z",
       "published_at": "2026-12-10T20:27:03Z",
@@ -818,6 +386,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 8
+    },
+    {
+      "completed_at": "2026-12-17T03:53:41Z",
+      "published_at": "2026-12-17T03:53:41Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 0
     }
   ]
 }
