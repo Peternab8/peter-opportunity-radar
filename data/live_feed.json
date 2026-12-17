@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-17T03:53:41Z",
-    "feed_published_at": "2026-12-17T03:53:41Z",
+    "scan_completed_at": "2026-12-17T10:41:51Z",
+    "feed_published_at": "2026-12-17T10:41:51Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
     "total_active": 0,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (36 إعلان)",
-        "count": 36
+        "label": "نجح (37 إعلان)",
+        "count": 37
       },
       "indeed_google": {
         "state": "OK",
@@ -46,37 +46,6 @@
   "jobs": {},
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-10T20:27:03Z",
-      "published_at": "2026-12-10T20:27:03Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 9
-    },
     {
       "completed_at": "2026-12-11T10:43:54Z",
       "published_at": "2026-12-11T10:43:54Z",
@@ -390,6 +359,37 @@
     {
       "completed_at": "2026-12-17T03:53:41Z",
       "published_at": "2026-12-17T03:53:41Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 0
+    },
+    {
+      "completed_at": "2026-12-17T10:41:51Z",
+      "published_at": "2026-12-17T10:41:51Z",
       "queries_executed": [
         "Junior Reporting Analyst",
         "Reporting Analyst",
