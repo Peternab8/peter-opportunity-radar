@@ -1,20 +1,20 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-18T18:31:04Z",
-    "feed_published_at": "2026-12-18T18:31:04Z",
+    "scan_completed_at": "2026-12-18T22:32:33Z",
+    "feed_published_at": "2026-12-18T22:32:33Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
     "total_active": 2,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (34 إعلان)",
-        "count": 34
+        "label": "نجح (43 إعلان)",
+        "count": 43
       },
       "indeed_google": {
         "state": "OK",
-        "label": "نجح (6 إعلان)",
-        "count": 6
+        "label": "نجح (7 إعلان)",
+        "count": 7
       },
       "hiring_posts": {
         "state": "FAILED",
@@ -44,6 +44,69 @@
     }
   },
   "jobs": {
+    "f25c9fbe4d386141": {
+      "id": "f25c9fbe4d386141",
+      "family_id": "9df2b69afdad",
+      "probable_duplicate_of": null,
+      "company": "Micro Engineering Tech Inc",
+      "title": "Ai Engineering",
+      "sources": [
+        "Indeed Egypt"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.indeed.com/viewjob?jk=c0ffd8163981fae3"
+      ],
+      "primary_url": "https://eg.indeed.com/viewjob?jk=c0ffd8163981fae3",
+      "location": "القاهرة, C, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-18",
+        "discovered_at": "2026-12-18T22:32:11Z",
+        "last_verified": "2026-12-18T22:32:11Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 68,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Ai Engineering (القاهرة, C, Egypt) · SQL & قواعد البيانات العلائقية · Excel المتقدم وPower Query وVBA",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Junior Data Analyst | AI Graduate with skills in Python, Excel, SQL, and Machine Learning.",
+            "cv": "تصميم قاعدة بيانات 6+ كيانات (ERD) في مشروع NTI + تحليل 5,000 معاملة دفع رقمي بـ SQL"
+          },
+          {
+            "tag": "شرط أساسي",
+            "quote": "Junior Data Analyst | AI Graduate with skills in Python, Excel, SQL, and Machine Learning.",
+            "cv": "نظام حجز فعاليات فعلي بـ Excel/VBA وأتمتة رسائل التأكيد لـ 500–1,000 مشارك"
+          },
+          {
+            "tag": "شرط أساسي",
+            "quote": "Junior Data Analyst | AI Graduate with skills in Python, Excel, SQL, and Machine Learning.",
+            "cv": "تنظيف وتحليل استكشافي (EDA) لـ 5,000 معاملة في DEPI و1,000 سجل طلاب في NTI"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-18T22:32:11Z"
+    },
     "7e3fa443ab130efa": {
       "id": "7e3fa443ab130efa",
       "family_id": "63b8af009d7e",
@@ -63,8 +126,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-18",
-        "discovered_at": "2026-12-18T18:30:44Z",
-        "last_verified": "2026-12-18T18:30:44Z",
+        "discovered_at": "2026-12-18T22:32:11Z",
+        "last_verified": "2026-12-18T22:32:11Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -95,89 +158,11 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-18T18:30:44Z"
-    },
-    "90bbbccadc04c87d": {
-      "id": "90bbbccadc04c87d",
-      "family_id": "c2325d1d29b8",
-      "probable_duplicate_of": null,
-      "company": "Amazon",
-      "title": "Account Assistant",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/account-assistant-at-amazon-4502091144"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/account-assistant-at-amazon-4502091144",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-18",
-        "discovered_at": "2026-12-18T18:30:44Z",
-        "last_verified": "2026-12-18T18:30:44Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-18T18:30:44Z"
+      "discovered_at": "2026-12-18T22:32:11Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-15T12:20:00Z",
-      "published_at": "2026-12-15T12:20:00Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 7
-    },
     {
       "completed_at": "2026-12-16T06:13:15Z",
       "published_at": "2026-12-16T06:13:15Z",
@@ -491,6 +476,37 @@
     {
       "completed_at": "2026-12-18T18:31:04Z",
       "published_at": "2026-12-18T18:31:04Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 2
+    },
+    {
+      "completed_at": "2026-12-18T22:32:33Z",
+      "published_at": "2026-12-18T22:32:33Z",
       "queries_executed": [
         "Junior Reporting Analyst",
         "Reporting Analyst",
