@@ -1,20 +1,20 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-18T13:30:14Z",
-    "feed_published_at": "2026-12-18T13:30:14Z",
+    "scan_completed_at": "2026-12-18T18:31:04Z",
+    "feed_published_at": "2026-12-18T18:31:04Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 1,
+    "total_active": 2,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (48 إعلان)",
-        "count": 48
+        "label": "نجح (34 إعلان)",
+        "count": 34
       },
       "indeed_google": {
         "state": "OK",
-        "label": "نجح (8 إعلان)",
-        "count": 8
+        "label": "نجح (6 إعلان)",
+        "count": 6
       },
       "hiring_posts": {
         "state": "FAILED",
@@ -44,6 +44,59 @@
     }
   },
   "jobs": {
+    "7e3fa443ab130efa": {
+      "id": "7e3fa443ab130efa",
+      "family_id": "63b8af009d7e",
+      "probable_duplicate_of": null,
+      "company": "Property Finder",
+      "title": "Commercial Strategy & Operations Analyst",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/commercial-strategy-operations-analyst-at-property-finder-4484003942"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/commercial-strategy-operations-analyst-at-property-finder-4484003942",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-18",
+        "discovered_at": "2026-12-18T18:30:44Z",
+        "last_verified": "2026-12-18T18:30:44Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Commercial Strategy & Operations Analyst (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Commercial Strategy & Operations Analyst.",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-18T18:30:44Z"
+    },
     "90bbbccadc04c87d": {
       "id": "90bbbccadc04c87d",
       "family_id": "c2325d1d29b8",
@@ -63,8 +116,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-18",
-        "discovered_at": "2026-12-18T13:29:50Z",
-        "last_verified": "2026-12-18T13:29:50Z",
+        "discovered_at": "2026-12-18T18:30:44Z",
+        "last_verified": "2026-12-18T18:30:44Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -89,42 +142,11 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-18T13:29:50Z"
+      "discovered_at": "2026-12-18T18:30:44Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-14T15:02:40Z",
-      "published_at": "2026-12-14T15:02:40Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 4
-    },
     {
       "completed_at": "2026-12-15T12:20:00Z",
       "published_at": "2026-12-15T12:20:00Z",
@@ -465,6 +487,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 1
+    },
+    {
+      "completed_at": "2026-12-18T18:31:04Z",
+      "published_at": "2026-12-18T18:31:04Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 2
     }
   ]
 }
