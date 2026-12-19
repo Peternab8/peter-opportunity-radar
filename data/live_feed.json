@@ -1,20 +1,20 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-19T07:12:43Z",
-    "feed_published_at": "2026-12-19T07:12:43Z",
+    "scan_completed_at": "2026-12-19T13:42:57Z",
+    "feed_published_at": "2026-12-19T13:42:57Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 0,
+    "total_active": 1,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (34 إعلان)",
-        "count": 34
+        "label": "نجح (100 إعلان)",
+        "count": 100
       },
       "indeed_google": {
         "state": "OK",
-        "label": "نجح (8 إعلان)",
-        "count": 8
+        "label": "نجح (7 إعلان)",
+        "count": 7
       },
       "hiring_posts": {
         "state": "FAILED",
@@ -43,40 +43,57 @@
       }
     }
   },
-  "jobs": {},
+  "jobs": {
+    "ee8619332a80f541": {
+      "id": "ee8619332a80f541",
+      "family_id": "301c3bd42c71",
+      "probable_duplicate_of": null,
+      "company": "Astellas Pharma",
+      "title": "Finance Business Partner - Pharmaceuticals OR Life Sciences | Egypt",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/finance-business-partner-pharmaceuticals-or-life-sciences-egypt-at-astellas-pharma-4485827069"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/finance-business-partner-pharmaceuticals-or-life-sciences-egypt-at-astellas-pharma-4485827069",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-19",
+        "discovered_at": "2026-12-19T13:42:12Z",
+        "last_verified": "2026-12-19T13:42:12Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-19T13:42:12Z"
+    }
+  },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-16T23:38:53Z",
-      "published_at": "2026-12-16T23:38:53Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 8
-    },
     {
       "completed_at": "2026-12-17T03:53:41Z",
       "published_at": "2026-12-17T03:53:41Z",
@@ -417,6 +434,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 0
+    },
+    {
+      "completed_at": "2026-12-19T13:42:57Z",
+      "published_at": "2026-12-19T13:42:57Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 1
     }
   ]
 }
