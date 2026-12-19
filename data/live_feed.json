@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-19T17:58:48Z",
-    "feed_published_at": "2026-12-19T17:58:48Z",
+    "scan_completed_at": "2026-12-19T20:53:25Z",
+    "feed_published_at": "2026-12-19T20:53:25Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
     "total_active": 1,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (63 إعلان)",
-        "count": 63
+        "label": "نجح (80 إعلان)",
+        "count": 80
       },
       "indeed_google": {
         "state": "OK",
@@ -63,8 +63,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-19",
-        "discovered_at": "2026-12-19T17:58:17Z",
-        "last_verified": "2026-12-19T17:58:17Z",
+        "discovered_at": "2026-12-19T20:52:43Z",
+        "last_verified": "2026-12-19T20:52:43Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -73,14 +73,20 @@
         "egypt_status": "CONFIRMED"
       },
       "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
+        "score": 40,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+        "reason_first": "Finance Business Partner - Pharmaceuticals OR Life Sciences | Egypt (Cairo, Cairo, Egypt) · Power BI & لوحات المؤشرات",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Power BI Analyst",
+            "cv": "بناء KPI Dashboard تفاعلية لمشروع أداء الطلاب (1,000+ سجل) وتدريب NTI (120 ساعة)"
+          }
+        ],
+        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
       },
       "commute": {
         "score": null,
@@ -89,42 +95,11 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-19T17:58:17Z"
+      "discovered_at": "2026-12-19T20:52:43Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-17T10:41:51Z",
-      "published_at": "2026-12-17T10:41:51Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 0
-    },
     {
       "completed_at": "2026-12-17T17:00:26Z",
       "published_at": "2026-12-17T17:00:26Z",
@@ -438,6 +413,37 @@
     {
       "completed_at": "2026-12-19T17:58:48Z",
       "published_at": "2026-12-19T17:58:48Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 1
+    },
+    {
+      "completed_at": "2026-12-19T20:53:25Z",
+      "published_at": "2026-12-19T20:53:25Z",
       "queries_executed": [
         "Junior Reporting Analyst",
         "Reporting Analyst",
