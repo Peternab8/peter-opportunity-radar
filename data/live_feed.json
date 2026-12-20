@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-20T08:52:31Z",
-    "feed_published_at": "2026-12-20T08:52:31Z",
+    "scan_completed_at": "2026-12-20T14:58:03Z",
+    "feed_published_at": "2026-12-20T14:58:03Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 4,
+    "total_active": 8,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (89 إعلان)",
-        "count": 89
+        "label": "نجح (83 إعلان)",
+        "count": 83
       },
       "indeed_google": {
         "state": "OK",
@@ -44,6 +44,165 @@
     }
   },
   "jobs": {
+    "d1329068cca96b6d": {
+      "id": "d1329068cca96b6d",
+      "family_id": "7752909bedfb",
+      "probable_duplicate_of": null,
+      "company": "Hilton",
+      "title": "Group, Conference, and Events Sales Coordinator",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/group-conference-and-events-sales-coordinator-at-hilton-4504503782"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/group-conference-and-events-sales-coordinator-at-hilton-4504503782",
+      "location": "Alexandria, Alexandria, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-20",
+        "discovered_at": "2026-12-20T14:57:31Z",
+        "last_verified": "2026-12-20T14:57:31Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 50,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Group, Conference, and Events Sales Coordinator (Alexandria, Alexandria, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Sales Support Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-20T14:57:31Z"
+    },
+    "8201788a5902cb6a": {
+      "id": "8201788a5902cb6a",
+      "family_id": "4bfadb85c0e3",
+      "probable_duplicate_of": null,
+      "company": "Mavidenta Clinic",
+      "title": "CRM Data Management Coordinator",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/crm-data-management-coordinator-at-mavidenta-clinic-4502820555"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/crm-data-management-coordinator-at-mavidenta-clinic-4502820555",
+      "location": "Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-20",
+        "discovered_at": "2026-12-20T14:57:31Z",
+        "last_verified": "2026-12-20T14:57:31Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "CRM Data Management Coordinator (Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Sales Operations Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-20T14:57:31Z"
+    },
+    "118536ed7caf29a8": {
+      "id": "118536ed7caf29a8",
+      "family_id": "ca7ecc3a86c7",
+      "probable_duplicate_of": null,
+      "company": "Concentrix",
+      "title": "Microsoft D365 F&O Support Analyst FR/EN",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/microsoft-d365-f-o-support-analyst-fr-en-at-concentrix-4504516237"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/microsoft-d365-f-o-support-analyst-fr-en-at-concentrix-4504516237",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-20",
+        "discovered_at": "2026-12-20T14:57:31Z",
+        "last_verified": "2026-12-20T14:57:31Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Microsoft D365 F&O Support Analyst FR/EN (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "SFE Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-20T14:57:31Z"
+    },
     "e2f610d51d037bed": {
       "id": "e2f610d51d037bed",
       "family_id": "cd97d3c7b834",
@@ -63,8 +222,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-20",
-        "discovered_at": "2026-12-20T08:51:52Z",
-        "last_verified": "2026-12-20T08:51:52Z",
+        "discovered_at": "2026-12-20T14:57:31Z",
+        "last_verified": "2026-12-20T14:57:31Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -95,29 +254,82 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-20T08:51:52Z"
+      "discovered_at": "2026-12-20T14:57:31Z"
     },
-    "0a9c7afcb2d7ec5a": {
-      "id": "0a9c7afcb2d7ec5a",
-      "family_id": "d15447916587",
+    "c7db8738198bbb99": {
+      "id": "c7db8738198bbb99",
+      "family_id": "18d43d716ae2",
       "probable_duplicate_of": null,
-      "company": "I Solutions Technology ( IST )",
-      "title": "odoo implementation",
+      "company": "McKinsey & Company",
+      "title": "Knowledge Analyst - Procurement",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/odoo-implementation-at-i-solutions-technology-ist-4504510145"
+        "https://eg.linkedin.com/jobs/view/knowledge-analyst-procurement-at-mckinsey-company-4480108033"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/odoo-implementation-at-i-solutions-technology-ist-4504510145",
-      "location": "Alexandria, Egypt",
+      "primary_url": "https://eg.linkedin.com/jobs/view/knowledge-analyst-procurement-at-mckinsey-company-4480108033",
+      "location": "Cairo, Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-20",
-        "discovered_at": "2026-12-20T08:51:52Z",
-        "last_verified": "2026-12-20T08:51:52Z",
+        "discovered_at": "2026-12-20T14:57:31Z",
+        "last_verified": "2026-12-20T14:57:31Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Knowledge Analyst - Procurement (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Operations Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-20T14:57:31Z"
+    },
+    "d9c23ace70b1cc05": {
+      "id": "d9c23ace70b1cc05",
+      "family_id": "9f504c25bb1d",
+      "probable_duplicate_of": null,
+      "company": "JOIN Solutions",
+      "title": "Odoo Functional Consultant",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/odoo-functional-consultant-at-join-solutions-4503399888"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/odoo-functional-consultant-at-join-solutions-4503399888",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-20",
+        "discovered_at": "2026-12-20T14:57:31Z",
+        "last_verified": "2026-12-20T14:57:31Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -130,12 +342,12 @@
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "odoo implementation (Alexandria, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "reason_first": "Odoo Functional Consultant (Cairo, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
         "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Business Analyst",
+            "quote": "Systems Analyst",
             "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
           }
         ],
@@ -148,29 +360,29 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-20T08:51:52Z"
+      "discovered_at": "2026-12-20T14:57:31Z"
     },
-    "1ada23dc22fb5eb4": {
-      "id": "1ada23dc22fb5eb4",
-      "family_id": "f80e937d01d8",
+    "b3da20eaf7fd54f7": {
+      "id": "b3da20eaf7fd54f7",
+      "family_id": "2b97e2669518",
       "probable_duplicate_of": null,
-      "company": "CURVE",
-      "title": "Oracle EBS Finance and Projects",
+      "company": "AlRabat Business Group",
+      "title": "Odoo Functional Consultant",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/oracle-ebs-finance-and-projects-at-curve-4504503545"
+        "https://eg.linkedin.com/jobs/view/odoo-functional-consultant-at-alrabat-business-group-4504519076"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/oracle-ebs-finance-and-projects-at-curve-4504503545",
-      "location": "Cairo, Egypt",
+      "primary_url": "https://eg.linkedin.com/jobs/view/odoo-functional-consultant-at-alrabat-business-group-4504519076",
+      "location": "New Cairo, Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-20",
-        "discovered_at": "2026-12-20T08:51:52Z",
-        "last_verified": "2026-12-20T08:51:52Z",
+        "discovered_at": "2026-12-20T14:57:31Z",
+        "last_verified": "2026-12-20T14:57:31Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -183,47 +395,47 @@
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "Oracle EBS Finance and Projects (Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "reason_first": "Odoo Functional Consultant (New Cairo, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
         "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Junior Business Analyst",
+            "quote": "Systems Analyst",
             "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
           }
         ],
         "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
       },
       "commute": {
-        "score": null,
-        "one_way_min": null,
+        "score": 52,
+        "one_way_min": 78,
         "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+        "status": "ESTIMATED",
+        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
       },
-      "discovered_at": "2026-12-20T08:51:52Z"
+      "discovered_at": "2026-12-20T14:57:31Z"
     },
-    "6481ba1094dba36c": {
-      "id": "6481ba1094dba36c",
-      "family_id": "f3f18e37e455",
+    "5838da2b1e7afa2e": {
+      "id": "5838da2b1e7afa2e",
+      "family_id": "0c75f3294172",
       "probable_duplicate_of": null,
-      "company": "ASC COMPANY",
-      "title": "Sanior Tender head office and Cost Estimator-Cost analysis-BOQ Preparing-Cost Control",
+      "company": "Proleaders Company - شركة نخبة القادة",
+      "title": "Business Development Engineer - EMC",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/sanior-tender-head-office-and-cost-estimator-cost-analysis-boq-preparing-cost-control-4504509238"
+        "https://eg.linkedin.com/jobs/view/business-development-engineer-emc-at-proleaders-company-%D8%B4%D8%B1%D9%83%D8%A9-%D9%86%D8%AE%D8%A8%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%A9-4504514148"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/sanior-tender-head-office-and-cost-estimator-cost-analysis-boq-preparing-cost-control-4504509238",
-      "location": "Cairo, Egypt",
+      "primary_url": "https://eg.linkedin.com/jobs/view/business-development-engineer-emc-at-proleaders-company-%D8%B4%D8%B1%D9%83%D8%A9-%D9%86%D8%AE%D8%A8%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%A9-4504514148",
+      "location": "Giza, Al Jizah, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-20",
-        "discovered_at": "2026-12-20T08:51:52Z",
-        "last_verified": "2026-12-20T08:51:52Z",
+        "discovered_at": "2026-12-20T14:57:31Z",
+        "last_verified": "2026-12-20T14:57:31Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -242,48 +454,17 @@
         "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
       },
       "commute": {
-        "score": null,
-        "one_way_min": null,
+        "score": 80,
+        "one_way_min": 38,
         "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+        "status": "ESTIMATED",
+        "summary": "تقدير: الجيزة · حوالي ٣٨ دقيقة من شبرا (مترو خط ٢ مباشر) · أيام المكتب محتاجة تأكيد"
       },
-      "discovered_at": "2026-12-20T08:51:52Z"
+      "discovered_at": "2026-12-20T14:57:31Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-18T06:00:50Z",
-      "published_at": "2026-12-18T06:00:50Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 0
-    },
     {
       "completed_at": "2026-12-18T13:30:14Z",
       "published_at": "2026-12-18T13:30:14Z",
@@ -624,6 +805,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 4
+    },
+    {
+      "completed_at": "2026-12-20T14:58:03Z",
+      "published_at": "2026-12-20T14:58:03Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 8
     }
   ]
 }
