@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-19T23:39:19Z",
-    "feed_published_at": "2026-12-19T23:39:19Z",
+    "scan_completed_at": "2026-12-20T02:48:49Z",
+    "feed_published_at": "2026-12-20T02:48:49Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 3,
+    "total_active": 1,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (91 إعلان)",
-        "count": 91
+        "label": "نجح (50 إعلان)",
+        "count": 50
       },
       "indeed_google": {
         "state": "OK",
@@ -44,27 +44,27 @@
     }
   },
   "jobs": {
-    "69758b2a2126d7c0": {
-      "id": "69758b2a2126d7c0",
-      "family_id": "6355ddaa093f",
+    "e2f610d51d037bed": {
+      "id": "e2f610d51d037bed",
+      "family_id": "cd97d3c7b834",
       "probable_duplicate_of": null,
-      "company": "Oracle",
-      "title": "Oracle Consulting – Cloud SCM FreshGrad (Contractor for Pharos team)",
+      "company": "SiiRA",
+      "title": "Data Analyst",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-cloud-scm-freshgrad-contractor-for-pharos-team-at-oracle-4502572695"
+        "https://eg.linkedin.com/jobs/view/data-analyst-at-siira-4504389319"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-cloud-scm-freshgrad-contractor-for-pharos-team-at-oracle-4502572695",
+      "primary_url": "https://eg.linkedin.com/jobs/view/data-analyst-at-siira-4504389319",
       "location": "Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
-        "first_published": "2026-12-19",
-        "discovered_at": "2026-12-19T23:38:34Z",
-        "last_verified": "2026-12-19T23:38:34Z",
+        "first_published": "2026-12-20",
+        "discovered_at": "2026-12-20T02:48:23Z",
+        "last_verified": "2026-12-20T02:48:23Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -73,20 +73,14 @@
         "egypt_status": "CONFIRMED"
       },
       "fit": {
-        "score": 37,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
         "has_mandatory_conflict": false,
-        "reason_first": "Oracle Consulting – Cloud SCM FreshGrad (Contractor for Pharos team) (Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Junior Systems Analyst",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
-          }
-        ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
       },
       "commute": {
         "score": null,
@@ -95,148 +89,11 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-19T23:38:34Z"
-    },
-    "45cab1d2203a6b49": {
-      "id": "45cab1d2203a6b49",
-      "family_id": "934c66c4eea2",
-      "probable_duplicate_of": null,
-      "company": "Oracle",
-      "title": "Oracle Consulting – HCM Fusion FreshGrad - Contractor for Pharos team",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-hcm-fusion-freshgrad-contractor-for-pharos-team-at-oracle-4502564941"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/oracle-consulting-%E2%80%93-hcm-fusion-freshgrad-contractor-for-pharos-team-at-oracle-4502564941",
-      "location": "Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-19",
-        "discovered_at": "2026-12-19T23:38:34Z",
-        "last_verified": "2026-12-19T23:38:34Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 37,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Oracle Consulting – HCM Fusion FreshGrad - Contractor for Pharos team (Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Junior Systems Analyst",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
-          }
-        ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-19T23:38:34Z"
-    },
-    "ee8619332a80f541": {
-      "id": "ee8619332a80f541",
-      "family_id": "301c3bd42c71",
-      "probable_duplicate_of": null,
-      "company": "Astellas Pharma",
-      "title": "Finance Business Partner - Pharmaceuticals OR Life Sciences | Egypt",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/finance-business-partner-pharmaceuticals-or-life-sciences-egypt-at-astellas-pharma-4485827069"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/finance-business-partner-pharmaceuticals-or-life-sciences-egypt-at-astellas-pharma-4485827069",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-19",
-        "discovered_at": "2026-12-19T23:38:34Z",
-        "last_verified": "2026-12-19T23:38:34Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 35,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Finance Business Partner - Pharmaceuticals OR Life Sciences | Egypt (Cairo, Cairo, Egypt) · تصميم لوحات المتابعة والتقارير (Dashboards)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "KPI Analyst",
-            "cv": "خبرة عملية في بناء لوحات تفاعلية عبر Power BI وTableau وExcel"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-19T23:38:34Z"
+      "discovered_at": "2026-12-20T02:48:23Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-17T20:59:42Z",
-      "published_at": "2026-12-17T20:59:42Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 13
-    },
     {
       "completed_at": "2026-12-18T00:14:46Z",
       "published_at": "2026-12-18T00:14:46Z",
@@ -577,6 +434,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 3
+    },
+    {
+      "completed_at": "2026-12-20T02:48:49Z",
+      "published_at": "2026-12-20T02:48:49Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 1
     }
   ]
 }
