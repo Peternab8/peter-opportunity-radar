@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-20T14:58:03Z",
-    "feed_published_at": "2026-12-20T14:58:03Z",
+    "scan_completed_at": "2026-12-20T19:00:55Z",
+    "feed_published_at": "2026-12-20T19:00:55Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 8,
+    "total_active": 18,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (83 إعلان)",
-        "count": 83
+        "label": "نجح (111 إعلان)",
+        "count": 111
       },
       "indeed_google": {
         "state": "OK",
@@ -63,8 +63,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-20",
-        "discovered_at": "2026-12-20T14:57:31Z",
-        "last_verified": "2026-12-20T14:57:31Z",
+        "discovered_at": "2026-12-20T19:00:13Z",
+        "last_verified": "2026-12-20T19:00:13Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -95,29 +95,29 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-20T14:57:31Z"
+      "discovered_at": "2026-12-20T19:00:13Z"
     },
-    "8201788a5902cb6a": {
-      "id": "8201788a5902cb6a",
-      "family_id": "4bfadb85c0e3",
+    "ebb6374666d90e76": {
+      "id": "ebb6374666d90e76",
+      "family_id": "bbe47f23c43e",
       "probable_duplicate_of": null,
-      "company": "Mavidenta Clinic",
-      "title": "CRM Data Management Coordinator",
+      "company": "NOK Human Capital",
+      "title": "Junior Odoo Implementer",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/crm-data-management-coordinator-at-mavidenta-clinic-4502820555"
+        "https://eg.linkedin.com/jobs/view/junior-odoo-implementer-at-nok-human-capital-4504509892"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/crm-data-management-coordinator-at-mavidenta-clinic-4502820555",
-      "location": "Egypt",
+      "primary_url": "https://eg.linkedin.com/jobs/view/junior-odoo-implementer-at-nok-human-capital-4504509892",
+      "location": "Qesm El Maadi, Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-20",
-        "discovered_at": "2026-12-20T14:57:31Z",
-        "last_verified": "2026-12-20T14:57:31Z",
+        "discovered_at": "2026-12-20T19:00:13Z",
+        "last_verified": "2026-12-20T19:00:13Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -130,25 +130,25 @@
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "CRM Data Management Coordinator (Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "reason_first": "Junior Odoo Implementer (Qesm El Maadi, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
         "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Sales Operations Analyst",
+            "quote": "Junior SFE Analyst",
             "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
           }
         ],
         "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
       },
       "commute": {
-        "score": null,
-        "one_way_min": null,
+        "score": 80,
+        "one_way_min": 55,
         "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+        "status": "ESTIMATED",
+        "summary": "تقدير: المعادي · حوالي ٥٥ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
       },
-      "discovered_at": "2026-12-20T14:57:31Z"
+      "discovered_at": "2026-12-20T19:00:13Z"
     },
     "118536ed7caf29a8": {
       "id": "118536ed7caf29a8",
@@ -169,8 +169,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-20",
-        "discovered_at": "2026-12-20T14:57:31Z",
-        "last_verified": "2026-12-20T14:57:31Z",
+        "discovered_at": "2026-12-20T19:00:13Z",
+        "last_verified": "2026-12-20T19:00:13Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -188,7 +188,7 @@
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "SFE Analyst",
+            "quote": "Junior SFE Analyst",
             "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
           }
         ],
@@ -201,82 +201,29 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-20T14:57:31Z"
+      "discovered_at": "2026-12-20T19:00:13Z"
     },
-    "e2f610d51d037bed": {
-      "id": "e2f610d51d037bed",
-      "family_id": "cd97d3c7b834",
-      "probable_duplicate_of": null,
-      "company": "SiiRA",
-      "title": "Data Analyst",
+    "1adaf979401526e2": {
+      "id": "1adaf979401526e2",
+      "family_id": "7af6ebd34926",
+      "probable_duplicate_of": "87b79d40bf9d6707",
+      "company": "Hewlett Packard Enterprise",
+      "title": "Channel Sales & Operations Specialist",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/data-analyst-at-siira-4504389319"
+        "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504514810"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/data-analyst-at-siira-4504389319",
-      "location": "Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-20",
-        "discovered_at": "2026-12-20T14:57:31Z",
-        "last_verified": "2026-12-20T14:57:31Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Data Analyst (Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "SFE Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-20T14:57:31Z"
-    },
-    "c7db8738198bbb99": {
-      "id": "c7db8738198bbb99",
-      "family_id": "18d43d716ae2",
-      "probable_duplicate_of": null,
-      "company": "McKinsey & Company",
-      "title": "Knowledge Analyst - Procurement",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/knowledge-analyst-procurement-at-mckinsey-company-4480108033"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/knowledge-analyst-procurement-at-mckinsey-company-4480108033",
+      "primary_url": "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504514810",
       "location": "Cairo, Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-20",
-        "discovered_at": "2026-12-20T14:57:31Z",
-        "last_verified": "2026-12-20T14:57:31Z",
+        "discovered_at": "2026-12-20T19:00:13Z",
+        "last_verified": "2026-12-20T19:00:13Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -289,12 +236,12 @@
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "Knowledge Analyst - Procurement (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "reason_first": "Channel Sales & Operations Specialist (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
         "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Operations Analyst",
+            "quote": "Sales Force Effectiveness",
             "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
           }
         ],
@@ -307,7 +254,113 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-20T14:57:31Z"
+      "discovered_at": "2026-12-20T19:00:13Z"
+    },
+    "22c94a3a84575f14": {
+      "id": "22c94a3a84575f14",
+      "family_id": "7af6ebd34926",
+      "probable_duplicate_of": "87b79d40bf9d6707",
+      "company": "Hewlett Packard Enterprise",
+      "title": "Channel Sales & Operations Specialist",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504522587"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504522587",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-20",
+        "discovered_at": "2026-12-20T19:00:13Z",
+        "last_verified": "2026-12-20T19:00:13Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Channel Sales & Operations Specialist (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Sales Operations Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-20T19:00:13Z"
+    },
+    "85cb459b1a6096ef": {
+      "id": "85cb459b1a6096ef",
+      "family_id": "5110c07a1f44",
+      "probable_duplicate_of": null,
+      "company": "MIG Innovation Group",
+      "title": "Operational Specialist",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/operational-specialist-at-mig-innovation-group-4504516785"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/operational-specialist-at-mig-innovation-group-4504516785",
+      "location": "Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-20",
+        "discovered_at": "2026-12-20T19:00:13Z",
+        "last_verified": "2026-12-20T19:00:13Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 37,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Operational Specialist (Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Junior Business Analyst",
+            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+          }
+        ],
+        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-20T19:00:13Z"
     },
     "d9c23ace70b1cc05": {
       "id": "d9c23ace70b1cc05",
@@ -328,8 +381,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-20",
-        "discovered_at": "2026-12-20T14:57:31Z",
-        "last_verified": "2026-12-20T14:57:31Z",
+        "discovered_at": "2026-12-20T19:00:13Z",
+        "last_verified": "2026-12-20T19:00:13Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -347,7 +400,7 @@
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Systems Analyst",
+            "quote": "Junior Systems Analyst",
             "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
           }
         ],
@@ -360,29 +413,29 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-20T14:57:31Z"
+      "discovered_at": "2026-12-20T19:00:13Z"
     },
-    "b3da20eaf7fd54f7": {
-      "id": "b3da20eaf7fd54f7",
-      "family_id": "2b97e2669518",
+    "17b14c166286a2f3": {
+      "id": "17b14c166286a2f3",
+      "family_id": "deeb199229c9",
       "probable_duplicate_of": null,
-      "company": "AlRabat Business Group",
-      "title": "Odoo Functional Consultant",
+      "company": "Your Parts",
+      "title": "Product Owner",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/odoo-functional-consultant-at-alrabat-business-group-4504519076"
+        "https://eg.linkedin.com/jobs/view/product-owner-at-your-parts-4504510413"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/odoo-functional-consultant-at-alrabat-business-group-4504519076",
-      "location": "New Cairo, Cairo, Egypt",
+      "primary_url": "https://eg.linkedin.com/jobs/view/product-owner-at-your-parts-4504510413",
+      "location": "Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-20",
-        "discovered_at": "2026-12-20T14:57:31Z",
-        "last_verified": "2026-12-20T14:57:31Z",
+        "discovered_at": "2026-12-20T19:00:13Z",
+        "last_verified": "2026-12-20T19:00:13Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -395,25 +448,325 @@
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "Odoo Functional Consultant (New Cairo, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "reason_first": "Product Owner (Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
         "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Systems Analyst",
+            "quote": "Business Analyst",
             "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
           }
         ],
         "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
       },
       "commute": {
-        "score": 52,
-        "one_way_min": 78,
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-20T19:00:13Z"
+    },
+    "a8333a4e746021a8": {
+      "id": "a8333a4e746021a8",
+      "family_id": "e5569209fd47",
+      "probable_duplicate_of": null,
+      "company": "Allianz Egypt",
+      "title": "Application Support Specialist",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/application-support-specialist-at-allianz-egypt-4503613451"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/application-support-specialist-at-allianz-egypt-4503613451",
+      "location": "Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-20",
+        "discovered_at": "2026-12-20T19:00:13Z",
+        "last_verified": "2026-12-20T19:00:13Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 37,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Application Support Specialist (Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Junior Systems Analyst",
+            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+          }
+        ],
+        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-20T19:00:13Z"
+    },
+    "b1a81beea44afe1c": {
+      "id": "b1a81beea44afe1c",
+      "family_id": "791d1a7462b0",
+      "probable_duplicate_of": null,
+      "company": "Vodafone",
+      "title": "Office IT Tech Specialist",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/office-it-tech-specialist-at-vodafone-4502827606"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/office-it-tech-specialist-at-vodafone-4502827606",
+      "location": "Giza, Al Jizah, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-20",
+        "discovered_at": "2026-12-20T19:00:13Z",
+        "last_verified": "2026-12-20T19:00:13Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 37,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Office IT Tech Specialist (Giza, Al Jizah, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Junior Systems Analyst",
+            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+          }
+        ],
+        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+      },
+      "commute": {
+        "score": 80,
+        "one_way_min": 38,
         "days_per_week": null,
         "status": "ESTIMATED",
-        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
+        "summary": "تقدير: الجيزة · حوالي ٣٨ دقيقة من شبرا (مترو خط ٢ مباشر) · أيام المكتب محتاجة تأكيد"
       },
-      "discovered_at": "2026-12-20T14:57:31Z"
+      "discovered_at": "2026-12-20T19:00:13Z"
+    },
+    "f96d5b2189100d74": {
+      "id": "f96d5b2189100d74",
+      "family_id": "4f2c891dc7f8",
+      "probable_duplicate_of": null,
+      "company": "Orion Digital Solutions",
+      "title": "Integration Consultant (OMP)",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/integration-consultant-omp-at-orion-digital-solutions-4502818660"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/integration-consultant-omp-at-orion-digital-solutions-4502818660",
+      "location": "Heliopolis, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-20",
+        "discovered_at": "2026-12-20T19:00:13Z",
+        "last_verified": "2026-12-20T19:00:13Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 37,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Integration Consultant (OMP) (Heliopolis, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Junior Systems Analyst",
+            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+          }
+        ],
+        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+      },
+      "commute": {
+        "score": 80,
+        "one_way_min": 45,
+        "days_per_week": null,
+        "status": "ESTIMATED",
+        "summary": "تقدير: مصر الجديدة · حوالي ٤٥ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
+      },
+      "discovered_at": "2026-12-20T19:00:13Z"
+    },
+    "e2f610d51d037bed": {
+      "id": "e2f610d51d037bed",
+      "family_id": "cd97d3c7b834",
+      "probable_duplicate_of": null,
+      "company": "SiiRA",
+      "title": "Data Analyst",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/data-analyst-at-siira-4504389319"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/data-analyst-at-siira-4504389319",
+      "location": "Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-20",
+        "discovered_at": "2026-12-20T19:00:13Z",
+        "last_verified": "2026-12-20T19:00:13Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-20T19:00:13Z"
+    },
+    "c7db8738198bbb99": {
+      "id": "c7db8738198bbb99",
+      "family_id": "18d43d716ae2",
+      "probable_duplicate_of": null,
+      "company": "McKinsey & Company",
+      "title": "Knowledge Analyst - Procurement",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/knowledge-analyst-procurement-at-mckinsey-company-4480108033"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/knowledge-analyst-procurement-at-mckinsey-company-4480108033",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-20",
+        "discovered_at": "2026-12-20T19:00:13Z",
+        "last_verified": "2026-12-20T19:00:13Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-20T19:00:13Z"
+    },
+    "87b79d40bf9d6707": {
+      "id": "87b79d40bf9d6707",
+      "family_id": "7af6ebd34926",
+      "probable_duplicate_of": null,
+      "company": "Hewlett Packard Enterprise",
+      "title": "Channel Sales & Operations Specialist",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504514794"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504514794",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-20",
+        "discovered_at": "2026-12-20T19:00:13Z",
+        "last_verified": "2026-12-20T19:00:13Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-20T19:00:13Z"
     },
     "5838da2b1e7afa2e": {
       "id": "5838da2b1e7afa2e",
@@ -434,8 +787,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-20",
-        "discovered_at": "2026-12-20T14:57:31Z",
-        "last_verified": "2026-12-20T14:57:31Z",
+        "discovered_at": "2026-12-20T19:00:13Z",
+        "last_verified": "2026-12-20T19:00:13Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -460,42 +813,152 @@
         "status": "ESTIMATED",
         "summary": "تقدير: الجيزة · حوالي ٣٨ دقيقة من شبرا (مترو خط ٢ مباشر) · أيام المكتب محتاجة تأكيد"
       },
-      "discovered_at": "2026-12-20T14:57:31Z"
+      "discovered_at": "2026-12-20T19:00:13Z"
+    },
+    "1661ffb66df3e7c2": {
+      "id": "1661ffb66df3e7c2",
+      "family_id": "690771eab883",
+      "probable_duplicate_of": null,
+      "company": "Hitachi Energy",
+      "title": "Tender/Quotation Specialist",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/tender-quotation-specialist-at-hitachi-energy-4504532096"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/tender-quotation-specialist-at-hitachi-energy-4504532096",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-20",
+        "discovered_at": "2026-12-20T19:00:13Z",
+        "last_verified": "2026-12-20T19:00:13Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-20T19:00:13Z"
+    },
+    "ecb602be9a4c0c7a": {
+      "id": "ecb602be9a4c0c7a",
+      "family_id": "5a942eff2400",
+      "probable_duplicate_of": null,
+      "company": "iNova Pharmaceuticals",
+      "title": "Market Demand Planner (Egypt)",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/market-demand-planner-egypt-at-inova-pharmaceuticals-4487601621"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/market-demand-planner-egypt-at-inova-pharmaceuticals-4487601621",
+      "location": "New Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-20",
+        "discovered_at": "2026-12-20T19:00:13Z",
+        "last_verified": "2026-12-20T19:00:13Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": 52,
+        "one_way_min": 78,
+        "days_per_week": null,
+        "status": "ESTIMATED",
+        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
+      },
+      "discovered_at": "2026-12-20T19:00:13Z"
+    },
+    "ccdad8e9ffae087f": {
+      "id": "ccdad8e9ffae087f",
+      "family_id": "938fd51564a2",
+      "probable_duplicate_of": null,
+      "company": "RED Consultancy",
+      "title": "Sales Marketing Freelancer",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/sales-marketing-freelancer-at-red-consultancy-4504526163"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/sales-marketing-freelancer-at-red-consultancy-4504526163",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-20",
+        "discovered_at": "2026-12-20T19:00:13Z",
+        "last_verified": "2026-12-20T19:00:13Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-20T19:00:13Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-18T13:30:14Z",
-      "published_at": "2026-12-18T13:30:14Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 1
-    },
     {
       "completed_at": "2026-12-18T18:31:04Z",
       "published_at": "2026-12-18T18:31:04Z",
@@ -836,6 +1299,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 8
+    },
+    {
+      "completed_at": "2026-12-20T19:00:55Z",
+      "published_at": "2026-12-20T19:00:55Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 18
     }
   ]
 }
