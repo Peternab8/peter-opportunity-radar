@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-20T02:48:49Z",
-    "feed_published_at": "2026-12-20T02:48:49Z",
+    "scan_completed_at": "2026-12-20T08:52:31Z",
+    "feed_published_at": "2026-12-20T08:52:31Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 1,
+    "total_active": 4,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (50 إعلان)",
-        "count": 50
+        "label": "نجح (89 إعلان)",
+        "count": 89
       },
       "indeed_google": {
         "state": "OK",
@@ -63,8 +63,167 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-20",
-        "discovered_at": "2026-12-20T02:48:23Z",
-        "last_verified": "2026-12-20T02:48:23Z",
+        "discovered_at": "2026-12-20T08:51:52Z",
+        "last_verified": "2026-12-20T08:51:52Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Data Analyst (Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "SFE Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-20T08:51:52Z"
+    },
+    "0a9c7afcb2d7ec5a": {
+      "id": "0a9c7afcb2d7ec5a",
+      "family_id": "d15447916587",
+      "probable_duplicate_of": null,
+      "company": "I Solutions Technology ( IST )",
+      "title": "odoo implementation",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/odoo-implementation-at-i-solutions-technology-ist-4504510145"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/odoo-implementation-at-i-solutions-technology-ist-4504510145",
+      "location": "Alexandria, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-20",
+        "discovered_at": "2026-12-20T08:51:52Z",
+        "last_verified": "2026-12-20T08:51:52Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 37,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "odoo implementation (Alexandria, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Business Analyst",
+            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+          }
+        ],
+        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-20T08:51:52Z"
+    },
+    "1ada23dc22fb5eb4": {
+      "id": "1ada23dc22fb5eb4",
+      "family_id": "f80e937d01d8",
+      "probable_duplicate_of": null,
+      "company": "CURVE",
+      "title": "Oracle EBS Finance and Projects",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/oracle-ebs-finance-and-projects-at-curve-4504503545"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/oracle-ebs-finance-and-projects-at-curve-4504503545",
+      "location": "Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-20",
+        "discovered_at": "2026-12-20T08:51:52Z",
+        "last_verified": "2026-12-20T08:51:52Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 37,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Oracle EBS Finance and Projects (Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Junior Business Analyst",
+            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+          }
+        ],
+        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-20T08:51:52Z"
+    },
+    "6481ba1094dba36c": {
+      "id": "6481ba1094dba36c",
+      "family_id": "f3f18e37e455",
+      "probable_duplicate_of": null,
+      "company": "ASC COMPANY",
+      "title": "Sanior Tender head office and Cost Estimator-Cost analysis-BOQ Preparing-Cost Control",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/sanior-tender-head-office-and-cost-estimator-cost-analysis-boq-preparing-cost-control-4504509238"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/sanior-tender-head-office-and-cost-estimator-cost-analysis-boq-preparing-cost-control-4504509238",
+      "location": "Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-20",
+        "discovered_at": "2026-12-20T08:51:52Z",
+        "last_verified": "2026-12-20T08:51:52Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -89,42 +248,11 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-20T02:48:23Z"
+      "discovered_at": "2026-12-20T08:51:52Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-18T00:14:46Z",
-      "published_at": "2026-12-18T00:14:46Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 0
-    },
     {
       "completed_at": "2026-12-18T06:00:50Z",
       "published_at": "2026-12-18T06:00:50Z",
@@ -465,6 +593,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 1
+    },
+    {
+      "completed_at": "2026-12-20T08:52:31Z",
+      "published_at": "2026-12-20T08:52:31Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 4
     }
   ]
 }
