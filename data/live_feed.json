@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-21T01:42:35Z",
-    "feed_published_at": "2026-12-21T01:42:35Z",
+    "scan_completed_at": "2026-12-21T08:04:24Z",
+    "feed_published_at": "2026-12-21T08:04:24Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 0,
+    "total_active": 3,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (50 إعلان)",
-        "count": 50
+        "label": "نجح (73 إعلان)",
+        "count": 73
       },
       "indeed_google": {
         "state": "OK",
@@ -43,40 +43,157 @@
       }
     }
   },
-  "jobs": {},
+  "jobs": {
+    "49d475a6ee977db7": {
+      "id": "49d475a6ee977db7",
+      "family_id": "d902cca1f87b",
+      "probable_duplicate_of": null,
+      "company": "maids.cc - AI & Tech",
+      "title": "AI Business/Data Analyst",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/ai-business-data-analyst-at-maids-cc-ai-tech-4503653419"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/ai-business-data-analyst-at-maids-cc-ai-tech-4503653419",
+      "location": "Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-21",
+        "discovered_at": "2026-12-21T08:03:53Z",
+        "last_verified": "2026-12-21T08:03:53Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "AI Business/Data Analyst (Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "SFE Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-21T08:03:53Z"
+    },
+    "0d05a3f7d16fcf94": {
+      "id": "0d05a3f7d16fcf94",
+      "family_id": "f6f6313d5a84",
+      "probable_duplicate_of": null,
+      "company": "rockdal Construction",
+      "title": "Capex Control Engineer",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/capex-control-engineer-at-rockdal-construction-4504562627"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/capex-control-engineer-at-rockdal-construction-4504562627",
+      "location": "Al Jizah, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-21",
+        "discovered_at": "2026-12-21T08:03:53Z",
+        "last_verified": "2026-12-21T08:03:53Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-21T08:03:53Z"
+    },
+    "b4674bcd14379c8c": {
+      "id": "b4674bcd14379c8c",
+      "family_id": "d9cc81baf836",
+      "probable_duplicate_of": null,
+      "company": "Jade Textile",
+      "title": "Follow up Inventory",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/follow-up-inventory-at-jade-textile-4503659229"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/follow-up-inventory-at-jade-textile-4503659229",
+      "location": "Ismailia, Al Isma'iliyah, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-21",
+        "discovered_at": "2026-12-21T08:03:53Z",
+        "last_verified": "2026-12-21T08:03:53Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-21T08:03:53Z"
+    }
+  },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-19T01:47:12Z",
-      "published_at": "2026-12-19T01:47:12Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 0
-    },
     {
       "completed_at": "2026-12-19T07:12:43Z",
       "published_at": "2026-12-19T07:12:43Z",
@@ -417,6 +534,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 0
+    },
+    {
+      "completed_at": "2026-12-21T08:04:24Z",
+      "published_at": "2026-12-21T08:04:24Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 3
     }
   ]
 }
