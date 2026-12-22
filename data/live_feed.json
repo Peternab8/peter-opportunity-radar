@@ -1,25 +1,25 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-21T18:23:25Z",
-    "feed_published_at": "2026-12-21T18:23:25Z",
+    "scan_completed_at": "2026-12-22T01:05:22Z",
+    "feed_published_at": "2026-12-22T01:05:22Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 16,
+    "total_active": 4,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (77 إعلان)",
-        "count": 77
+        "label": "نجح (31 إعلان)",
+        "count": 31
       },
       "indeed_google": {
         "state": "OK",
-        "label": "نجح (7 إعلان)",
-        "count": 7
+        "label": "نجح (6 إعلان)",
+        "count": 6
       },
       "hiring_posts": {
-        "state": "FAILED",
-        "label": "تعذّر الوصول للبوستات",
-        "count": 0
+        "state": "OK",
+        "label": "نجح (4 بوست)",
+        "count": 4
       },
       "egypt_companies": {
         "state": "OK_ZERO",
@@ -44,679 +44,243 @@
     }
   },
   "jobs": {
-    "49d475a6ee977db7": {
-      "id": "49d475a6ee977db7",
-      "family_id": "d902cca1f87b",
+    "9c464162df1368d6": {
+      "id": "9c464162df1368d6",
+      "family_id": "86b61dd3f951",
       "probable_duplicate_of": null,
-      "company": "maids.cc - AI & Tech",
-      "title": "AI Business/Data Analyst",
+      "company": "بوست توظيف (بحث مباشر)",
+      "title": "بنك فلسطين | الخدمات الرقمية للأعمال والشركات",
       "sources": [
-        "LinkedIn Jobs"
+        "بوستات التوظيف"
       ],
-      "source_category": "job_board",
+      "source_category": "hiring_posts",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/ai-business-data-analyst-at-maids-cc-ai-tech-4503653419"
+        "https://www.bankofpalestine.com/ar/business/electronic-services/online-banking"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/ai-business-data-analyst-at-maids-cc-ai-tech-4503653419",
-      "location": "Egypt",
+      "primary_url": "https://www.bankofpalestine.com/ar/business/electronic-services/online-banking",
+      "location": null,
       "work_mode": null,
       "is_training": false,
       "receipt": {
-        "first_published": "2026-12-21",
-        "discovered_at": "2026-12-21T18:22:40Z",
-        "last_verified": "2026-12-21T18:22:40Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
+        "first_published": null,
+        "discovered_at": "2026-12-22T01:05:01Z",
+        "last_verified": "2026-12-22T01:05:01Z",
+        "apply_state": "NEEDS_VERIFICATION",
+        "apply_state_ar": "محتاج تحقق",
+        "action_label": "افتح الرابط",
         "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
+        "egypt_eligibility": "العنوان غير مذكور",
+        "egypt_status": "UNKNOWN"
       },
       "fit": {
-        "score": 38,
+        "score": 77,
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "AI Business/Data Analyst (Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "reason_first": "بنك فلسطين | الخدمات الرقمية للأعمال والشركات · متابعة الأداء والتقارير التجارية (SFE / Operations) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "caveat_first": "يقبل حديثي التخرج صراحة",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "SFE Analyst",
+            "quote": "site:linkedin.com/posts (\"fresh\" OR \"junior\" OR \"entry level\" OR \"intern\" OR \"internship\" OR \"graduate\" OR \"0-1\") (\"data\" OR \"bi\" OR \"analytics\" OR \"business an",
             "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-21T18:22:40Z"
-    },
-    "4e41b1274b7e5819": {
-      "id": "4e41b1274b7e5819",
-      "family_id": "3b9ffe06e104",
-      "probable_duplicate_of": null,
-      "company": "MAGRABi Retail Group",
-      "title": "Executive - Enterprise Systems Delivery - Finance",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/executive-enterprise-systems-delivery-finance-at-magrabi-retail-group-4504585344"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/executive-enterprise-systems-delivery-finance-at-magrabi-retail-group-4504585344",
-      "location": "New Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-21",
-        "discovered_at": "2026-12-21T18:22:40Z",
-        "last_verified": "2026-12-21T18:22:40Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Executive - Enterprise Systems Delivery - Finance (New Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
+          },
           {
             "tag": "شرط أساسي",
-            "quote": "Junior SFE Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": 52,
-        "one_way_min": 78,
-        "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
-      },
-      "discovered_at": "2026-12-21T18:22:40Z"
-    },
-    "e9e9820f72f6d1b8": {
-      "id": "e9e9820f72f6d1b8",
-      "family_id": "37fb5b4f1f3c",
-      "probable_duplicate_of": null,
-      "company": "Ingram Micro",
-      "title": "Sales Operation Specialist / Egypt",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/sales-operation-specialist-egypt-at-ingram-micro-4471301113"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/sales-operation-specialist-egypt-at-ingram-micro-4471301113",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-21",
-        "discovered_at": "2026-12-21T18:22:40Z",
-        "last_verified": "2026-12-21T18:22:40Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Sales Operation Specialist / Egypt (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Sales Operations Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-21T18:22:40Z"
-    },
-    "0e75a94a4314adfa": {
-      "id": "0e75a94a4314adfa",
-      "family_id": "afdec205aa0b",
-      "probable_duplicate_of": null,
-      "company": "MAC for Mobility Manufacturing",
-      "title": "IE & Operational Excellence Engineer",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/ie-operational-excellence-engineer-at-mac-for-mobility-manufacturing-4502867996"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/ie-operational-excellence-engineer-at-mac-for-mobility-manufacturing-4502867996",
-      "location": "6th of October, Al Jizah, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-21",
-        "discovered_at": "2026-12-21T18:22:40Z",
-        "last_verified": "2026-12-21T18:22:40Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "IE & Operational Excellence Engineer (6th of October, Al Jizah, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Operations Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": 52,
-        "one_way_min": 85,
-        "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: ٦ أكتوبر · حوالي ٨٥ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
-      },
-      "discovered_at": "2026-12-21T18:22:40Z"
-    },
-    "b4674bcd14379c8c": {
-      "id": "b4674bcd14379c8c",
-      "family_id": "d9cc81baf836",
-      "probable_duplicate_of": null,
-      "company": "Jade Textile",
-      "title": "Follow up Inventory",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/follow-up-inventory-at-jade-textile-4503659229"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/follow-up-inventory-at-jade-textile-4503659229",
-      "location": "Ismailia, Al Isma'iliyah, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-21",
-        "discovered_at": "2026-12-21T18:22:40Z",
-        "last_verified": "2026-12-21T18:22:40Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Follow up Inventory (Ismailia, Al Isma'iliyah, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Operations Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-21T18:22:40Z"
-    },
-    "e9c15a46e84c7ad5": {
-      "id": "e9c15a46e84c7ad5",
-      "family_id": "764a130021ef",
-      "probable_duplicate_of": null,
-      "company": "Confidential",
-      "title": "L1 Application Support Technical Analyst",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/l1-application-support-technical-analyst-at-confidential-4504028018"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/l1-application-support-technical-analyst-at-confidential-4504028018",
-      "location": "Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-21",
-        "discovered_at": "2026-12-21T18:22:40Z",
-        "last_verified": "2026-12-21T18:22:40Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "L1 Application Support Technical Analyst (Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "SFE Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-21T18:22:40Z"
-    },
-    "60498bf96da59c53": {
-      "id": "60498bf96da59c53",
-      "family_id": "ca7ecc3a86c7",
-      "probable_duplicate_of": null,
-      "company": "Concentrix",
-      "title": "Microsoft D365 F&O Support Analyst FR/EN",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/microsoft-d365-f-o-support-analyst-fr-en-at-concentrix-4504842423"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/microsoft-d365-f-o-support-analyst-fr-en-at-concentrix-4504842423",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-21",
-        "discovered_at": "2026-12-21T18:22:40Z",
-        "last_verified": "2026-12-21T18:22:40Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Microsoft D365 F&O Support Analyst FR/EN (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "SFE Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-21T18:22:40Z"
-    },
-    "ff6de57e356c00a2": {
-      "id": "ff6de57e356c00a2",
-      "family_id": "f6e703d00fc5",
-      "probable_duplicate_of": null,
-      "company": "Keys Recruiters",
-      "title": "HRIS & Payroll Systems Specialist",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/hris-payroll-systems-specialist-at-keys-recruiters-4504017327"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/hris-payroll-systems-specialist-at-keys-recruiters-4504017327",
-      "location": "Qesm El Maadi, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-21",
-        "discovered_at": "2026-12-21T18:22:40Z",
-        "last_verified": "2026-12-21T18:22:40Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "HRIS & Payroll Systems Specialist (Qesm El Maadi, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Junior SFE Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": 80,
-        "one_way_min": 55,
-        "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: المعادي · حوالي ٥٥ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
-      },
-      "discovered_at": "2026-12-21T18:22:40Z"
-    },
-    "c636181456d7cdb8": {
-      "id": "c636181456d7cdb8",
-      "family_id": "135fc67710bb",
-      "probable_duplicate_of": null,
-      "company": "Korn Ferry",
-      "title": "SAP OCM Consultant",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/sap-ocm-consultant-at-korn-ferry-4504592018"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/sap-ocm-consultant-at-korn-ferry-4504592018",
-      "location": "Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-21",
-        "discovered_at": "2026-12-21T18:22:40Z",
-        "last_verified": "2026-12-21T18:22:40Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "SAP OCM Consultant (Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "SFE Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-21T18:22:40Z"
-    },
-    "41ab25f1c7bd8f6b": {
-      "id": "41ab25f1c7bd8f6b",
-      "family_id": "c3b2ab6aeff6",
-      "probable_duplicate_of": null,
-      "company": "Abu Dhabi Islamic Bank - Egypt",
-      "title": "Technology Enterprise Applications Implementation Specialist",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/technology-enterprise-applications-implementation-specialist-at-abu-dhabi-islamic-bank-egypt-4503114130"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/technology-enterprise-applications-implementation-specialist-at-abu-dhabi-islamic-bank-egypt-4503114130",
-      "location": "Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-21",
-        "discovered_at": "2026-12-21T18:22:40Z",
-        "last_verified": "2026-12-21T18:22:40Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 37,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Technology Enterprise Applications Implementation Specialist (Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Systems Analyst",
+            "quote": "site:linkedin.com/posts (\"fresh\" OR \"junior\" OR \"entry level\" OR \"intern\" OR \"internship\" OR \"graduate\" OR \"0-1\") (\"data\" OR \"bi\" OR \"analytics\" OR \"business an",
             "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+          },
+          {
+            "tag": "قبول فريش",
+            "quote": "site:linkedin.com/posts (\"fresh\" OR \"junior\" OR \"entry level\" OR \"intern\" OR \"internship\" OR \"graduate\" OR \"0-1\") (\"data\" OR \"bi\" OR \"analytics\" OR \"business an",
+            "cv": "خريج حديث مع 3+ مشاريع تحليل بيانات وتدريبات CIB وبنك القاهرة والبنك المركزي"
           }
         ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+        "recommended_project": "مشروع DEPI لتحليل 5,000 معاملة دفع رقمي (Python, SQL, Tableau)"
       },
       "commute": {
         "score": null,
         "one_way_min": null,
         "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+        "status": "UNKNOWN",
+        "summary": "العنوان غير مذكور"
       },
-      "discovered_at": "2026-12-21T18:22:40Z"
+      "discovered_at": "2026-12-22T01:05:01Z"
     },
-    "20fb35ba3454bbbe": {
-      "id": "20fb35ba3454bbbe",
-      "family_id": "94f0727e764e",
+    "27b1f1b2fe1ab65e": {
+      "id": "27b1f1b2fe1ab65e",
+      "family_id": "6bf503ad3b57",
       "probable_duplicate_of": null,
-      "company": "Al-Futtaim",
-      "title": "IT Analyst | IKEA | Cairo Festival City",
+      "company": "بوست توظيف (بحث مباشر)",
+      "title": "الإنترنت البنكي للأعمال | بنك فلسطين",
       "sources": [
-        "LinkedIn Jobs"
+        "بوستات التوظيف"
       ],
-      "source_category": "job_board",
+      "source_category": "hiring_posts",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/it-analyst-ikea-cairo-festival-city-at-al-futtaim-4480895610"
+        "https://bankofpalestine.com/ar/business/electronic-services/digital-banking/business-internet-banking"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/it-analyst-ikea-cairo-festival-city-at-al-futtaim-4480895610",
-      "location": "Cairo, Cairo, Egypt",
+      "primary_url": "https://bankofpalestine.com/ar/business/electronic-services/digital-banking/business-internet-banking",
+      "location": null,
       "work_mode": null,
       "is_training": false,
       "receipt": {
-        "first_published": "2026-12-21",
-        "discovered_at": "2026-12-21T18:22:40Z",
-        "last_verified": "2026-12-21T18:22:40Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
+        "first_published": null,
+        "discovered_at": "2026-12-22T01:05:01Z",
+        "last_verified": "2026-12-22T01:05:01Z",
+        "apply_state": "NEEDS_VERIFICATION",
+        "apply_state_ar": "محتاج تحقق",
+        "action_label": "افتح الرابط",
         "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
+        "egypt_eligibility": "العنوان غير مذكور",
+        "egypt_status": "UNKNOWN"
       },
       "fit": {
-        "score": 37,
+        "score": 77,
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "IT Analyst | IKEA | Cairo Festival City (Cairo, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "reason_first": "الإنترنت البنكي للأعمال | بنك فلسطين · متابعة الأداء والتقارير التجارية (SFE / Operations) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "caveat_first": "يقبل حديثي التخرج صراحة",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Systems Analyst",
+            "quote": "site:linkedin.com/posts (\"fresh\" OR \"junior\" OR \"entry level\" OR \"intern\" OR \"internship\" OR \"graduate\" OR \"0-1\") (\"data\" OR \"bi\" OR \"analytics\" OR \"business an",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          },
+          {
+            "tag": "شرط أساسي",
+            "quote": "site:linkedin.com/posts (\"fresh\" OR \"junior\" OR \"entry level\" OR \"intern\" OR \"internship\" OR \"graduate\" OR \"0-1\") (\"data\" OR \"bi\" OR \"analytics\" OR \"business an",
             "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+          },
+          {
+            "tag": "قبول فريش",
+            "quote": "site:linkedin.com/posts (\"fresh\" OR \"junior\" OR \"entry level\" OR \"intern\" OR \"internship\" OR \"graduate\" OR \"0-1\") (\"data\" OR \"bi\" OR \"analytics\" OR \"business an",
+            "cv": "خريج حديث مع 3+ مشاريع تحليل بيانات وتدريبات CIB وبنك القاهرة والبنك المركزي"
           }
         ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+        "recommended_project": "مشروع DEPI لتحليل 5,000 معاملة دفع رقمي (Python, SQL, Tableau)"
       },
       "commute": {
         "score": null,
         "one_way_min": null,
         "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+        "status": "UNKNOWN",
+        "summary": "العنوان غير مذكور"
       },
-      "discovered_at": "2026-12-21T18:22:40Z"
+      "discovered_at": "2026-12-22T01:05:01Z"
     },
-    "c4a9529cf16f36ff": {
-      "id": "c4a9529cf16f36ff",
-      "family_id": "c4ccce4b446e",
+    "57f55022e439713a": {
+      "id": "57f55022e439713a",
+      "family_id": "49c1b0f53d37",
       "probable_duplicate_of": null,
-      "company": "FlairsTech",
-      "title": "Finance Business Partner",
+      "company": "بوست توظيف (بحث مباشر)",
+      "title": "Eduva",
       "sources": [
-        "LinkedIn Jobs"
+        "بوستات التوظيف"
       ],
-      "source_category": "job_board",
+      "source_category": "hiring_posts",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/finance-business-partner-at-flairstech-4503103031"
+        "mailto:contact@eduva.com"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/finance-business-partner-at-flairstech-4503103031",
-      "location": "Qesm El Maadi, Cairo, Egypt",
+      "primary_url": "mailto:contact@eduva.com",
+      "location": null,
       "work_mode": null,
       "is_training": false,
       "receipt": {
-        "first_published": "2026-12-21",
-        "discovered_at": "2026-12-21T18:22:40Z",
-        "last_verified": "2026-12-21T18:22:40Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
+        "first_published": null,
+        "discovered_at": "2026-12-22T01:05:01Z",
+        "last_verified": "2026-12-22T01:05:01Z",
+        "apply_state": "NEEDS_VERIFICATION",
+        "apply_state_ar": "محتاج تحقق",
+        "action_label": "تفاصيل",
         "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
+        "egypt_eligibility": "العنوان غير مذكور",
+        "egypt_status": "UNKNOWN"
       },
       "fit": {
-        "score": 35,
+        "score": 67,
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "Finance Business Partner (Qesm El Maadi, Cairo, Egypt) · تصميم لوحات المتابعة والتقارير (Dashboards)",
+        "reason_first": "Eduva · تصميم لوحات المتابعة والتقارير (Dashboards) · SQL & قواعد البيانات العلائقية",
         "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "KPI Analyst",
+            "quote": "Access your personalized dashboard by selecting your role.",
             "cv": "خبرة عملية في بناء لوحات تفاعلية عبر Power BI وTableau وExcel"
+          },
+          {
+            "tag": "شرط أساسي",
+            "quote": "site:linkedin.com/posts (\"مطلوب\" OR \"فرصة عمل\" OR \"توظيف\" OR \"ابعت\" OR \"سي في\" OR \"cv\") (\"بيانات\" OR \"تحليل\" OR \"تقارير\" OR \"data\" OR \"bi\" OR \"excel\" OR \"sql\") ",
+            "cv": "تصميم قاعدة بيانات 6+ كيانات (ERD) في مشروع NTI + تحليل 5,000 معاملة دفع رقمي بـ SQL"
+          },
+          {
+            "tag": "شرط أساسي",
+            "quote": "site:linkedin.com/posts (\"مطلوب\" OR \"فرصة عمل\" OR \"توظيف\" OR \"ابعت\" OR \"سي في\" OR \"cv\") (\"بيانات\" OR \"تحليل\" OR \"تقارير\" OR \"data\" OR \"bi\" OR \"excel\" OR \"sql\") ",
+            "cv": "نظام حجز فعاليات فعلي بـ Excel/VBA وأتمتة رسائل التأكيد لـ 500–1,000 مشارك"
           }
         ],
         "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
       },
       "commute": {
-        "score": 80,
-        "one_way_min": 55,
+        "score": null,
+        "one_way_min": null,
         "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: المعادي · حوالي ٥٥ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
+        "status": "UNKNOWN",
+        "summary": "العنوان غير مذكور"
       },
-      "discovered_at": "2026-12-21T18:22:40Z"
+      "discovered_at": "2026-12-22T01:05:01Z"
     },
-    "49fd151ddd267335": {
-      "id": "49fd151ddd267335",
-      "family_id": "8d3e5db4921c",
+    "f704049ef5671b0b": {
+      "id": "f704049ef5671b0b",
+      "family_id": "1216750dacc9",
       "probable_duplicate_of": null,
-      "company": "Premier Services and Recruitment",
-      "title": "Junior Financial Controller – FP&A",
+      "company": "بوست توظيف (بحث مباشر)",
+      "title": "منصة التعليم الأول في مصر | منصة اديوفاليو",
       "sources": [
-        "LinkedIn Jobs"
+        "بوستات التوظيف"
       ],
-      "source_category": "job_board",
+      "source_category": "hiring_posts",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/junior-financial-controller-%E2%80%93-fp-a-at-premier-services-and-recruitment-4504593084"
+        "https://eduvalu.com/"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/junior-financial-controller-%E2%80%93-fp-a-at-premier-services-and-recruitment-4504593084",
-      "location": "Cairo, Egypt",
+      "primary_url": "https://eduvalu.com/",
+      "location": "مصر",
       "work_mode": null,
       "is_training": false,
       "receipt": {
-        "first_published": "2026-12-21",
-        "discovered_at": "2026-12-21T18:22:40Z",
-        "last_verified": "2026-12-21T18:22:40Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
+        "first_published": null,
+        "discovered_at": "2026-12-22T01:05:01Z",
+        "last_verified": "2026-12-22T01:05:01Z",
+        "apply_state": "NEEDS_VERIFICATION",
+        "apply_state_ar": "محتاج تحقق",
+        "action_label": "افتح الرابط",
         "is_company_page": false,
         "egypt_eligibility": "مؤكد: داخل مصر",
         "egypt_status": "CONFIRMED"
       },
       "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
+        "score": 55,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+        "reason_first": "منصة التعليم الأول في مصر | منصة اديوفاليو (مصر) · SQL & قواعد البيانات العلائقية · Excel المتقدم وPower Query وVBA",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "site:linkedin.com/posts (\"مطلوب\" OR \"فرصة عمل\" OR \"توظيف\" OR \"ابعت\" OR \"سي في\" OR \"cv\") (\"بيانات\" OR \"تحليل\" OR \"تقارير\" OR \"data\" OR \"bi\" OR \"excel\" OR \"sql\") ",
+            "cv": "تصميم قاعدة بيانات 6+ كيانات (ERD) في مشروع NTI + تحليل 5,000 معاملة دفع رقمي بـ SQL"
+          },
+          {
+            "tag": "شرط أساسي",
+            "quote": "site:linkedin.com/posts (\"مطلوب\" OR \"فرصة عمل\" OR \"توظيف\" OR \"ابعت\" OR \"سي في\" OR \"cv\") (\"بيانات\" OR \"تحليل\" OR \"تقارير\" OR \"data\" OR \"bi\" OR \"excel\" OR \"sql\") ",
+            "cv": "نظام حجز فعاليات فعلي بـ Excel/VBA وأتمتة رسائل التأكيد لـ 500–1,000 مشارك"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
       },
       "commute": {
         "score": null,
@@ -725,183 +289,11 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-21T18:22:40Z"
-    },
-    "0d05a3f7d16fcf94": {
-      "id": "0d05a3f7d16fcf94",
-      "family_id": "f6f6313d5a84",
-      "probable_duplicate_of": null,
-      "company": "rockdal Construction",
-      "title": "Capex Control Engineer",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/capex-control-engineer-at-rockdal-construction-4504562627"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/capex-control-engineer-at-rockdal-construction-4504562627",
-      "location": "Al Jizah, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-21",
-        "discovered_at": "2026-12-21T18:22:40Z",
-        "last_verified": "2026-12-21T18:22:40Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-21T18:22:40Z"
-    },
-    "b5608456cb112f1b": {
-      "id": "b5608456cb112f1b",
-      "family_id": "43c577ee53fc",
-      "probable_duplicate_of": null,
-      "company": "PROJECS",
-      "title": "New Post",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/new-post-at-projecs-4504811138"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/new-post-at-projecs-4504811138",
-      "location": "Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-21",
-        "discovered_at": "2026-12-21T18:22:40Z",
-        "last_verified": "2026-12-21T18:22:40Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-21T18:22:40Z"
-    },
-    "1a5ce98fb80c994a": {
-      "id": "1a5ce98fb80c994a",
-      "family_id": "b600c2e5666a",
-      "probable_duplicate_of": null,
-      "company": "TREND",
-      "title": "Media Analyst",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/media-analyst-at-trend-4504034620"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/media-analyst-at-trend-4504034620",
-      "location": "Qesm El Maadi, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-21",
-        "discovered_at": "2026-12-21T18:22:40Z",
-        "last_verified": "2026-12-21T18:22:40Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": 80,
-        "one_way_min": 55,
-        "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: المعادي · حوالي ٥٥ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
-      },
-      "discovered_at": "2026-12-21T18:22:40Z"
+      "discovered_at": "2026-12-22T01:05:01Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-19T13:42:57Z",
-      "published_at": "2026-12-19T13:42:57Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 1
-    },
     {
       "completed_at": "2026-12-19T17:58:48Z",
       "published_at": "2026-12-19T17:58:48Z",
@@ -1242,6 +634,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 16
+    },
+    {
+      "completed_at": "2026-12-22T01:05:22Z",
+      "published_at": "2026-12-22T01:05:22Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 4
     }
   ]
 }
