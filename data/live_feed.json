@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-22T16:19:38Z",
-    "feed_published_at": "2026-12-22T16:19:38Z",
+    "scan_completed_at": "2026-12-22T21:44:15Z",
+    "feed_published_at": "2026-12-22T21:44:15Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 11,
+    "total_active": 1,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (54 إعلان)",
-        "count": 54
+        "label": "نجح (11 إعلان)",
+        "count": 11
       },
       "indeed_google": {
         "state": "OK",
@@ -44,112 +44,6 @@
     }
   },
   "jobs": {
-    "b8feaa5cef54ed51": {
-      "id": "b8feaa5cef54ed51",
-      "family_id": "fa89be5f5d59",
-      "probable_duplicate_of": null,
-      "company": "Greenliner",
-      "title": "Sales Coordinator",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/sales-coordinator-at-greenliner-4503183652"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/sales-coordinator-at-greenliner-4503183652",
-      "location": "10th of Ramadan, Sharkia, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-22",
-        "discovered_at": "2026-12-22T16:19:10Z",
-        "last_verified": "2026-12-22T16:19:10Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 50,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Sales Coordinator (10th of Ramadan, Sharkia, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Sales Support Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-22T16:19:10Z"
-    },
-    "60e2aa63f8211515": {
-      "id": "60e2aa63f8211515",
-      "family_id": "af592e87ff49",
-      "probable_duplicate_of": null,
-      "company": "Honeywell Technologies",
-      "title": "Program Specialist II",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/program-specialist-ii-at-honeywell-technologies-4505160800"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/program-specialist-ii-at-honeywell-technologies-4505160800",
-      "location": "Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-22",
-        "discovered_at": "2026-12-22T16:19:10Z",
-        "last_verified": "2026-12-22T16:19:10Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 40,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Program Specialist II (Egypt) · Power BI & لوحات المؤشرات",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Power BI Analyst",
-            "cv": "بناء KPI Dashboard تفاعلية لمشروع أداء الطلاب (1,000+ سجل) وتدريب NTI (120 ساعة)"
-          }
-        ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-22T16:19:10Z"
-    },
     "5b8633b43d1cf047": {
       "id": "5b8633b43d1cf047",
       "family_id": "3bf035109f04",
@@ -169,161 +63,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-22",
-        "discovered_at": "2026-12-22T16:19:10Z",
-        "last_verified": "2026-12-22T16:19:10Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Business Process Analyst (Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Business Operations Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-22T16:19:10Z"
-    },
-    "eb1a39f7d4d6d7a5": {
-      "id": "eb1a39f7d4d6d7a5",
-      "family_id": "7a083b317566",
-      "probable_duplicate_of": null,
-      "company": "EDRAK Software",
-      "title": "Field Implementation Engineer (ERP)",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/field-implementation-engineer-erp-at-edrak-software-4502898496"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/field-implementation-engineer-erp-at-edrak-software-4502898496",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-22",
-        "discovered_at": "2026-12-22T16:19:10Z",
-        "last_verified": "2026-12-22T16:19:10Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 37,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Field Implementation Engineer (ERP) (Cairo, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Junior Systems Analyst",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
-          }
-        ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-22T16:19:10Z"
-    },
-    "9bf27e57447520aa": {
-      "id": "9bf27e57447520aa",
-      "family_id": "cee763f206ce",
-      "probable_duplicate_of": null,
-      "company": "PepsiCo",
-      "title": "Production Planning and Scheduling Assistant Analyst",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/production-planning-and-scheduling-assistant-analyst-at-pepsico-4494569110"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/production-planning-and-scheduling-assistant-analyst-at-pepsico-4494569110",
-      "location": "New Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-22",
-        "discovered_at": "2026-12-22T16:19:10Z",
-        "last_verified": "2026-12-22T16:19:10Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": 52,
-        "one_way_min": 78,
-        "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
-      },
-      "discovered_at": "2026-12-22T16:19:10Z"
-    },
-    "aaa6592b10734bbc": {
-      "id": "aaa6592b10734bbc",
-      "family_id": "4432ae2b0669",
-      "probable_duplicate_of": null,
-      "company": "SBA - Grant Thornton Egypt",
-      "title": "Audit & Assurance - Associate",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/audit-assurance-associate-at-sba-grant-thornton-egypt-4496547204"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/audit-assurance-associate-at-sba-grant-thornton-egypt-4496547204",
-      "location": "Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-22",
-        "discovered_at": "2026-12-22T16:19:10Z",
-        "last_verified": "2026-12-22T16:19:10Z",
+        "discovered_at": "2026-12-22T21:43:58Z",
+        "last_verified": "2026-12-22T21:43:58Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -348,277 +89,11 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-22T16:19:10Z"
-    },
-    "3c910becac85a10d": {
-      "id": "3c910becac85a10d",
-      "family_id": "0c2a3ddb1bb2",
-      "probable_duplicate_of": null,
-      "company": "UN Women",
-      "title": "UN Women: Programme Coordination Analyst, Women’s Economic Empowerment - Local post for Nationals of Egypt - Cairo, Egypt - NPSA9",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/un-women-programme-coordination-analyst-women%E2%80%99s-economic-empowerment-local-post-for-nationals-of-egypt-cairo-egypt-npsa9-at-un-women-4505173704"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/un-women-programme-coordination-analyst-women%E2%80%99s-economic-empowerment-local-post-for-nationals-of-egypt-cairo-egypt-npsa9-at-un-women-4505173704",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-22",
-        "discovered_at": "2026-12-22T16:19:10Z",
-        "last_verified": "2026-12-22T16:19:10Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-22T16:19:10Z"
-    },
-    "b68aeafe62f32066": {
-      "id": "b68aeafe62f32066",
-      "family_id": "c32a98693c7c",
-      "probable_duplicate_of": null,
-      "company": "PROJECS",
-      "title": "New Job",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/new-job-at-projecs-4505179946"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/new-job-at-projecs-4505179946",
-      "location": "Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-22",
-        "discovered_at": "2026-12-22T16:19:10Z",
-        "last_verified": "2026-12-22T16:19:10Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-22T16:19:10Z"
-    },
-    "4cd5494006401057": {
-      "id": "4cd5494006401057",
-      "family_id": "5138b23c486e",
-      "probable_duplicate_of": null,
-      "company": "Beltone",
-      "title": "Fraud Specialist - SEVEN",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/fraud-specialist-seven-at-beltone-4505413070"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/fraud-specialist-seven-at-beltone-4505413070",
-      "location": "Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-22",
-        "discovered_at": "2026-12-22T16:19:10Z",
-        "last_verified": "2026-12-22T16:19:10Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-22T16:19:10Z"
-    },
-    "bba6c2240178334f": {
-      "id": "bba6c2240178334f",
-      "family_id": "9400f28488e2",
-      "probable_duplicate_of": null,
-      "company": "00000",
-      "title": "Pricing Controller and job analyst",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/pricing-controller-and-job-analyst-at-00000-4505174964"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/pricing-controller-and-job-analyst-at-00000-4505174964",
-      "location": "Qesm El Obour, Al Qalyubiyah, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-22",
-        "discovered_at": "2026-12-22T16:19:10Z",
-        "last_verified": "2026-12-22T16:19:10Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-22T16:19:10Z"
-    },
-    "1322e9a8295ccf85": {
-      "id": "1322e9a8295ccf85",
-      "family_id": "d3d42a3766a0",
-      "probable_duplicate_of": null,
-      "company": "Trio Group",
-      "title": "Commercial Engineer",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/commercial-engineer-at-trio-group-4505184300"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/commercial-engineer-at-trio-group-4505184300",
-      "location": "Alexandria, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-22",
-        "discovered_at": "2026-12-22T16:19:10Z",
-        "last_verified": "2026-12-22T16:19:10Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-22T16:19:10Z"
+      "discovered_at": "2026-12-22T21:43:58Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-19T23:39:19Z",
-      "published_at": "2026-12-19T23:39:19Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 3
-    },
     {
       "completed_at": "2026-12-20T02:48:49Z",
       "published_at": "2026-12-20T02:48:49Z",
@@ -959,6 +434,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 11
+    },
+    {
+      "completed_at": "2026-12-22T21:44:15Z",
+      "published_at": "2026-12-22T21:44:15Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 1
     }
   ]
 }
