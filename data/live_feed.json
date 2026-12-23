@@ -1,20 +1,20 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-23T01:52:36Z",
-    "feed_published_at": "2026-12-23T01:52:36Z",
+    "scan_completed_at": "2026-12-23T08:01:11Z",
+    "feed_published_at": "2026-12-23T08:01:11Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 4,
+    "total_active": 7,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (105 إعلان)",
-        "count": 105
+        "label": "نجح (80 إعلان)",
+        "count": 80
       },
       "indeed_google": {
         "state": "OK",
-        "label": "نجح (8 إعلان)",
-        "count": 8
+        "label": "نجح (7 إعلان)",
+        "count": 7
       },
       "hiring_posts": {
         "state": "FAILED",
@@ -44,8 +44,114 @@
     }
   },
   "jobs": {
-    "839cbe409fb490b7": {
-      "id": "839cbe409fb490b7",
+    "48bbeb0273a159f9": {
+      "id": "48bbeb0273a159f9",
+      "family_id": "6f7774c21cbd",
+      "probable_duplicate_of": null,
+      "company": "International Turnkey Systems - ITS",
+      "title": "Functional Consultant",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/functional-consultant-at-international-turnkey-systems-its-4503584014"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/functional-consultant-at-international-turnkey-systems-its-4503584014",
+      "location": "Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T08:00:34Z",
+        "last_verified": "2026-12-23T08:00:34Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Functional Consultant (Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "SFE Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-23T08:00:34Z"
+    },
+    "d33e9246f13510ec": {
+      "id": "d33e9246f13510ec",
+      "family_id": "dc7861c46f7c",
+      "probable_duplicate_of": null,
+      "company": "InteLogix",
+      "title": "Real Time Analyst - WFM",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/real-time-analyst-wfm-at-intelogix-4503556981"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/real-time-analyst-wfm-at-intelogix-4503556981",
+      "location": "New Heliopolis, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T08:00:34Z",
+        "last_verified": "2026-12-23T08:00:34Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Real Time Analyst - WFM (New Heliopolis, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "SFE Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": 80,
+        "one_way_min": 45,
+        "days_per_week": null,
+        "status": "ESTIMATED",
+        "summary": "تقدير: مصر الجديدة · حوالي ٤٥ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
+      },
+      "discovered_at": "2026-12-23T08:00:34Z"
+    },
+    "87b79d40bf9d6707": {
+      "id": "87b79d40bf9d6707",
       "family_id": "7af6ebd34926",
       "probable_duplicate_of": null,
       "company": "Hewlett Packard Enterprise",
@@ -55,16 +161,16 @@
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504530181"
+        "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504514794"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504530181",
+      "primary_url": "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504514794",
       "location": "Cairo, Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-23",
-        "discovered_at": "2026-12-23T01:51:49Z",
-        "last_verified": "2026-12-23T01:51:49Z",
+        "discovered_at": "2026-12-23T08:00:34Z",
+        "last_verified": "2026-12-23T08:00:34Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -95,12 +201,12 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-23T01:51:49Z"
+      "discovered_at": "2026-12-23T08:00:34Z"
     },
     "1adaf979401526e2": {
       "id": "1adaf979401526e2",
       "family_id": "7af6ebd34926",
-      "probable_duplicate_of": "839cbe409fb490b7",
+      "probable_duplicate_of": "87b79d40bf9d6707",
       "company": "Hewlett Packard Enterprise",
       "title": "Channel Sales & Operations Specialist",
       "sources": [
@@ -116,8 +222,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-23",
-        "discovered_at": "2026-12-23T01:51:49Z",
-        "last_verified": "2026-12-23T01:51:49Z",
+        "discovered_at": "2026-12-23T08:00:34Z",
+        "last_verified": "2026-12-23T08:00:34Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -148,12 +254,12 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-23T01:51:49Z"
+      "discovered_at": "2026-12-23T08:00:34Z"
     },
     "22c94a3a84575f14": {
       "id": "22c94a3a84575f14",
       "family_id": "7af6ebd34926",
-      "probable_duplicate_of": "839cbe409fb490b7",
+      "probable_duplicate_of": "87b79d40bf9d6707",
       "company": "Hewlett Packard Enterprise",
       "title": "Channel Sales & Operations Specialist",
       "sources": [
@@ -169,8 +275,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-23",
-        "discovered_at": "2026-12-23T01:51:49Z",
-        "last_verified": "2026-12-23T01:51:49Z",
+        "discovered_at": "2026-12-23T08:00:34Z",
+        "last_verified": "2026-12-23T08:00:34Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -201,12 +307,12 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-23T01:51:49Z"
+      "discovered_at": "2026-12-23T08:00:34Z"
     },
-    "87b79d40bf9d6707": {
-      "id": "87b79d40bf9d6707",
+    "839cbe409fb490b7": {
+      "id": "839cbe409fb490b7",
       "family_id": "7af6ebd34926",
-      "probable_duplicate_of": "839cbe409fb490b7",
+      "probable_duplicate_of": "87b79d40bf9d6707",
       "company": "Hewlett Packard Enterprise",
       "title": "Channel Sales & Operations Specialist",
       "sources": [
@@ -214,16 +320,69 @@
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504514794"
+        "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504530181"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504514794",
+      "primary_url": "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504530181",
       "location": "Cairo, Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-23",
-        "discovered_at": "2026-12-23T01:51:49Z",
-        "last_verified": "2026-12-23T01:51:49Z",
+        "discovered_at": "2026-12-23T08:00:34Z",
+        "last_verified": "2026-12-23T08:00:34Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Channel Sales & Operations Specialist (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Sales Force Effectiveness",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-23T08:00:34Z"
+    },
+    "7861b5ac0c4931ea": {
+      "id": "7861b5ac0c4931ea",
+      "family_id": "bbf3af29f798",
+      "probable_duplicate_of": null,
+      "company": "Siemens EDA (Siemens Digital Industries Software)",
+      "title": "Data Scientist",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/data-scientist-at-siemens-eda-siemens-digital-industries-software-4504640713"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/data-scientist-at-siemens-eda-siemens-digital-industries-software-4504640713",
+      "location": "Qesm 2nd New Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T08:00:34Z",
+        "last_verified": "2026-12-23T08:00:34Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -242,48 +401,17 @@
         "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
       },
       "commute": {
-        "score": null,
-        "one_way_min": null,
+        "score": 52,
+        "one_way_min": 78,
         "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+        "status": "ESTIMATED",
+        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
       },
-      "discovered_at": "2026-12-23T01:51:49Z"
+      "discovered_at": "2026-12-23T08:00:34Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-20T08:52:31Z",
-      "published_at": "2026-12-20T08:52:31Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 4
-    },
     {
       "completed_at": "2026-12-20T14:58:03Z",
       "published_at": "2026-12-20T14:58:03Z",
@@ -624,6 +752,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 4
+    },
+    {
+      "completed_at": "2026-12-23T08:01:11Z",
+      "published_at": "2026-12-23T08:01:11Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 7
     }
   ]
 }
