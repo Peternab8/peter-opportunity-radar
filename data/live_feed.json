@@ -1,20 +1,20 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-22T21:44:15Z",
-    "feed_published_at": "2026-12-22T21:44:15Z",
+    "scan_completed_at": "2026-12-23T01:52:36Z",
+    "feed_published_at": "2026-12-23T01:52:36Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 1,
+    "total_active": 4,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (11 إعلان)",
-        "count": 11
+        "label": "نجح (105 إعلان)",
+        "count": 105
       },
       "indeed_google": {
         "state": "OK",
-        "label": "نجح (7 إعلان)",
-        "count": 7
+        "label": "نجح (8 إعلان)",
+        "count": 8
       },
       "hiring_posts": {
         "state": "FAILED",
@@ -44,27 +44,186 @@
     }
   },
   "jobs": {
-    "5b8633b43d1cf047": {
-      "id": "5b8633b43d1cf047",
-      "family_id": "3bf035109f04",
+    "839cbe409fb490b7": {
+      "id": "839cbe409fb490b7",
+      "family_id": "7af6ebd34926",
       "probable_duplicate_of": null,
-      "company": "Coptic Orphans",
-      "title": "Business Process Analyst",
+      "company": "Hewlett Packard Enterprise",
+      "title": "Channel Sales & Operations Specialist",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/business-process-analyst-at-coptic-orphans-4503186872"
+        "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504530181"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/business-process-analyst-at-coptic-orphans-4503186872",
-      "location": "Cairo, Egypt",
+      "primary_url": "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504530181",
+      "location": "Cairo, Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
-        "first_published": "2026-12-22",
-        "discovered_at": "2026-12-22T21:43:58Z",
-        "last_verified": "2026-12-22T21:43:58Z",
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T01:51:49Z",
+        "last_verified": "2026-12-23T01:51:49Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Channel Sales & Operations Specialist (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Sales Force Effectiveness",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-23T01:51:49Z"
+    },
+    "1adaf979401526e2": {
+      "id": "1adaf979401526e2",
+      "family_id": "7af6ebd34926",
+      "probable_duplicate_of": "839cbe409fb490b7",
+      "company": "Hewlett Packard Enterprise",
+      "title": "Channel Sales & Operations Specialist",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504514810"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504514810",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T01:51:49Z",
+        "last_verified": "2026-12-23T01:51:49Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Channel Sales & Operations Specialist (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Sales Force Effectiveness",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-23T01:51:49Z"
+    },
+    "22c94a3a84575f14": {
+      "id": "22c94a3a84575f14",
+      "family_id": "7af6ebd34926",
+      "probable_duplicate_of": "839cbe409fb490b7",
+      "company": "Hewlett Packard Enterprise",
+      "title": "Channel Sales & Operations Specialist",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504522587"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504522587",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T01:51:49Z",
+        "last_verified": "2026-12-23T01:51:49Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Channel Sales & Operations Specialist (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Sales Operations Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-23T01:51:49Z"
+    },
+    "87b79d40bf9d6707": {
+      "id": "87b79d40bf9d6707",
+      "family_id": "7af6ebd34926",
+      "probable_duplicate_of": "839cbe409fb490b7",
+      "company": "Hewlett Packard Enterprise",
+      "title": "Channel Sales & Operations Specialist",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504514794"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504514794",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T01:51:49Z",
+        "last_verified": "2026-12-23T01:51:49Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -89,42 +248,11 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-22T21:43:58Z"
+      "discovered_at": "2026-12-23T01:51:49Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-20T02:48:49Z",
-      "published_at": "2026-12-20T02:48:49Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 1
-    },
     {
       "completed_at": "2026-12-20T08:52:31Z",
       "published_at": "2026-12-20T08:52:31Z",
@@ -465,6 +593,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 1
+    },
+    {
+      "completed_at": "2026-12-23T01:52:36Z",
+      "published_at": "2026-12-23T01:52:36Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 4
     }
   ]
 }
