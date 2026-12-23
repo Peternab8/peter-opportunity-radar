@@ -1,25 +1,25 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-23T08:01:11Z",
-    "feed_published_at": "2026-12-23T08:01:11Z",
+    "scan_completed_at": "2026-12-23T16:07:00Z",
+    "feed_published_at": "2026-12-23T16:07:00Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 7,
+    "total_active": 20,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (80 إعلان)",
-        "count": 80
+        "label": "نجح (75 إعلان)",
+        "count": 75
       },
       "indeed_google": {
         "state": "OK",
-        "label": "نجح (7 إعلان)",
-        "count": 7
+        "label": "نجح (8 إعلان)",
+        "count": 8
       },
       "hiring_posts": {
-        "state": "FAILED",
-        "label": "تعذّر الوصول للبوستات",
-        "count": 0
+        "state": "OK",
+        "label": "نجح (1 بوست)",
+        "count": 1
       },
       "egypt_companies": {
         "state": "OK_ZERO",
@@ -44,6 +44,377 @@
     }
   },
   "jobs": {
+    "22c94a3a84575f14": {
+      "id": "22c94a3a84575f14",
+      "family_id": "7af6ebd34926",
+      "probable_duplicate_of": "1adaf979401526e2",
+      "company": "Hewlett Packard Enterprise",
+      "title": "Channel Sales & Operations Specialist",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504522587"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504522587",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T16:06:23Z",
+        "last_verified": "2026-12-23T16:06:23Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 50,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Channel Sales & Operations Specialist (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Sales Support Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-23T16:06:23Z"
+    },
+    "6703a9fed9484cb4": {
+      "id": "6703a9fed9484cb4",
+      "family_id": "daab044031e2",
+      "probable_duplicate_of": null,
+      "company": "MANE",
+      "title": "Sales & Office Coordinator",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/sales-office-coordinator-at-mane-4505949580"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/sales-office-coordinator-at-mane-4505949580",
+      "location": "Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T16:06:23Z",
+        "last_verified": "2026-12-23T16:06:23Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 50,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Sales & Office Coordinator (Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Sales Support Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-23T16:06:23Z"
+    },
+    "2126335a87f1ec26": {
+      "id": "2126335a87f1ec26",
+      "family_id": "392b34295482",
+      "probable_duplicate_of": null,
+      "company": "Linked4HR",
+      "title": "Tender Governance & Commercial Operations Coordinator",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/tender-governance-commercial-operations-coordinator-at-linked4hr-4098519319"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/tender-governance-commercial-operations-coordinator-at-linked4hr-4098519319",
+      "location": "Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T16:06:23Z",
+        "last_verified": "2026-12-23T16:06:23Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 50,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Tender Governance & Commercial Operations Coordinator (Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Sales Support Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-23T16:06:23Z"
+    },
+    "df750aca63c6cca7": {
+      "id": "df750aca63c6cca7",
+      "family_id": "9089fa7664bc",
+      "probable_duplicate_of": null,
+      "company": "Fast For Shipping and Trading",
+      "title": "Commercial Specialist",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/commercial-specialist-at-fast-for-shipping-and-trading-4505943306"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/commercial-specialist-at-fast-for-shipping-and-trading-4505943306",
+      "location": "Giza, Al Jizah, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T16:06:23Z",
+        "last_verified": "2026-12-23T16:06:23Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 50,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Commercial Specialist (Giza, Al Jizah, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Sales Support Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": 80,
+        "one_way_min": 38,
+        "days_per_week": null,
+        "status": "ESTIMATED",
+        "summary": "تقدير: الجيزة · حوالي ٣٨ دقيقة من شبرا (مترو خط ٢ مباشر) · أيام المكتب محتاجة تأكيد"
+      },
+      "discovered_at": "2026-12-23T16:06:23Z"
+    },
+    "e89a230b54845f2f": {
+      "id": "e89a230b54845f2f",
+      "family_id": "784f04ed490d",
+      "probable_duplicate_of": null,
+      "company": "World Health Organization",
+      "title": "IDS Technical Support Consultant. Band level A",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/ids-technical-support-consultant-band-level-a-at-world-health-organization-4505942216"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/ids-technical-support-consultant-band-level-a-at-world-health-organization-4505942216",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T16:06:23Z",
+        "last_verified": "2026-12-23T16:06:23Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 39,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "IDS Technical Support Consultant. Band level A (Cairo, Cairo, Egypt) · SQL & قواعد البيانات العلائقية",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "SQL Analyst",
+            "cv": "تصميم قاعدة بيانات 6+ كيانات (ERD) في مشروع NTI + تحليل 5,000 معاملة دفع رقمي بـ SQL"
+          }
+        ],
+        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-23T16:06:23Z"
+    },
+    "00e2f4a54bdd6a32": {
+      "id": "00e2f4a54bdd6a32",
+      "family_id": "4e1aab5103f4",
+      "probable_duplicate_of": null,
+      "company": "PwC Egypt Technology and Innovation Centre (ETIC)",
+      "title": "ETIC, SAP - SAC Consultant - Associate",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/etic-sap-sac-consultant-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4487149679"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/etic-sap-sac-consultant-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4487149679",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T16:06:23Z",
+        "last_verified": "2026-12-23T16:06:23Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "ETIC, SAP - SAC Consultant - Associate (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Junior SFE Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-23T16:06:23Z"
+    },
+    "fa5415bc80a1a9c1": {
+      "id": "fa5415bc80a1a9c1",
+      "family_id": "fdcf534451f4",
+      "probable_duplicate_of": null,
+      "company": "Kake",
+      "title": "Data / Financial Analyst (Microsoft Dynamics GP) - Remote",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/data-financial-analyst-microsoft-dynamics-gp-remote-at-kake-4494855973"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/data-financial-analyst-microsoft-dynamics-gp-remote-at-kake-4494855973",
+      "location": "Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T16:06:23Z",
+        "last_verified": "2026-12-23T16:06:23Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Data / Financial Analyst (Microsoft Dynamics GP) - Remote (Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "SFE Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-23T16:06:23Z"
+    },
     "48bbeb0273a159f9": {
       "id": "48bbeb0273a159f9",
       "family_id": "6f7774c21cbd",
@@ -63,8 +434,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-23",
-        "discovered_at": "2026-12-23T08:00:34Z",
-        "last_verified": "2026-12-23T08:00:34Z",
+        "discovered_at": "2026-12-23T16:06:23Z",
+        "last_verified": "2026-12-23T16:06:23Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -82,7 +453,7 @@
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "SFE Analyst",
+            "quote": "Junior SFE Analyst",
             "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
           }
         ],
@@ -95,7 +466,60 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-23T08:00:34Z"
+      "discovered_at": "2026-12-23T16:06:23Z"
+    },
+    "13eb84c3b15f4f2b": {
+      "id": "13eb84c3b15f4f2b",
+      "family_id": "c880687dad10",
+      "probable_duplicate_of": null,
+      "company": "PwC Egypt Technology and Innovation Centre (ETIC)",
+      "title": "ETIC, SAP - Ariba - Associate",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/etic-sap-ariba-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4487156270"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/etic-sap-ariba-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4487156270",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T16:06:23Z",
+        "last_verified": "2026-12-23T16:06:23Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "ETIC, SAP - Ariba - Associate (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Junior SFE Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-23T16:06:23Z"
     },
     "d33e9246f13510ec": {
       "id": "d33e9246f13510ec",
@@ -116,8 +540,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-23",
-        "discovered_at": "2026-12-23T08:00:34Z",
-        "last_verified": "2026-12-23T08:00:34Z",
+        "discovered_at": "2026-12-23T16:06:23Z",
+        "last_verified": "2026-12-23T16:06:23Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -135,7 +559,7 @@
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "SFE Analyst",
+            "quote": "Junior SFE Analyst",
             "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
           }
         ],
@@ -148,47 +572,47 @@
         "status": "ESTIMATED",
         "summary": "تقدير: مصر الجديدة · حوالي ٤٥ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
       },
-      "discovered_at": "2026-12-23T08:00:34Z"
+      "discovered_at": "2026-12-23T16:06:23Z"
     },
-    "87b79d40bf9d6707": {
-      "id": "87b79d40bf9d6707",
-      "family_id": "7af6ebd34926",
+    "9f7b816421ca21c3": {
+      "id": "9f7b816421ca21c3",
+      "family_id": "c580e1d2201f",
       "probable_duplicate_of": null,
-      "company": "Hewlett Packard Enterprise",
-      "title": "Channel Sales & Operations Specialist",
+      "company": "بوست توظيف (بحث مباشر)",
+      "title": "تحميل تكبيرات عيد الاضحى mp3 ، أجمل تكبيرات العيد 2025",
       "sources": [
-        "LinkedIn Jobs"
+        "بوستات التوظيف"
       ],
-      "source_category": "job_board",
+      "source_category": "hiring_posts",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504514794"
+        "https://almrj3.com/download-eid-al-adha-takbeers-mp3/"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504514794",
-      "location": "Cairo, Cairo, Egypt",
+      "primary_url": "https://almrj3.com/download-eid-al-adha-takbeers-mp3/",
+      "location": null,
       "work_mode": null,
       "is_training": false,
       "receipt": {
-        "first_published": "2026-12-23",
-        "discovered_at": "2026-12-23T08:00:34Z",
-        "last_verified": "2026-12-23T08:00:34Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
+        "first_published": null,
+        "discovered_at": "2026-12-23T16:06:23Z",
+        "last_verified": "2026-12-23T16:06:23Z",
+        "apply_state": "NEEDS_VERIFICATION",
+        "apply_state_ar": "محتاج تحقق",
+        "action_label": "افتح الرابط",
         "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
+        "egypt_eligibility": "العنوان غير مذكور",
+        "egypt_status": "UNKNOWN"
       },
       "fit": {
         "score": 38,
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "Channel Sales & Operations Specialist (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "reason_first": "تحميل تكبيرات عيد الاضحى mp3 ، أجمل تكبيرات العيد 2025 · متابعة الأداء والتقارير التجارية (SFE / Operations)",
         "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Sales Force Effectiveness",
+            "quote": "site:linkedin.com/posts (\"hiring\" OR \"we are hiring\" OR \"send your cv\" OR \"send cv\" OR \"dm me\") (\"data analyst\" OR \"bi analyst\" OR \"business intelligence\" OR \"r",
             "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
           }
         ],
@@ -198,15 +622,68 @@
         "score": null,
         "one_way_min": null,
         "days_per_week": null,
+        "status": "UNKNOWN",
+        "summary": "العنوان غير مذكور"
+      },
+      "discovered_at": "2026-12-23T16:06:23Z"
+    },
+    "3ac5ba028934db14": {
+      "id": "3ac5ba028934db14",
+      "family_id": "cf7493bff39c",
+      "probable_duplicate_of": null,
+      "company": "PwC Egypt Technology and Innovation Centre (ETIC)",
+      "title": "ETIC, Business Analyst - Associate (German Speaker)",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/etic-business-analyst-associate-german-speaker-at-pwc-egypt-technology-and-innovation-centre-etic-4487157287"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/etic-business-analyst-associate-german-speaker-at-pwc-egypt-technology-and-innovation-centre-etic-4487157287",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T16:06:23Z",
+        "last_verified": "2026-12-23T16:06:23Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 37,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "ETIC, Business Analyst - Associate (German Speaker) (Cairo, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "ETIC, Business Analyst",
+            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+          }
+        ],
+        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-23T08:00:34Z"
+      "discovered_at": "2026-12-23T16:06:23Z"
     },
     "1adaf979401526e2": {
       "id": "1adaf979401526e2",
       "family_id": "7af6ebd34926",
-      "probable_duplicate_of": "87b79d40bf9d6707",
+      "probable_duplicate_of": null,
       "company": "Hewlett Packard Enterprise",
       "title": "Channel Sales & Operations Specialist",
       "sources": [
@@ -222,8 +699,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-23",
-        "discovered_at": "2026-12-23T08:00:34Z",
-        "last_verified": "2026-12-23T08:00:34Z",
+        "discovered_at": "2026-12-23T16:06:23Z",
+        "last_verified": "2026-12-23T16:06:23Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -232,17 +709,17 @@
         "egypt_status": "CONFIRMED"
       },
       "fit": {
-        "score": 38,
+        "score": 35,
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "Channel Sales & Operations Specialist (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "reason_first": "Channel Sales & Operations Specialist (Cairo, Cairo, Egypt) · تصميم لوحات المتابعة والتقارير (Dashboards)",
         "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Sales Force Effectiveness",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+            "quote": "KPI Analyst",
+            "cv": "خبرة عملية في بناء لوحات تفاعلية عبر Power BI وTableau وExcel"
           }
         ],
         "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
@@ -254,135 +731,29 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-23T08:00:34Z"
+      "discovered_at": "2026-12-23T16:06:23Z"
     },
-    "22c94a3a84575f14": {
-      "id": "22c94a3a84575f14",
-      "family_id": "7af6ebd34926",
-      "probable_duplicate_of": "87b79d40bf9d6707",
-      "company": "Hewlett Packard Enterprise",
-      "title": "Channel Sales & Operations Specialist",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504522587"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504522587",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-23",
-        "discovered_at": "2026-12-23T08:00:34Z",
-        "last_verified": "2026-12-23T08:00:34Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Channel Sales & Operations Specialist (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Sales Operations Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-23T08:00:34Z"
-    },
-    "839cbe409fb490b7": {
-      "id": "839cbe409fb490b7",
-      "family_id": "7af6ebd34926",
-      "probable_duplicate_of": "87b79d40bf9d6707",
-      "company": "Hewlett Packard Enterprise",
-      "title": "Channel Sales & Operations Specialist",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504530181"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504530181",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-23",
-        "discovered_at": "2026-12-23T08:00:34Z",
-        "last_verified": "2026-12-23T08:00:34Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Channel Sales & Operations Specialist (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Sales Force Effectiveness",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-23T08:00:34Z"
-    },
-    "7861b5ac0c4931ea": {
-      "id": "7861b5ac0c4931ea",
-      "family_id": "bbf3af29f798",
+    "ace139b3710e7e4f": {
+      "id": "ace139b3710e7e4f",
+      "family_id": "f8c9ce50e841",
       "probable_duplicate_of": null,
-      "company": "Siemens EDA (Siemens Digital Industries Software)",
-      "title": "Data Scientist",
+      "company": "Boutiqaat",
+      "title": "Market Research Specialist",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/data-scientist-at-siemens-eda-siemens-digital-industries-software-4504640713"
+        "https://eg.linkedin.com/jobs/view/market-research-specialist-at-boutiqaat-4503584776"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/data-scientist-at-siemens-eda-siemens-digital-industries-software-4504640713",
-      "location": "Qesm 2nd New Cairo, Cairo, Egypt",
+      "primary_url": "https://eg.linkedin.com/jobs/view/market-research-specialist-at-boutiqaat-4503584776",
+      "location": "Heliopolis, Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-23",
-        "discovered_at": "2026-12-23T08:00:34Z",
-        "last_verified": "2026-12-23T08:00:34Z",
+        "discovered_at": "2026-12-23T16:06:23Z",
+        "last_verified": "2026-12-23T16:06:23Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -401,48 +772,299 @@
         "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
       },
       "commute": {
-        "score": 52,
-        "one_way_min": 78,
+        "score": 80,
+        "one_way_min": 45,
         "days_per_week": null,
         "status": "ESTIMATED",
-        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
+        "summary": "تقدير: مصر الجديدة · حوالي ٤٥ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
       },
-      "discovered_at": "2026-12-23T08:00:34Z"
+      "discovered_at": "2026-12-23T16:06:23Z"
+    },
+    "5a1e0f14a502ea52": {
+      "id": "5a1e0f14a502ea52",
+      "family_id": "3cb7d6fbc63a",
+      "probable_duplicate_of": null,
+      "company": "Intercom Enterprises",
+      "title": "Sales Operations Specialist – Costing & Pricing",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/sales-operations-specialist-%E2%80%93-costing-pricing-at-intercom-enterprises-4504674966"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/sales-operations-specialist-%E2%80%93-costing-pricing-at-intercom-enterprises-4504674966",
+      "location": "Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T16:06:23Z",
+        "last_verified": "2026-12-23T16:06:23Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-23T16:06:23Z"
+    },
+    "8241fd1e732e9f51": {
+      "id": "8241fd1e732e9f51",
+      "family_id": "ff7c0875368c",
+      "probable_duplicate_of": null,
+      "company": "MAGRABi Retail Group",
+      "title": "Executive - Customer Relationship Management & Clienteling",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/executive-customer-relationship-management-clienteling-at-magrabi-retail-group-4505925632"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/executive-customer-relationship-management-clienteling-at-magrabi-retail-group-4505925632",
+      "location": "Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T16:06:23Z",
+        "last_verified": "2026-12-23T16:06:23Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-23T16:06:23Z"
+    },
+    "1288a75c3c0bab73": {
+      "id": "1288a75c3c0bab73",
+      "family_id": "76264c1d4f63",
+      "probable_duplicate_of": null,
+      "company": "HR Egypt Network - HREN",
+      "title": "CRM Specialist",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/crm-specialist-at-hr-egypt-network-hren-4505940839"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/crm-specialist-at-hr-egypt-network-hren-4505940839",
+      "location": "Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T16:06:23Z",
+        "last_verified": "2026-12-23T16:06:23Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-23T16:06:23Z"
+    },
+    "ab8b51d4a2252110": {
+      "id": "ab8b51d4a2252110",
+      "family_id": "5e8e81e70f35",
+      "probable_duplicate_of": null,
+      "company": "Pioneer Systems Co, Ltd.",
+      "title": "Pre-Sales Engineer & Sales Coordinator",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/pre-sales-engineer-sales-coordinator-at-pioneer-systems-co-ltd-4503810949"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/pre-sales-engineer-sales-coordinator-at-pioneer-systems-co-ltd-4503810949",
+      "location": "Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T16:06:23Z",
+        "last_verified": "2026-12-23T16:06:23Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-23T16:06:23Z"
+    },
+    "87b79d40bf9d6707": {
+      "id": "87b79d40bf9d6707",
+      "family_id": "7af6ebd34926",
+      "probable_duplicate_of": "1adaf979401526e2",
+      "company": "Hewlett Packard Enterprise",
+      "title": "Channel Sales & Operations Specialist",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504514794"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/channel-sales-operations-specialist-at-hewlett-packard-enterprise-4504514794",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T16:06:23Z",
+        "last_verified": "2026-12-23T16:06:23Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-23T16:06:23Z"
+    },
+    "138966f0f1decf57": {
+      "id": "138966f0f1decf57",
+      "family_id": "dc7861c46f7c",
+      "probable_duplicate_of": "d33e9246f13510ec",
+      "company": "InteLogix",
+      "title": "Real Time Analyst - WFM",
+      "sources": [
+        "Indeed Egypt"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.indeed.com/viewjob?jk=2b527feb95dc7df4"
+      ],
+      "primary_url": "https://eg.indeed.com/viewjob?jk=2b527feb95dc7df4",
+      "location": "القاهرة الجديدة, C, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-23",
+        "discovered_at": "2026-12-23T16:06:23Z",
+        "last_verified": "2026-12-23T16:06:23Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-23T16:06:23Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-20T14:58:03Z",
-      "published_at": "2026-12-20T14:58:03Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 8
-    },
     {
       "completed_at": "2026-12-20T19:00:55Z",
       "published_at": "2026-12-20T19:00:55Z",
@@ -783,6 +1405,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 7
+    },
+    {
+      "completed_at": "2026-12-23T16:07:00Z",
+      "published_at": "2026-12-23T16:07:00Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 20
     }
   ]
 }
