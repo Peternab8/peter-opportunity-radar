@@ -1,20 +1,20 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-25T16:06:07Z",
-    "feed_published_at": "2026-12-25T16:06:07Z",
+    "scan_completed_at": "2026-12-25T21:45:30Z",
+    "feed_published_at": "2026-12-25T21:45:30Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 7,
+    "total_active": 10,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (74 إعلان)",
-        "count": 74
+        "label": "نجح (91 إعلان)",
+        "count": 91
       },
       "indeed_google": {
         "state": "OK",
-        "label": "نجح (4 إعلان)",
-        "count": 4
+        "label": "نجح (3 إعلان)",
+        "count": 3
       },
       "hiring_posts": {
         "state": "FAILED",
@@ -22,8 +22,8 @@
         "count": 0
       },
       "egypt_companies": {
-        "state": "FAILED",
-        "label": "تعذّر الاتصال ببوابات الشركات",
+        "state": "OK_ZERO",
+        "label": "نجح وجاب ٠",
         "count": 0
       },
       "remotive": {
@@ -44,6 +44,112 @@
     }
   },
   "jobs": {
+    "a24c5cfed9722810": {
+      "id": "a24c5cfed9722810",
+      "family_id": "85d4c04ab738",
+      "probable_duplicate_of": null,
+      "company": "1 Clean Air",
+      "title": "Remote Client Sales & Admin Coordinator – English",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/remote-client-sales-admin-coordinator-%E2%80%93-english-at-1-clean-air-4506364114"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/remote-client-sales-admin-coordinator-%E2%80%93-english-at-1-clean-air-4506364114",
+      "location": "New Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-25",
+        "discovered_at": "2026-12-25T21:44:47Z",
+        "last_verified": "2026-12-25T21:44:47Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 50,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Remote Client Sales & Admin Coordinator – English (New Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Sales Support Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": 52,
+        "one_way_min": 78,
+        "days_per_week": null,
+        "status": "ESTIMATED",
+        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
+      },
+      "discovered_at": "2026-12-25T21:44:47Z"
+    },
+    "c730a8522d5d791b": {
+      "id": "c730a8522d5d791b",
+      "family_id": "005e3796de85",
+      "probable_duplicate_of": null,
+      "company": "Huhtamaki",
+      "title": "Specialist, Customer Service",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/specialist-customer-service-at-huhtamaki-4498211080"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/specialist-customer-service-at-huhtamaki-4498211080",
+      "location": "6th of October, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-25",
+        "discovered_at": "2026-12-25T21:44:47Z",
+        "last_verified": "2026-12-25T21:44:47Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 50,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Specialist, Customer Service (6th of October, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Sales Support Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": 52,
+        "one_way_min": 85,
+        "days_per_week": null,
+        "status": "ESTIMATED",
+        "summary": "تقدير: ٦ أكتوبر · حوالي ٨٥ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
+      },
+      "discovered_at": "2026-12-25T21:44:47Z"
+    },
     "7e3fa443ab130efa": {
       "id": "7e3fa443ab130efa",
       "family_id": "63b8af009d7e",
@@ -63,8 +169,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-25",
-        "discovered_at": "2026-12-25T16:05:35Z",
-        "last_verified": "2026-12-25T16:05:35Z",
+        "discovered_at": "2026-12-25T21:44:47Z",
+        "last_verified": "2026-12-25T21:44:47Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -95,7 +201,113 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-25T16:05:35Z"
+      "discovered_at": "2026-12-25T21:44:47Z"
+    },
+    "5dadce88d238b4ae": {
+      "id": "5dadce88d238b4ae",
+      "family_id": "e47dd2be00ec",
+      "probable_duplicate_of": null,
+      "company": "PwC Egypt Technology and Innovation Centre (ETIC)",
+      "title": "ETIC, Risk & Assurance - Associate",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/etic-risk-assurance-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4495496990"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/etic-risk-assurance-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4495496990",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-25",
+        "discovered_at": "2026-12-25T21:44:47Z",
+        "last_verified": "2026-12-25T21:44:47Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "ETIC, Risk & Assurance - Associate (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Junior SFE Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-25T21:44:47Z"
+    },
+    "fab06ee54c013b73": {
+      "id": "fab06ee54c013b73",
+      "family_id": "afe735dc728f",
+      "probable_duplicate_of": null,
+      "company": "Property Finder",
+      "title": "Property Graph Data Analyst",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/property-graph-data-analyst-at-property-finder-4502212429"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/property-graph-data-analyst-at-property-finder-4502212429",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-25",
+        "discovered_at": "2026-12-25T21:44:47Z",
+        "last_verified": "2026-12-25T21:44:47Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Property Graph Data Analyst (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Junior SFE Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-25T21:44:47Z"
     },
     "8f758dfb08513114": {
       "id": "8f758dfb08513114",
@@ -116,8 +328,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-25",
-        "discovered_at": "2026-12-25T16:05:35Z",
-        "last_verified": "2026-12-25T16:05:35Z",
+        "discovered_at": "2026-12-25T21:44:47Z",
+        "last_verified": "2026-12-25T21:44:47Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -148,29 +360,29 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-25T16:05:35Z"
+      "discovered_at": "2026-12-25T21:44:47Z"
     },
-    "5dadce88d238b4ae": {
-      "id": "5dadce88d238b4ae",
-      "family_id": "e47dd2be00ec",
+    "842ce7c78d3e8f75": {
+      "id": "842ce7c78d3e8f75",
+      "family_id": "ccdd83760085",
       "probable_duplicate_of": null,
-      "company": "PwC Egypt Technology and Innovation Centre (ETIC)",
-      "title": "ETIC, Risk & Assurance - Associate",
+      "company": "Arab Business Machine",
+      "title": "Specialist - Planning",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/etic-risk-assurance-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4495496990"
+        "https://eg.linkedin.com/jobs/view/specialist-planning-at-arab-business-machine-4462535323"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/etic-risk-assurance-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4495496990",
+      "primary_url": "https://eg.linkedin.com/jobs/view/specialist-planning-at-arab-business-machine-4462535323",
       "location": "Cairo, Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-25",
-        "discovered_at": "2026-12-25T16:05:35Z",
-        "last_verified": "2026-12-25T16:05:35Z",
+        "discovered_at": "2026-12-25T21:44:47Z",
+        "last_verified": "2026-12-25T21:44:47Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -179,14 +391,20 @@
         "egypt_status": "CONFIRMED"
       },
       "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+        "reason_first": "Specialist - Planning (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Sales Operations Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
       },
       "commute": {
         "score": null,
@@ -195,29 +413,29 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-25T16:05:35Z"
+      "discovered_at": "2026-12-25T21:44:47Z"
     },
-    "fab06ee54c013b73": {
-      "id": "fab06ee54c013b73",
-      "family_id": "afe735dc728f",
+    "2bc5e89625604908": {
+      "id": "2bc5e89625604908",
+      "family_id": "898f1a239b89",
       "probable_duplicate_of": null,
-      "company": "Property Finder",
-      "title": "Property Graph Data Analyst",
+      "company": "GE HealthCare",
+      "title": "Global Customs Classification Specialist",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/property-graph-data-analyst-at-property-finder-4502212429"
+        "https://eg.linkedin.com/jobs/view/global-customs-classification-specialist-at-ge-healthcare-4498255161"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/property-graph-data-analyst-at-property-finder-4502212429",
+      "primary_url": "https://eg.linkedin.com/jobs/view/global-customs-classification-specialist-at-ge-healthcare-4498255161",
       "location": "Cairo, Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-25",
-        "discovered_at": "2026-12-25T16:05:35Z",
-        "last_verified": "2026-12-25T16:05:35Z",
+        "discovered_at": "2026-12-25T21:44:47Z",
+        "last_verified": "2026-12-25T21:44:47Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -226,14 +444,20 @@
         "egypt_status": "CONFIRMED"
       },
       "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+        "reason_first": "Global Customs Classification Specialist (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "SFE Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
       },
       "commute": {
         "score": null,
@@ -242,7 +466,7 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-25T16:05:35Z"
+      "discovered_at": "2026-12-25T21:44:47Z"
     },
     "587f7a75f1e1edba": {
       "id": "587f7a75f1e1edba",
@@ -263,8 +487,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-25",
-        "discovered_at": "2026-12-25T16:05:35Z",
-        "last_verified": "2026-12-25T16:05:35Z",
+        "discovered_at": "2026-12-25T21:44:47Z",
+        "last_verified": "2026-12-25T21:44:47Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -289,7 +513,7 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-25T16:05:35Z"
+      "discovered_at": "2026-12-25T21:44:47Z"
     },
     "a363930bb7935f8b": {
       "id": "a363930bb7935f8b",
@@ -310,8 +534,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-25",
-        "discovered_at": "2026-12-25T16:05:35Z",
-        "last_verified": "2026-12-25T16:05:35Z",
+        "discovered_at": "2026-12-25T21:44:47Z",
+        "last_verified": "2026-12-25T21:44:47Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -336,89 +560,11 @@
         "status": "ESTIMATED",
         "summary": "تقدير: المعادي · حوالي ٥٥ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
       },
-      "discovered_at": "2026-12-25T16:05:35Z"
-    },
-    "842ce7c78d3e8f75": {
-      "id": "842ce7c78d3e8f75",
-      "family_id": "ccdd83760085",
-      "probable_duplicate_of": null,
-      "company": "Arab Business Machine",
-      "title": "Specialist - Planning",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/specialist-planning-at-arab-business-machine-4462535323"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/specialist-planning-at-arab-business-machine-4462535323",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-25",
-        "discovered_at": "2026-12-25T16:05:35Z",
-        "last_verified": "2026-12-25T16:05:35Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-25T16:05:35Z"
+      "discovered_at": "2026-12-25T21:44:47Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-22T21:44:15Z",
-      "published_at": "2026-12-22T21:44:15Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 1
-    },
     {
       "completed_at": "2026-12-23T01:52:36Z",
       "published_at": "2026-12-23T01:52:36Z",
@@ -759,6 +905,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 7
+    },
+    {
+      "completed_at": "2026-12-25T21:45:30Z",
+      "published_at": "2026-12-25T21:45:30Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 10
     }
   ]
 }
