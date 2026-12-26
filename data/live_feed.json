@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-26T14:38:26Z",
-    "feed_published_at": "2026-12-26T14:38:26Z",
+    "scan_completed_at": "2026-12-26T19:12:48Z",
+    "feed_published_at": "2026-12-26T19:12:48Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 12,
+    "total_active": 10,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (49 إعلان)",
-        "count": 49
+        "label": "نجح (89 إعلان)",
+        "count": 89
       },
       "indeed_google": {
         "state": "OK",
@@ -18,8 +18,8 @@
       },
       "hiring_posts": {
         "state": "OK",
-        "label": "نجح (8 بوست)",
-        "count": 8
+        "label": "نجح (2 بوست)",
+        "count": 2
       },
       "egypt_companies": {
         "state": "OK_ZERO",
@@ -44,27 +44,27 @@
     }
   },
   "jobs": {
-    "f65c59bee40863fe": {
-      "id": "f65c59bee40863fe",
-      "family_id": "b733b4aa49b3",
+    "f5b16543f634ca13": {
+      "id": "f5b16543f634ca13",
+      "family_id": "291c80e2c399",
       "probable_duplicate_of": null,
       "company": "بوست توظيف (بحث مباشر)",
-      "title": "العاب ماهر - العاب مجانية اون لاين",
+      "title": "Using product keys with Microsoft 365 | Microsoft Support",
       "sources": [
         "بوستات التوظيف"
       ],
       "source_category": "hiring_posts",
       "all_urls": [
-        "https://www.ttt4.com/"
+        "https://support.microsoft.com/en-us/microsoft-365-activation-licensing/office-install/using-product-keys-with-microsoft-365"
       ],
-      "primary_url": "https://www.ttt4.com/",
+      "primary_url": "https://support.microsoft.com/en-us/microsoft-365-activation-licensing/office-install/using-product-keys-with-microsoft-365",
       "location": null,
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": null,
-        "discovered_at": "2026-12-26T14:38:03Z",
-        "last_verified": "2026-12-26T14:38:03Z",
+        "discovered_at": "2026-12-26T19:12:17Z",
+        "last_verified": "2026-12-26T19:12:17Z",
         "apply_state": "NEEDS_VERIFICATION",
         "apply_state_ar": "محتاج تحقق",
         "action_label": "افتح الرابط",
@@ -73,27 +73,22 @@
         "egypt_status": "UNKNOWN"
       },
       "fit": {
-        "score": 77,
+        "score": 54,
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "العاب ماهر - العاب مجانية اون لاين · متابعة الأداء والتقارير التجارية (SFE / Operations) · تحليل الأعمال والنظم (Business & Systems Analysis)",
-        "caveat_first": "يقبل حديثي التخرج صراحة",
+        "reason_first": "Using product keys with Microsoft 365 | Microsoft Support · Excel المتقدم وPower Query وVBA · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "site:linkedin.com/posts (\"fresh\" OR \"junior\" OR \"entry level\" OR \"intern\" OR \"internship\" OR \"graduate\" OR \"0-1\") (\"data\" OR \"bi\" OR \"analytics\" OR \"business an",
+            "quote": "Use your Microsoft account , not your product key, to install and activate Office and individually purchased Microsoft 365 apps, such as Project, Visio, Word, E",
+            "cv": "نظام حجز فعاليات فعلي بـ Excel/VBA وأتمتة رسائل التأكيد لـ 500–1,000 مشارك"
+          },
+          {
+            "tag": "شرط أساسي",
+            "quote": "site:linkedin.com/posts (\"hiring\" OR \"we are hiring\" OR \"send your cv\" OR \"send cv\" OR \"dm me\") (\"data analyst\" OR \"bi analyst\" OR \"business intelligence\" OR \"r",
             "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          },
-          {
-            "tag": "شرط أساسي",
-            "quote": "site:linkedin.com/posts (\"fresh\" OR \"junior\" OR \"entry level\" OR \"intern\" OR \"internship\" OR \"graduate\" OR \"0-1\") (\"data\" OR \"bi\" OR \"analytics\" OR \"business an",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
-          },
-          {
-            "tag": "قبول فريش",
-            "quote": "site:linkedin.com/posts (\"fresh\" OR \"junior\" OR \"entry level\" OR \"intern\" OR \"internship\" OR \"graduate\" OR \"0-1\") (\"data\" OR \"bi\" OR \"analytics\" OR \"business an",
-            "cv": "خريج حديث مع 3+ مشاريع تحليل بيانات وتدريبات CIB وبنك القاهرة والبنك المركزي"
           }
         ],
         "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
@@ -105,29 +100,29 @@
         "status": "UNKNOWN",
         "summary": "العنوان غير مذكور"
       },
-      "discovered_at": "2026-12-26T14:38:03Z"
+      "discovered_at": "2026-12-26T19:12:17Z"
     },
-    "ef183f6487bdd05f": {
-      "id": "ef183f6487bdd05f",
-      "family_id": "8cbb98a0a63a",
+    "5d655e35ab7f0bf0": {
+      "id": "5d655e35ab7f0bf0",
+      "family_id": "716331a9403d",
       "probable_duplicate_of": null,
       "company": "بوست توظيف (بحث مباشر)",
-      "title": "تأثير الذكاء الاصطناعي على إدارة المواهب: كيف يغيّر الذكاء الاصطناعي ...",
+      "title": "How to find and enter your Office product key | Microsoft",
       "sources": [
         "بوستات التوظيف"
       ],
       "source_category": "hiring_posts",
       "all_urls": [
-        "https://www.jotform.com/ar/ai/agents/taathir-aldhaka-alistinaei-ala-idarat-almawahib-fi-istiqtab-almawahib/"
+        "https://www.youtube.com/watch?v=UkpT032k2L8"
       ],
-      "primary_url": "https://www.jotform.com/ar/ai/agents/taathir-aldhaka-alistinaei-ala-idarat-almawahib-fi-istiqtab-almawahib/",
+      "primary_url": "https://www.youtube.com/watch?v=UkpT032k2L8",
       "location": null,
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": null,
-        "discovered_at": "2026-12-26T14:38:03Z",
-        "last_verified": "2026-12-26T14:38:03Z",
+        "discovered_at": "2026-12-26T19:12:17Z",
+        "last_verified": "2026-12-26T19:12:17Z",
         "apply_state": "NEEDS_VERIFICATION",
         "apply_state_ar": "محتاج تحقق",
         "action_label": "افتح الرابط",
@@ -136,22 +131,22 @@
         "egypt_status": "UNKNOWN"
       },
       "fit": {
-        "score": 55,
+        "score": 54,
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "تأثير الذكاء الاصطناعي على إدارة المواهب: كيف يغيّر الذكاء الاصطناعي ... · SQL & قواعد البيانات العلائقية · Excel المتقدم وPower Query وVBA",
+        "reason_first": "How to find and enter your Office product key | Microsoft · Excel المتقدم وPower Query وVBA · متابعة الأداء والتقارير التجارية (SFE / Operations)",
         "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "site:linkedin.com/posts (\"مطلوب\" OR \"فرصة عمل\" OR \"توظيف\" OR \"ابعت\" OR \"سي في\" OR \"cv\") (\"بيانات\" OR \"تحليل\" OR \"تقارير\" OR \"data\" OR \"bi\" OR \"excel\" OR \"sql\") ",
-            "cv": "تصميم قاعدة بيانات 6+ كيانات (ERD) في مشروع NTI + تحليل 5,000 معاملة دفع رقمي بـ SQL"
+            "quote": "This video tells you how to get started with your Microsoft 365 product key to activate and install Office products such as Outlook, Excel, Word, and PowerPoint",
+            "cv": "نظام حجز فعاليات فعلي بـ Excel/VBA وأتمتة رسائل التأكيد لـ 500–1,000 مشارك"
           },
           {
             "tag": "شرط أساسي",
-            "quote": "site:linkedin.com/posts (\"مطلوب\" OR \"فرصة عمل\" OR \"توظيف\" OR \"ابعت\" OR \"سي في\" OR \"cv\") (\"بيانات\" OR \"تحليل\" OR \"تقارير\" OR \"data\" OR \"bi\" OR \"excel\" OR \"sql\") ",
-            "cv": "نظام حجز فعاليات فعلي بـ Excel/VBA وأتمتة رسائل التأكيد لـ 500–1,000 مشارك"
+            "quote": "site:linkedin.com/posts (\"hiring\" OR \"we are hiring\" OR \"send your cv\" OR \"send cv\" OR \"dm me\") (\"data analyst\" OR \"bi analyst\" OR \"business intelligence\" OR \"r",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
           }
         ],
         "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
@@ -163,53 +158,48 @@
         "status": "UNKNOWN",
         "summary": "العنوان غير مذكور"
       },
-      "discovered_at": "2026-12-26T14:38:03Z"
+      "discovered_at": "2026-12-26T19:12:17Z"
     },
-    "146050089e031f6b": {
-      "id": "146050089e031f6b",
-      "family_id": "5e2c7658424d",
+    "8713d424174c021a": {
+      "id": "8713d424174c021a",
+      "family_id": "4268886bf854",
       "probable_duplicate_of": null,
-      "company": "بوست توظيف (بحث مباشر)",
-      "title": "الذكاء الاصطناعي في إدارة الموارد البشرية: تحويل اكتساب المواهب ...",
+      "company": "Canonical",
+      "title": "Graduate Recruitment Analyst",
       "sources": [
-        "بوستات التوظيف"
+        "LinkedIn Jobs"
       ],
-      "source_category": "hiring_posts",
+      "source_category": "job_board",
       "all_urls": [
-        "https://www.arabicscholar.com/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%81%d9%8a-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%b1%d8%af-%d8%a7%d9%84%d8%a8-2/"
+        "https://eg.linkedin.com/jobs/view/graduate-recruitment-analyst-at-canonical-4498590424"
       ],
-      "primary_url": "https://www.arabicscholar.com/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%81%d9%8a-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%b1%d8%af-%d8%a7%d9%84%d8%a8-2/",
-      "location": null,
+      "primary_url": "https://eg.linkedin.com/jobs/view/graduate-recruitment-analyst-at-canonical-4498590424",
+      "location": "Alexandria, Alexandria, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
-        "first_published": null,
-        "discovered_at": "2026-12-26T14:38:03Z",
-        "last_verified": "2026-12-26T14:38:03Z",
-        "apply_state": "NEEDS_VERIFICATION",
-        "apply_state_ar": "محتاج تحقق",
-        "action_label": "افتح الرابط",
+        "first_published": "2026-12-26",
+        "discovered_at": "2026-12-26T19:12:17Z",
+        "last_verified": "2026-12-26T19:12:17Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
         "is_company_page": false,
-        "egypt_eligibility": "العنوان غير مذكور",
-        "egypt_status": "UNKNOWN"
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
       },
       "fit": {
-        "score": 55,
+        "score": 38,
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "الذكاء الاصطناعي في إدارة الموارد البشرية: تحويل اكتساب المواهب ... · SQL & قواعد البيانات العلائقية · Excel المتقدم وPower Query وVBA",
+        "reason_first": "Graduate Recruitment Analyst (Alexandria, Alexandria, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
         "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "site:linkedin.com/posts (\"مطلوب\" OR \"فرصة عمل\" OR \"توظيف\" OR \"ابعت\" OR \"سي في\" OR \"cv\") (\"بيانات\" OR \"تحليل\" OR \"تقارير\" OR \"data\" OR \"bi\" OR \"excel\" OR \"sql\") ",
-            "cv": "تصميم قاعدة بيانات 6+ كيانات (ERD) في مشروع NTI + تحليل 5,000 معاملة دفع رقمي بـ SQL"
-          },
-          {
-            "tag": "شرط أساسي",
-            "quote": "site:linkedin.com/posts (\"مطلوب\" OR \"فرصة عمل\" OR \"توظيف\" OR \"ابعت\" OR \"سي في\" OR \"cv\") (\"بيانات\" OR \"تحليل\" OR \"تقارير\" OR \"data\" OR \"bi\" OR \"excel\" OR \"sql\") ",
-            "cv": "نظام حجز فعاليات فعلي بـ Excel/VBA وأتمتة رسائل التأكيد لـ 500–1,000 مشارك"
+            "quote": "SFE Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
           }
         ],
         "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
@@ -218,184 +208,10 @@
         "score": null,
         "one_way_min": null,
         "days_per_week": null,
-        "status": "UNKNOWN",
-        "summary": "العنوان غير مذكور"
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-26T14:38:03Z"
-    },
-    "dc68b3f4c51ee9da": {
-      "id": "dc68b3f4c51ee9da",
-      "family_id": "124b297cb3e7",
-      "probable_duplicate_of": null,
-      "company": "بوست توظيف (بحث مباشر)",
-      "title": "تأثير الذكاء الاصطناعي في إدارة المواهب البشرية",
-      "sources": [
-        "بوستات التوظيف"
-      ],
-      "source_category": "hiring_posts",
-      "all_urls": [
-        "http://dspace.univ-skikda.dz:4000/items/f4ed5d24-1c90-472b-a9b9-4db74589183c/full"
-      ],
-      "primary_url": "http://dspace.univ-skikda.dz:4000/items/f4ed5d24-1c90-472b-a9b9-4db74589183c/full",
-      "location": null,
-      "work_mode": null,
-      "is_training": true,
-      "receipt": {
-        "first_published": null,
-        "discovered_at": "2026-12-26T14:38:03Z",
-        "last_verified": "2026-12-26T14:38:03Z",
-        "apply_state": "NEEDS_VERIFICATION",
-        "apply_state_ar": "محتاج تحقق",
-        "action_label": "افتح الرابط",
-        "is_company_page": false,
-        "egypt_eligibility": "العنوان غير مذكور",
-        "egypt_status": "UNKNOWN"
-      },
-      "fit": {
-        "score": 55,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "تأثير الذكاء الاصطناعي في إدارة المواهب البشرية · SQL & قواعد البيانات العلائقية · Excel المتقدم وPower Query وVBA",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "site:linkedin.com/posts (\"مطلوب\" OR \"فرصة عمل\" OR \"توظيف\" OR \"ابعت\" OR \"سي في\" OR \"cv\") (\"بيانات\" OR \"تحليل\" OR \"تقارير\" OR \"data\" OR \"bi\" OR \"excel\" OR \"sql\") ",
-            "cv": "تصميم قاعدة بيانات 6+ كيانات (ERD) في مشروع NTI + تحليل 5,000 معاملة دفع رقمي بـ SQL"
-          },
-          {
-            "tag": "شرط أساسي",
-            "quote": "site:linkedin.com/posts (\"مطلوب\" OR \"فرصة عمل\" OR \"توظيف\" OR \"ابعت\" OR \"سي في\" OR \"cv\") (\"بيانات\" OR \"تحليل\" OR \"تقارير\" OR \"data\" OR \"bi\" OR \"excel\" OR \"sql\") ",
-            "cv": "نظام حجز فعاليات فعلي بـ Excel/VBA وأتمتة رسائل التأكيد لـ 500–1,000 مشارك"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "UNKNOWN",
-        "summary": "العنوان غير مذكور"
-      },
-      "discovered_at": "2026-12-26T14:38:03Z"
-    },
-    "fc93b56cacf8ca70": {
-      "id": "fc93b56cacf8ca70",
-      "family_id": "b901d9c2cdcd",
-      "probable_duplicate_of": null,
-      "company": "بوست توظيف (بحث مباشر)",
-      "title": "الذكاء الاصطناعي وحركية المواهب: من المراجعات السنوية إلى الرؤية المستمرة",
-      "sources": [
-        "بوستات التوظيف"
-      ],
-      "source_category": "hiring_posts",
-      "all_urls": [
-        "https://shaya-hrd.com/ar/blog/ai-talent-mobility-continuous-insight"
-      ],
-      "primary_url": "https://shaya-hrd.com/ar/blog/ai-talent-mobility-continuous-insight",
-      "location": null,
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": null,
-        "discovered_at": "2026-12-26T14:38:03Z",
-        "last_verified": "2026-12-26T14:38:03Z",
-        "apply_state": "NEEDS_VERIFICATION",
-        "apply_state_ar": "محتاج تحقق",
-        "action_label": "افتح الرابط",
-        "is_company_page": false,
-        "egypt_eligibility": "العنوان غير مذكور",
-        "egypt_status": "UNKNOWN"
-      },
-      "fit": {
-        "score": 55,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "الذكاء الاصطناعي وحركية المواهب: من المراجعات السنوية إلى الرؤية المستمرة · SQL & قواعد البيانات العلائقية · Excel المتقدم وPower Query وVBA",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "site:linkedin.com/posts (\"مطلوب\" OR \"فرصة عمل\" OR \"توظيف\" OR \"ابعت\" OR \"سي في\" OR \"cv\") (\"بيانات\" OR \"تحليل\" OR \"تقارير\" OR \"data\" OR \"bi\" OR \"excel\" OR \"sql\") ",
-            "cv": "تصميم قاعدة بيانات 6+ كيانات (ERD) في مشروع NTI + تحليل 5,000 معاملة دفع رقمي بـ SQL"
-          },
-          {
-            "tag": "شرط أساسي",
-            "quote": "site:linkedin.com/posts (\"مطلوب\" OR \"فرصة عمل\" OR \"توظيف\" OR \"ابعت\" OR \"سي في\" OR \"cv\") (\"بيانات\" OR \"تحليل\" OR \"تقارير\" OR \"data\" OR \"bi\" OR \"excel\" OR \"sql\") ",
-            "cv": "نظام حجز فعاليات فعلي بـ Excel/VBA وأتمتة رسائل التأكيد لـ 500–1,000 مشارك"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "UNKNOWN",
-        "summary": "العنوان غير مذكور"
-      },
-      "discovered_at": "2026-12-26T14:38:03Z"
-    },
-    "9861b20e41c076f2": {
-      "id": "9861b20e41c076f2",
-      "family_id": "124b297cb3e7",
-      "probable_duplicate_of": "dc68b3f4c51ee9da",
-      "company": "بوست توظيف (بحث مباشر)",
-      "title": "تأثير الذكاء الاصطناعي في إدارة المواهب البشرية",
-      "sources": [
-        "بوستات التوظيف"
-      ],
-      "source_category": "hiring_posts",
-      "all_urls": [
-        "http://dspace.univ-skikda.dz:4000/items/f4ed5d24-1c90-472b-a9b9-4db74589183c"
-      ],
-      "primary_url": "http://dspace.univ-skikda.dz:4000/items/f4ed5d24-1c90-472b-a9b9-4db74589183c",
-      "location": null,
-      "work_mode": null,
-      "is_training": true,
-      "receipt": {
-        "first_published": null,
-        "discovered_at": "2026-12-26T14:38:03Z",
-        "last_verified": "2026-12-26T14:38:03Z",
-        "apply_state": "NEEDS_VERIFICATION",
-        "apply_state_ar": "محتاج تحقق",
-        "action_label": "افتح الرابط",
-        "is_company_page": false,
-        "egypt_eligibility": "العنوان غير مذكور",
-        "egypt_status": "UNKNOWN"
-      },
-      "fit": {
-        "score": 55,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "تأثير الذكاء الاصطناعي في إدارة المواهب البشرية · SQL & قواعد البيانات العلائقية · Excel المتقدم وPower Query وVBA",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "site:linkedin.com/posts (\"مطلوب\" OR \"فرصة عمل\" OR \"توظيف\" OR \"ابعت\" OR \"سي في\" OR \"cv\") (\"بيانات\" OR \"تحليل\" OR \"تقارير\" OR \"data\" OR \"bi\" OR \"excel\" OR \"sql\") ",
-            "cv": "تصميم قاعدة بيانات 6+ كيانات (ERD) في مشروع NTI + تحليل 5,000 معاملة دفع رقمي بـ SQL"
-          },
-          {
-            "tag": "شرط أساسي",
-            "quote": "site:linkedin.com/posts (\"مطلوب\" OR \"فرصة عمل\" OR \"توظيف\" OR \"ابعت\" OR \"سي في\" OR \"cv\") (\"بيانات\" OR \"تحليل\" OR \"تقارير\" OR \"data\" OR \"bi\" OR \"excel\" OR \"sql\") ",
-            "cv": "نظام حجز فعاليات فعلي بـ Excel/VBA وأتمتة رسائل التأكيد لـ 500–1,000 مشارك"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "UNKNOWN",
-        "summary": "العنوان غير مذكور"
-      },
-      "discovered_at": "2026-12-26T14:38:03Z"
+      "discovered_at": "2026-12-26T19:12:17Z"
     },
     "20b2be0248638160": {
       "id": "20b2be0248638160",
@@ -416,8 +232,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-26",
-        "discovered_at": "2026-12-26T14:38:03Z",
-        "last_verified": "2026-12-26T14:38:03Z",
+        "discovered_at": "2026-12-26T19:12:17Z",
+        "last_verified": "2026-12-26T19:12:17Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -448,7 +264,7 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-26T14:38:03Z"
+      "discovered_at": "2026-12-26T19:12:17Z"
     },
     "1b23b25da710c274": {
       "id": "1b23b25da710c274",
@@ -469,8 +285,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-26",
-        "discovered_at": "2026-12-26T14:38:03Z",
-        "last_verified": "2026-12-26T14:38:03Z",
+        "discovered_at": "2026-12-26T19:12:17Z",
+        "last_verified": "2026-12-26T19:12:17Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -501,113 +317,7 @@
         "status": "ESTIMATED",
         "summary": "تقدير: مصر الجديدة · حوالي ٤٥ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
       },
-      "discovered_at": "2026-12-26T14:38:03Z"
-    },
-    "c22c5da44b8cf701": {
-      "id": "c22c5da44b8cf701",
-      "family_id": "c10d68cb5bde",
-      "probable_duplicate_of": null,
-      "company": "بوست توظيف (بحث مباشر)",
-      "title": "نظام التكييف المركزي: حل متكامل لتبريد المباني الحديثة بكفاءة واستقرار",
-      "sources": [
-        "بوستات التوظيف"
-      ],
-      "source_category": "hiring_posts",
-      "all_urls": [
-        "https://www.slideshare.net/slideshow/ss-0834/287086972"
-      ],
-      "primary_url": "https://www.slideshare.net/slideshow/ss-0834/287086972",
-      "location": null,
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": null,
-        "discovered_at": "2026-12-26T14:38:03Z",
-        "last_verified": "2026-12-26T14:38:03Z",
-        "apply_state": "NEEDS_VERIFICATION",
-        "apply_state_ar": "محتاج تحقق",
-        "action_label": "افتح الرابط",
-        "is_company_page": false,
-        "egypt_eligibility": "العنوان غير مذكور",
-        "egypt_status": "UNKNOWN"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "نظام التكييف المركزي: حل متكامل لتبريد المباني الحديثة بكفاءة واستقرار · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "site:linkedin.com/posts (\"hiring\" OR \"we are hiring\" OR \"send your cv\" OR \"send cv\" OR \"dm me\") (\"data analyst\" OR \"bi analyst\" OR \"business intelligence\" OR \"r",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "UNKNOWN",
-        "summary": "العنوان غير مذكور"
-      },
-      "discovered_at": "2026-12-26T14:38:03Z"
-    },
-    "6964d189ed13b7f2": {
-      "id": "6964d189ed13b7f2",
-      "family_id": "14f23d01d370",
-      "probable_duplicate_of": null,
-      "company": "بوست توظيف (بحث مباشر)",
-      "title": "تكييف مركزي كاريير وميديا | باكدج وتشيلر وVRF",
-      "sources": [
-        "بوستات التوظيف"
-      ],
-      "source_category": "hiring_posts",
-      "all_urls": [
-        "https://carrieregy.com/central-air-conditioning/"
-      ],
-      "primary_url": "https://carrieregy.com/central-air-conditioning/",
-      "location": null,
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": null,
-        "discovered_at": "2026-12-26T14:38:03Z",
-        "last_verified": "2026-12-26T14:38:03Z",
-        "apply_state": "NEEDS_VERIFICATION",
-        "apply_state_ar": "محتاج تحقق",
-        "action_label": "افتح الرابط",
-        "is_company_page": false,
-        "egypt_eligibility": "العنوان غير مذكور",
-        "egypt_status": "UNKNOWN"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "تكييف مركزي كاريير وميديا | باكدج وتشيلر وVRF · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "site:linkedin.com/posts (\"hiring\" OR \"we are hiring\" OR \"send your cv\" OR \"send cv\" OR \"dm me\") (\"data analyst\" OR \"bi analyst\" OR \"business intelligence\" OR \"r",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "UNKNOWN",
-        "summary": "العنوان غير مذكور"
-      },
-      "discovered_at": "2026-12-26T14:38:03Z"
+      "discovered_at": "2026-12-26T19:12:17Z"
     },
     "173a4ae8b251879f": {
       "id": "173a4ae8b251879f",
@@ -628,8 +338,114 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-26",
-        "discovered_at": "2026-12-26T14:38:03Z",
-        "last_verified": "2026-12-26T14:38:03Z",
+        "discovered_at": "2026-12-26T19:12:17Z",
+        "last_verified": "2026-12-26T19:12:17Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "SAP HCM Consultant (Al Qalyubiyah, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "SFE Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-26T19:12:17Z"
+    },
+    "5baffa7e3b86e183": {
+      "id": "5baffa7e3b86e183",
+      "family_id": "bf735330e72d",
+      "probable_duplicate_of": null,
+      "company": "DXC Technology",
+      "title": "Sap SuccessFactor Consultant (EC/ECP)",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/sap-successfactor-consultant-ec-ecp-at-dxc-technology-4489263809"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/sap-successfactor-consultant-ec-ecp-at-dxc-technology-4489263809",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-26",
+        "discovered_at": "2026-12-26T19:12:17Z",
+        "last_verified": "2026-12-26T19:12:17Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 38,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Sap SuccessFactor Consultant (EC/ECP) (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "SFE Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-26T19:12:17Z"
+    },
+    "8713d185c8799920": {
+      "id": "8713d185c8799920",
+      "family_id": "e8d7ef3175f3",
+      "probable_duplicate_of": null,
+      "company": "Minds For Integrated Solutions",
+      "title": "Information Technology Specialist",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/information-technology-specialist-at-minds-for-integrated-solutions-4504294073"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/information-technology-specialist-at-minds-for-integrated-solutions-4504294073",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-26",
+        "discovered_at": "2026-12-26T19:12:17Z",
+        "last_verified": "2026-12-26T19:12:17Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -642,7 +458,7 @@
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "SAP HCM Consultant (Al Qalyubiyah, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "reason_first": "Information Technology Specialist (Cairo, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
         "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
@@ -660,29 +476,82 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-26T14:38:03Z"
+      "discovered_at": "2026-12-26T19:12:17Z"
     },
-    "cc915ff37a6b5b98": {
-      "id": "cc915ff37a6b5b98",
-      "family_id": "b49c389e7fea",
+    "819ea3792fef3101": {
+      "id": "819ea3792fef3101",
+      "family_id": "693f47804dc6",
       "probable_duplicate_of": null,
-      "company": "Vesta Hospitality",
-      "title": "Performance Marketing & Acquisition Specialist",
+      "company": "Microsoft",
+      "title": "Technical Support Engineer Intern for People with Disabilities (Ignite Program)",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/performance-marketing-acquisition-specialist-at-vesta-hospitality-4504703217"
+        "https://eg.linkedin.com/jobs/view/technical-support-engineer-intern-for-people-with-disabilities-ignite-program-at-microsoft-4491085462"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/performance-marketing-acquisition-specialist-at-vesta-hospitality-4504703217",
-      "location": "Giza, Al Jizah, Egypt",
+      "primary_url": "https://eg.linkedin.com/jobs/view/technical-support-engineer-intern-for-people-with-disabilities-ignite-program-at-microsoft-4491085462",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": true,
+      "receipt": {
+        "first_published": "2026-12-26",
+        "discovered_at": "2026-12-26T19:12:17Z",
+        "last_verified": "2026-12-26T19:12:17Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 37,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Technical Support Engineer Intern for People with Disabilities (Ignite Program) (Cairo, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Junior Systems Analyst",
+            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+          }
+        ],
+        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-26T19:12:17Z"
+    },
+    "f42134bc1f3b8af5": {
+      "id": "f42134bc1f3b8af5",
+      "family_id": "a80261fd967b",
+      "probable_duplicate_of": null,
+      "company": "Deloitte",
+      "title": "Associate | Audit & Assurance | Audit | Egypt - Mustaqbaly Program",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/associate-audit-assurance-audit-egypt-mustaqbaly-program-at-deloitte-4409858639"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/associate-audit-assurance-audit-egypt-mustaqbaly-program-at-deloitte-4409858639",
+      "location": "Cairo, Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-26",
-        "discovered_at": "2026-12-26T14:38:03Z",
-        "last_verified": "2026-12-26T14:38:03Z",
+        "discovered_at": "2026-12-26T19:12:17Z",
+        "last_verified": "2026-12-26T19:12:17Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -701,48 +570,17 @@
         "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
       },
       "commute": {
-        "score": 80,
-        "one_way_min": 38,
+        "score": null,
+        "one_way_min": null,
         "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: الجيزة · حوالي ٣٨ دقيقة من شبرا (مترو خط ٢ مباشر) · أيام المكتب محتاجة تأكيد"
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-26T14:38:03Z"
+      "discovered_at": "2026-12-26T19:12:17Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-23T21:43:01Z",
-      "published_at": "2026-12-23T21:43:01Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 33
-    },
     {
       "completed_at": "2026-12-24T02:04:16Z",
       "published_at": "2026-12-24T02:04:16Z",
@@ -1083,6 +921,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 12
+    },
+    {
+      "completed_at": "2026-12-26T19:12:48Z",
+      "published_at": "2026-12-26T19:12:48Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 10
     }
   ]
 }
