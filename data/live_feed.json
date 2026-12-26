@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-26T19:12:48Z",
-    "feed_published_at": "2026-12-26T19:12:48Z",
+    "scan_completed_at": "2026-12-26T23:14:29Z",
+    "feed_published_at": "2026-12-26T23:14:29Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 10,
+    "total_active": 7,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (89 إعلان)",
-        "count": 89
+        "label": "نجح (96 إعلان)",
+        "count": 96
       },
       "indeed_google": {
         "state": "OK",
@@ -17,9 +17,9 @@
         "count": 3
       },
       "hiring_posts": {
-        "state": "OK",
-        "label": "نجح (2 بوست)",
-        "count": 2
+        "state": "FAILED",
+        "label": "تعذّر الوصول للبوستات",
+        "count": 0
       },
       "egypt_companies": {
         "state": "OK_ZERO",
@@ -44,122 +44,6 @@
     }
   },
   "jobs": {
-    "f5b16543f634ca13": {
-      "id": "f5b16543f634ca13",
-      "family_id": "291c80e2c399",
-      "probable_duplicate_of": null,
-      "company": "بوست توظيف (بحث مباشر)",
-      "title": "Using product keys with Microsoft 365 | Microsoft Support",
-      "sources": [
-        "بوستات التوظيف"
-      ],
-      "source_category": "hiring_posts",
-      "all_urls": [
-        "https://support.microsoft.com/en-us/microsoft-365-activation-licensing/office-install/using-product-keys-with-microsoft-365"
-      ],
-      "primary_url": "https://support.microsoft.com/en-us/microsoft-365-activation-licensing/office-install/using-product-keys-with-microsoft-365",
-      "location": null,
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": null,
-        "discovered_at": "2026-12-26T19:12:17Z",
-        "last_verified": "2026-12-26T19:12:17Z",
-        "apply_state": "NEEDS_VERIFICATION",
-        "apply_state_ar": "محتاج تحقق",
-        "action_label": "افتح الرابط",
-        "is_company_page": false,
-        "egypt_eligibility": "العنوان غير مذكور",
-        "egypt_status": "UNKNOWN"
-      },
-      "fit": {
-        "score": 54,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Using product keys with Microsoft 365 | Microsoft Support · Excel المتقدم وPower Query وVBA · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Use your Microsoft account , not your product key, to install and activate Office and individually purchased Microsoft 365 apps, such as Project, Visio, Word, E",
-            "cv": "نظام حجز فعاليات فعلي بـ Excel/VBA وأتمتة رسائل التأكيد لـ 500–1,000 مشارك"
-          },
-          {
-            "tag": "شرط أساسي",
-            "quote": "site:linkedin.com/posts (\"hiring\" OR \"we are hiring\" OR \"send your cv\" OR \"send cv\" OR \"dm me\") (\"data analyst\" OR \"bi analyst\" OR \"business intelligence\" OR \"r",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "UNKNOWN",
-        "summary": "العنوان غير مذكور"
-      },
-      "discovered_at": "2026-12-26T19:12:17Z"
-    },
-    "5d655e35ab7f0bf0": {
-      "id": "5d655e35ab7f0bf0",
-      "family_id": "716331a9403d",
-      "probable_duplicate_of": null,
-      "company": "بوست توظيف (بحث مباشر)",
-      "title": "How to find and enter your Office product key | Microsoft",
-      "sources": [
-        "بوستات التوظيف"
-      ],
-      "source_category": "hiring_posts",
-      "all_urls": [
-        "https://www.youtube.com/watch?v=UkpT032k2L8"
-      ],
-      "primary_url": "https://www.youtube.com/watch?v=UkpT032k2L8",
-      "location": null,
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": null,
-        "discovered_at": "2026-12-26T19:12:17Z",
-        "last_verified": "2026-12-26T19:12:17Z",
-        "apply_state": "NEEDS_VERIFICATION",
-        "apply_state_ar": "محتاج تحقق",
-        "action_label": "افتح الرابط",
-        "is_company_page": false,
-        "egypt_eligibility": "العنوان غير مذكور",
-        "egypt_status": "UNKNOWN"
-      },
-      "fit": {
-        "score": 54,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "How to find and enter your Office product key | Microsoft · Excel المتقدم وPower Query وVBA · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "This video tells you how to get started with your Microsoft 365 product key to activate and install Office products such as Outlook, Excel, Word, and PowerPoint",
-            "cv": "نظام حجز فعاليات فعلي بـ Excel/VBA وأتمتة رسائل التأكيد لـ 500–1,000 مشارك"
-          },
-          {
-            "tag": "شرط أساسي",
-            "quote": "site:linkedin.com/posts (\"hiring\" OR \"we are hiring\" OR \"send your cv\" OR \"send cv\" OR \"dm me\") (\"data analyst\" OR \"bi analyst\" OR \"business intelligence\" OR \"r",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "UNKNOWN",
-        "summary": "العنوان غير مذكور"
-      },
-      "discovered_at": "2026-12-26T19:12:17Z"
-    },
     "8713d424174c021a": {
       "id": "8713d424174c021a",
       "family_id": "4268886bf854",
@@ -179,8 +63,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-26",
-        "discovered_at": "2026-12-26T19:12:17Z",
-        "last_verified": "2026-12-26T19:12:17Z",
+        "discovered_at": "2026-12-26T23:13:41Z",
+        "last_verified": "2026-12-26T23:13:41Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -198,7 +82,7 @@
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "SFE Analyst",
+            "quote": "Junior SFE Analyst",
             "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
           }
         ],
@@ -211,7 +95,7 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-26T19:12:17Z"
+      "discovered_at": "2026-12-26T23:13:41Z"
     },
     "20b2be0248638160": {
       "id": "20b2be0248638160",
@@ -232,8 +116,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-26",
-        "discovered_at": "2026-12-26T19:12:17Z",
-        "last_verified": "2026-12-26T19:12:17Z",
+        "discovered_at": "2026-12-26T23:13:41Z",
+        "last_verified": "2026-12-26T23:13:41Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -264,166 +148,7 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-26T19:12:17Z"
-    },
-    "1b23b25da710c274": {
-      "id": "1b23b25da710c274",
-      "family_id": "63f1d17299d2",
-      "probable_duplicate_of": null,
-      "company": "Qcase",
-      "title": "Supply Chain & Merchandising Specialist",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/supply-chain-merchandising-specialist-at-qcase-4506383714"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/supply-chain-merchandising-specialist-at-qcase-4506383714",
-      "location": "Heliopolis, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-26",
-        "discovered_at": "2026-12-26T19:12:17Z",
-        "last_verified": "2026-12-26T19:12:17Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Supply Chain & Merchandising Specialist (Heliopolis, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Sales Operations Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": 80,
-        "one_way_min": 45,
-        "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: مصر الجديدة · حوالي ٤٥ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
-      },
-      "discovered_at": "2026-12-26T19:12:17Z"
-    },
-    "173a4ae8b251879f": {
-      "id": "173a4ae8b251879f",
-      "family_id": "f54af7f2549e",
-      "probable_duplicate_of": null,
-      "company": "Fresh Graduate in Accounting",
-      "title": "SAP HCM Consultant",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/sap-hcm-consultant-4504291517"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/sap-hcm-consultant-4504291517",
-      "location": "Al Qalyubiyah, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-26",
-        "discovered_at": "2026-12-26T19:12:17Z",
-        "last_verified": "2026-12-26T19:12:17Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "SAP HCM Consultant (Al Qalyubiyah, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "SFE Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-26T19:12:17Z"
-    },
-    "5baffa7e3b86e183": {
-      "id": "5baffa7e3b86e183",
-      "family_id": "bf735330e72d",
-      "probable_duplicate_of": null,
-      "company": "DXC Technology",
-      "title": "Sap SuccessFactor Consultant (EC/ECP)",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/sap-successfactor-consultant-ec-ecp-at-dxc-technology-4489263809"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/sap-successfactor-consultant-ec-ecp-at-dxc-technology-4489263809",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-26",
-        "discovered_at": "2026-12-26T19:12:17Z",
-        "last_verified": "2026-12-26T19:12:17Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Sap SuccessFactor Consultant (EC/ECP) (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "SFE Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-26T19:12:17Z"
+      "discovered_at": "2026-12-26T23:13:41Z"
     },
     "8713d185c8799920": {
       "id": "8713d185c8799920",
@@ -444,8 +169,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-26",
-        "discovered_at": "2026-12-26T19:12:17Z",
-        "last_verified": "2026-12-26T19:12:17Z",
+        "discovered_at": "2026-12-26T23:13:41Z",
+        "last_verified": "2026-12-26T23:13:41Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -476,7 +201,7 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-26T19:12:17Z"
+      "discovered_at": "2026-12-26T23:13:41Z"
     },
     "819ea3792fef3101": {
       "id": "819ea3792fef3101",
@@ -497,8 +222,8 @@
       "is_training": true,
       "receipt": {
         "first_published": "2026-12-26",
-        "discovered_at": "2026-12-26T19:12:17Z",
-        "last_verified": "2026-12-26T19:12:17Z",
+        "discovered_at": "2026-12-26T23:13:41Z",
+        "last_verified": "2026-12-26T23:13:41Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -529,7 +254,7 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-26T19:12:17Z"
+      "discovered_at": "2026-12-26T23:13:41Z"
     },
     "f42134bc1f3b8af5": {
       "id": "f42134bc1f3b8af5",
@@ -550,8 +275,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-26",
-        "discovered_at": "2026-12-26T19:12:17Z",
-        "last_verified": "2026-12-26T19:12:17Z",
+        "discovered_at": "2026-12-26T23:13:41Z",
+        "last_verified": "2026-12-26T23:13:41Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -576,42 +301,105 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-26T19:12:17Z"
+      "discovered_at": "2026-12-26T23:13:41Z"
+    },
+    "44a3f9377779b2a7": {
+      "id": "44a3f9377779b2a7",
+      "family_id": "dcef4dce84c9",
+      "probable_duplicate_of": null,
+      "company": "Siemens EDA (Siemens Digital Industries Software)",
+      "title": "Software QA Engineer",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/software-qa-engineer-at-siemens-eda-siemens-digital-industries-software-4445737822"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/software-qa-engineer-at-siemens-eda-siemens-digital-industries-software-4445737822",
+      "location": "Qesm 2nd New Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-26",
+        "discovered_at": "2026-12-26T23:13:41Z",
+        "last_verified": "2026-12-26T23:13:41Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": 52,
+        "one_way_min": 78,
+        "days_per_week": null,
+        "status": "ESTIMATED",
+        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
+      },
+      "discovered_at": "2026-12-26T23:13:41Z"
+    },
+    "1b23b25da710c274": {
+      "id": "1b23b25da710c274",
+      "family_id": "63f1d17299d2",
+      "probable_duplicate_of": null,
+      "company": "Qcase",
+      "title": "Supply Chain & Merchandising Specialist",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/supply-chain-merchandising-specialist-at-qcase-4506383714"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/supply-chain-merchandising-specialist-at-qcase-4506383714",
+      "location": "Heliopolis, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-26",
+        "discovered_at": "2026-12-26T23:13:41Z",
+        "last_verified": "2026-12-26T23:13:41Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": 80,
+        "one_way_min": 45,
+        "days_per_week": null,
+        "status": "ESTIMATED",
+        "summary": "تقدير: مصر الجديدة · حوالي ٤٥ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
+      },
+      "discovered_at": "2026-12-26T23:13:41Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-24T02:04:16Z",
-      "published_at": "2026-12-24T02:04:16Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 0
-    },
     {
       "completed_at": "2026-12-24T09:38:22Z",
       "published_at": "2026-12-24T09:38:22Z",
@@ -952,6 +740,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 10
+    },
+    {
+      "completed_at": "2026-12-26T23:14:29Z",
+      "published_at": "2026-12-26T23:14:29Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 7
     }
   ]
 }
