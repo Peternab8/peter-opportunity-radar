@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-26T01:55:34Z",
-    "feed_published_at": "2026-12-26T01:55:34Z",
+    "scan_completed_at": "2026-12-26T07:57:25Z",
+    "feed_published_at": "2026-12-26T07:57:25Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
     "total_active": 1,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (87 إعلان)",
-        "count": 87
+        "label": "نجح (26 إعلان)",
+        "count": 26
       },
       "indeed_google": {
         "state": "OK",
@@ -44,27 +44,27 @@
     }
   },
   "jobs": {
-    "66a092d13191eaa8": {
-      "id": "66a092d13191eaa8",
-      "family_id": "6994c7137bdb",
+    "20b2be0248638160": {
+      "id": "20b2be0248638160",
+      "family_id": "0e87ce92d310",
       "probable_duplicate_of": null,
-      "company": "Innovative Work Solutions - Egypt",
-      "title": "Fabric Data Engineer",
+      "company": "HR Egypt Network - HREN",
+      "title": "E-commerce & CRM Specialist",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/fabric-data-engineer-at-innovative-work-solutions-egypt-4506383013"
+        "https://eg.linkedin.com/jobs/view/e-commerce-crm-specialist-at-hr-egypt-network-hren-4506600121"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/fabric-data-engineer-at-innovative-work-solutions-egypt-4506383013",
+      "primary_url": "https://eg.linkedin.com/jobs/view/e-commerce-crm-specialist-at-hr-egypt-network-hren-4506600121",
       "location": "Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-26",
-        "discovered_at": "2026-12-26T01:54:57Z",
-        "last_verified": "2026-12-26T01:54:57Z",
+        "discovered_at": "2026-12-26T07:57:08Z",
+        "last_verified": "2026-12-26T07:57:08Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -89,42 +89,11 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-26T01:54:57Z"
+      "discovered_at": "2026-12-26T07:57:08Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-23T08:01:11Z",
-      "published_at": "2026-12-23T08:01:11Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 7
-    },
     {
       "completed_at": "2026-12-23T16:07:00Z",
       "published_at": "2026-12-23T16:07:00Z",
@@ -438,6 +407,37 @@
     {
       "completed_at": "2026-12-26T01:55:34Z",
       "published_at": "2026-12-26T01:55:34Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 1
+    },
+    {
+      "completed_at": "2026-12-26T07:57:25Z",
+      "published_at": "2026-12-26T07:57:25Z",
       "queries_executed": [
         "Junior Reporting Analyst",
         "Reporting Analyst",
