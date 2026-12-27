@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-26T23:14:29Z",
-    "feed_published_at": "2026-12-26T23:14:29Z",
+    "scan_completed_at": "2026-12-27T03:23:41Z",
+    "feed_published_at": "2026-12-27T03:23:41Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 7,
+    "total_active": 0,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (96 إعلان)",
-        "count": 96
+        "label": "نجح (71 إعلان)",
+        "count": 71
       },
       "indeed_google": {
         "state": "OK",
@@ -43,394 +43,9 @@
       }
     }
   },
-  "jobs": {
-    "8713d424174c021a": {
-      "id": "8713d424174c021a",
-      "family_id": "4268886bf854",
-      "probable_duplicate_of": null,
-      "company": "Canonical",
-      "title": "Graduate Recruitment Analyst",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/graduate-recruitment-analyst-at-canonical-4498590424"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/graduate-recruitment-analyst-at-canonical-4498590424",
-      "location": "Alexandria, Alexandria, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-26",
-        "discovered_at": "2026-12-26T23:13:41Z",
-        "last_verified": "2026-12-26T23:13:41Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Graduate Recruitment Analyst (Alexandria, Alexandria, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Junior SFE Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-26T23:13:41Z"
-    },
-    "20b2be0248638160": {
-      "id": "20b2be0248638160",
-      "family_id": "0e87ce92d310",
-      "probable_duplicate_of": null,
-      "company": "HR Egypt Network - HREN",
-      "title": "E-commerce & CRM Specialist",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/e-commerce-crm-specialist-at-hr-egypt-network-hren-4506600121"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/e-commerce-crm-specialist-at-hr-egypt-network-hren-4506600121",
-      "location": "Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-26",
-        "discovered_at": "2026-12-26T23:13:41Z",
-        "last_verified": "2026-12-26T23:13:41Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "E-commerce & CRM Specialist (Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Sales Operations Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-26T23:13:41Z"
-    },
-    "8713d185c8799920": {
-      "id": "8713d185c8799920",
-      "family_id": "e8d7ef3175f3",
-      "probable_duplicate_of": null,
-      "company": "Minds For Integrated Solutions",
-      "title": "Information Technology Specialist",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/information-technology-specialist-at-minds-for-integrated-solutions-4504294073"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/information-technology-specialist-at-minds-for-integrated-solutions-4504294073",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-26",
-        "discovered_at": "2026-12-26T23:13:41Z",
-        "last_verified": "2026-12-26T23:13:41Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 37,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Information Technology Specialist (Cairo, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Junior Systems Analyst",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
-          }
-        ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-26T23:13:41Z"
-    },
-    "819ea3792fef3101": {
-      "id": "819ea3792fef3101",
-      "family_id": "693f47804dc6",
-      "probable_duplicate_of": null,
-      "company": "Microsoft",
-      "title": "Technical Support Engineer Intern for People with Disabilities (Ignite Program)",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/technical-support-engineer-intern-for-people-with-disabilities-ignite-program-at-microsoft-4491085462"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/technical-support-engineer-intern-for-people-with-disabilities-ignite-program-at-microsoft-4491085462",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": true,
-      "receipt": {
-        "first_published": "2026-12-26",
-        "discovered_at": "2026-12-26T23:13:41Z",
-        "last_verified": "2026-12-26T23:13:41Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 37,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Technical Support Engineer Intern for People with Disabilities (Ignite Program) (Cairo, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Junior Systems Analyst",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
-          }
-        ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-26T23:13:41Z"
-    },
-    "f42134bc1f3b8af5": {
-      "id": "f42134bc1f3b8af5",
-      "family_id": "a80261fd967b",
-      "probable_duplicate_of": null,
-      "company": "Deloitte",
-      "title": "Associate | Audit & Assurance | Audit | Egypt - Mustaqbaly Program",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/associate-audit-assurance-audit-egypt-mustaqbaly-program-at-deloitte-4409858639"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/associate-audit-assurance-audit-egypt-mustaqbaly-program-at-deloitte-4409858639",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-26",
-        "discovered_at": "2026-12-26T23:13:41Z",
-        "last_verified": "2026-12-26T23:13:41Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-26T23:13:41Z"
-    },
-    "44a3f9377779b2a7": {
-      "id": "44a3f9377779b2a7",
-      "family_id": "dcef4dce84c9",
-      "probable_duplicate_of": null,
-      "company": "Siemens EDA (Siemens Digital Industries Software)",
-      "title": "Software QA Engineer",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/software-qa-engineer-at-siemens-eda-siemens-digital-industries-software-4445737822"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/software-qa-engineer-at-siemens-eda-siemens-digital-industries-software-4445737822",
-      "location": "Qesm 2nd New Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-26",
-        "discovered_at": "2026-12-26T23:13:41Z",
-        "last_verified": "2026-12-26T23:13:41Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": 52,
-        "one_way_min": 78,
-        "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
-      },
-      "discovered_at": "2026-12-26T23:13:41Z"
-    },
-    "1b23b25da710c274": {
-      "id": "1b23b25da710c274",
-      "family_id": "63f1d17299d2",
-      "probable_duplicate_of": null,
-      "company": "Qcase",
-      "title": "Supply Chain & Merchandising Specialist",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/supply-chain-merchandising-specialist-at-qcase-4506383714"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/supply-chain-merchandising-specialist-at-qcase-4506383714",
-      "location": "Heliopolis, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-26",
-        "discovered_at": "2026-12-26T23:13:41Z",
-        "last_verified": "2026-12-26T23:13:41Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": 80,
-        "one_way_min": 45,
-        "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: مصر الجديدة · حوالي ٤٥ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
-      },
-      "discovered_at": "2026-12-26T23:13:41Z"
-    }
-  },
+  "jobs": {},
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-24T09:38:22Z",
-      "published_at": "2026-12-24T09:38:22Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 1
-    },
     {
       "completed_at": "2026-12-24T16:56:00Z",
       "published_at": "2026-12-24T16:56:00Z",
@@ -771,6 +386,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 7
+    },
+    {
+      "completed_at": "2026-12-27T03:23:41Z",
+      "published_at": "2026-12-27T03:23:41Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 0
     }
   ]
 }
