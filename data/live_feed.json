@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-27T10:49:46Z",
-    "feed_published_at": "2026-12-27T10:49:46Z",
+    "scan_completed_at": "2026-12-27T17:11:26Z",
+    "feed_published_at": "2026-12-27T17:11:26Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 4,
+    "total_active": 11,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (36 إعلان)",
-        "count": 36
+        "label": "نجح (43 إعلان)",
+        "count": 43
       },
       "indeed_google": {
         "state": "OK",
@@ -17,9 +17,9 @@
         "count": 3
       },
       "hiring_posts": {
-        "state": "FAILED",
-        "label": "تعذّر الوصول للبوستات",
-        "count": 0
+        "state": "OK",
+        "label": "نجح (2 بوست)",
+        "count": 2
       },
       "egypt_companies": {
         "state": "OK_ZERO",
@@ -44,6 +44,290 @@
     }
   },
   "jobs": {
+    "3f819c819d2a6edc": {
+      "id": "3f819c819d2a6edc",
+      "family_id": "7cfd8e5b71c1",
+      "probable_duplicate_of": null,
+      "company": "بوست توظيف (بحث مباشر)",
+      "title": "Amortised cost and the effective interest method under IFRS 9",
+      "sources": [
+        "بوستات التوظيف"
+      ],
+      "source_category": "hiring_posts",
+      "all_urls": [
+        "https://taxbakers.com/ifrs/ifrs-9-effective-interest-method/"
+      ],
+      "primary_url": "https://taxbakers.com/ifrs/ifrs-9-effective-interest-method/",
+      "location": null,
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": null,
+        "discovered_at": "2026-12-27T17:11:03Z",
+        "last_verified": "2026-12-27T17:11:03Z",
+        "apply_state": "NEEDS_VERIFICATION",
+        "apply_state_ar": "محتاج تحقق",
+        "action_label": "افتح الرابط",
+        "is_company_page": false,
+        "egypt_eligibility": "العنوان غير مذكور",
+        "egypt_status": "UNKNOWN"
+      },
+      "fit": {
+        "score": 66,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Amortised cost and the effective interest method under IFRS 9 · Excel المتقدم وPower Query وVBA · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "يقبل حديثي التخرج صراحة",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "This guide explains the effective interest rate calculation, which fees and transaction costs go into it, and builds a full amortised cost schedule you can chec",
+            "cv": "نظام حجز فعاليات فعلي بـ Excel/VBA وأتمتة رسائل التأكيد لـ 500–1,000 مشارك"
+          },
+          {
+            "tag": "شرط أساسي",
+            "quote": "(\"send your cv\" OR \"send cv\" OR \"hiring\" OR \"apply here\") (\"junior\" OR \"entry level\" OR \"fresh\") (\"data analyst\" OR \"bi analyst\" OR \"reporting analyst\" OR \"mis ",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          },
+          {
+            "tag": "قبول فريش",
+            "quote": "(\"send your cv\" OR \"send cv\" OR \"hiring\" OR \"apply here\") (\"junior\" OR \"entry level\" OR \"fresh\") (\"data analyst\" OR \"bi analyst\" OR \"reporting analyst\" OR \"mis ",
+            "cv": "خريج حديث مع 3+ مشاريع تحليل بيانات وتدريبات CIB وبنك القاهرة والبنك المركزي"
+          }
+        ],
+        "recommended_project": "مشروع DEPI لتحليل 5,000 معاملة دفع رقمي (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "UNKNOWN",
+        "summary": "العنوان غير مذكور"
+      },
+      "discovered_at": "2026-12-27T17:11:03Z"
+    },
+    "ed447bc2a6ccbdb2": {
+      "id": "ed447bc2a6ccbdb2",
+      "family_id": "f6e6899381ef",
+      "probable_duplicate_of": null,
+      "company": "بوست توظيف (بحث مباشر)",
+      "title": "IFRS 9 Amortized Cost & Effective Interest Method: Example - YouTube",
+      "sources": [
+        "بوستات التوظيف"
+      ],
+      "source_category": "hiring_posts",
+      "all_urls": [
+        "https://www.youtube.com/watch?v=vxMlD9YcdDA"
+      ],
+      "primary_url": "https://www.youtube.com/watch?v=vxMlD9YcdDA",
+      "location": null,
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": null,
+        "discovered_at": "2026-12-27T17:11:03Z",
+        "last_verified": "2026-12-27T17:11:03Z",
+        "apply_state": "NEEDS_VERIFICATION",
+        "apply_state_ar": "محتاج تحقق",
+        "action_label": "افتح الرابط",
+        "is_company_page": false,
+        "egypt_eligibility": "العنوان غير مذكور",
+        "egypt_status": "UNKNOWN"
+      },
+      "fit": {
+        "score": 54,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "IFRS 9 Amortized Cost & Effective Interest Method: Example - YouTube · Excel المتقدم وPower Query وVBA · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "يقبل حديثي التخرج صراحة",
+        "evidence_pairs": [
+          {
+            "tag": "ميزة إضافية",
+            "quote": "FREE EXCEL FILE + MORE IFRS DOWNLOADS Get the Excel file used in this video, plus more free IFRS Excel examples, checklists and cheat sheets..",
+            "cv": "نظام حجز فعاليات فعلي بـ Excel/VBA وأتمتة رسائل التأكيد لـ 500–1,000 مشارك"
+          },
+          {
+            "tag": "ميزة إضافية",
+            "quote": "(\"send your cv\" OR \"send cv\" OR \"hiring\" OR \"apply here\") (\"junior\" OR \"entry level\" OR \"fresh\") (\"data analyst\" OR \"bi analyst\" OR \"reporting analyst\" OR \"mis ",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          },
+          {
+            "tag": "قبول فريش",
+            "quote": "(\"send your cv\" OR \"send cv\" OR \"hiring\" OR \"apply here\") (\"junior\" OR \"entry level\" OR \"fresh\") (\"data analyst\" OR \"bi analyst\" OR \"reporting analyst\" OR \"mis ",
+            "cv": "خريج حديث مع 3+ مشاريع تحليل بيانات وتدريبات CIB وبنك القاهرة والبنك المركزي"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "UNKNOWN",
+        "summary": "العنوان غير مذكور"
+      },
+      "discovered_at": "2026-12-27T17:11:03Z"
+    },
+    "09799a198a53845d": {
+      "id": "09799a198a53845d",
+      "family_id": "daffc4396032",
+      "probable_duplicate_of": null,
+      "company": "IBM",
+      "title": "Package Consultant-SAP HANA SCM SD Internship",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/package-consultant-sap-hana-scm-sd-internship-at-ibm-4504729657"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/package-consultant-sap-hana-scm-sd-internship-at-ibm-4504729657",
+      "location": "Giza, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": true,
+      "receipt": {
+        "first_published": "2026-12-27",
+        "discovered_at": "2026-12-27T17:11:03Z",
+        "last_verified": "2026-12-27T17:11:03Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 49,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "Package Consultant-SAP HANA SCM SD Internship (Giza, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "caveat_first": "يقبل حديثي التخرج صراحة",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Junior Systems Analyst",
+            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+          },
+          {
+            "tag": "قبول فريش",
+            "quote": "Package Consultant-SAP HANA SCM SD Internship.",
+            "cv": "خريج حديث مع 3+ مشاريع تحليل بيانات وتدريبات CIB وبنك القاهرة والبنك المركزي"
+          }
+        ],
+        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+      },
+      "commute": {
+        "score": 80,
+        "one_way_min": 38,
+        "days_per_week": null,
+        "status": "ESTIMATED",
+        "summary": "تقدير: الجيزة · حوالي ٣٨ دقيقة من شبرا (مترو خط ٢ مباشر) · أيام المكتب محتاجة تأكيد"
+      },
+      "discovered_at": "2026-12-27T17:11:03Z"
+    },
+    "53a777a70380943e": {
+      "id": "53a777a70380943e",
+      "family_id": "d11d8fcc797b",
+      "probable_duplicate_of": null,
+      "company": "DataSoft",
+      "title": "ERPNext Implementer (Business Background Preferred)",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/erpnext-implementer-business-background-preferred-at-datasoft-4506647675"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/erpnext-implementer-business-background-preferred-at-datasoft-4506647675",
+      "location": "Qesm 1st 6 October, Al Jizah, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-27",
+        "discovered_at": "2026-12-27T17:11:03Z",
+        "last_verified": "2026-12-27T17:11:03Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": 37,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "ERPNext Implementer (Business Background Preferred) (Qesm 1st 6 October, Al Jizah, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "Junior Systems Analyst",
+            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+          }
+        ],
+        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-27T17:11:03Z"
+    },
+    "ec07d07975334efc": {
+      "id": "ec07d07975334efc",
+      "family_id": "52f8cb493a1f",
+      "probable_duplicate_of": null,
+      "company": "OneHealth",
+      "title": "Risk and Compliance Specialist",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/risk-and-compliance-specialist-at-onehealth-4506654052"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/risk-and-compliance-specialist-at-onehealth-4506654052",
+      "location": "New Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-27",
+        "discovered_at": "2026-12-27T17:11:03Z",
+        "last_verified": "2026-12-27T17:11:03Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": 52,
+        "one_way_min": 78,
+        "days_per_week": null,
+        "status": "ESTIMATED",
+        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
+      },
+      "discovered_at": "2026-12-27T17:11:03Z"
+    },
     "0be9290d0bb77c96": {
       "id": "0be9290d0bb77c96",
       "family_id": "8fec6654206b",
@@ -63,8 +347,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-27",
-        "discovered_at": "2026-12-27T10:49:28Z",
-        "last_verified": "2026-12-27T10:49:28Z",
+        "discovered_at": "2026-12-27T17:11:03Z",
+        "last_verified": "2026-12-27T17:11:03Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -89,7 +373,7 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-27T10:49:28Z"
+      "discovered_at": "2026-12-27T17:11:03Z"
     },
     "4c5c03563dff907c": {
       "id": "4c5c03563dff907c",
@@ -110,8 +394,8 @@
       "is_training": true,
       "receipt": {
         "first_published": "2026-12-27",
-        "discovered_at": "2026-12-27T10:49:28Z",
-        "last_verified": "2026-12-27T10:49:28Z",
+        "discovered_at": "2026-12-27T17:11:03Z",
+        "last_verified": "2026-12-27T17:11:03Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -136,29 +420,29 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-27T10:49:28Z"
+      "discovered_at": "2026-12-27T17:11:03Z"
     },
-    "5de1c626b72d85c5": {
-      "id": "5de1c626b72d85c5",
-      "family_id": "e7dbfa4516bd",
+    "b5163d0c6be7ae0b": {
+      "id": "b5163d0c6be7ae0b",
+      "family_id": "725deeb4ce7c",
       "probable_duplicate_of": null,
-      "company": "Mindoja",
-      "title": "Retail Operations Specialist",
+      "company": "Tawzef for Recruitment & HR Consultancy",
+      "title": "Technical Solutions Engineer",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/retail-operations-specialist-at-mindoja-4504514541"
+        "https://eg.linkedin.com/jobs/view/technical-solutions-engineer-at-tawzef-for-recruitment-hr-consultancy-4506652427"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/retail-operations-specialist-at-mindoja-4504514541",
+      "primary_url": "https://eg.linkedin.com/jobs/view/technical-solutions-engineer-at-tawzef-for-recruitment-hr-consultancy-4506652427",
       "location": "Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-27",
-        "discovered_at": "2026-12-27T10:49:28Z",
-        "last_verified": "2026-12-27T10:49:28Z",
+        "discovered_at": "2026-12-27T17:11:03Z",
+        "last_verified": "2026-12-27T17:11:03Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -183,7 +467,101 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-27T10:49:28Z"
+      "discovered_at": "2026-12-27T17:11:03Z"
+    },
+    "693aa1d2238b8b14": {
+      "id": "693aa1d2238b8b14",
+      "family_id": "da844f162146",
+      "probable_duplicate_of": null,
+      "company": "Tawzef for Recruitment & HR Consultancy",
+      "title": "Strategic Market Analyst & International Expansion",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/strategic-market-analyst-international-expansion-at-tawzef-for-recruitment-hr-consultancy-4506636863"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/strategic-market-analyst-international-expansion-at-tawzef-for-recruitment-hr-consultancy-4506636863",
+      "location": "Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-27",
+        "discovered_at": "2026-12-27T17:11:03Z",
+        "last_verified": "2026-12-27T17:11:03Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "NEEDS_DISTRICT",
+        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+      },
+      "discovered_at": "2026-12-27T17:11:03Z"
+    },
+    "d7db683ed6f444c0": {
+      "id": "d7db683ed6f444c0",
+      "family_id": "a9d0c4ebeedc",
+      "probable_duplicate_of": null,
+      "company": "ELSEWEDY ELECTRIC POWER SYSTEMS PROJECTS",
+      "title": "Cost Control Engineer",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/cost-control-engineer-at-elsewedy-electric-power-systems-projects-4506632801"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/cost-control-engineer-at-elsewedy-electric-power-systems-projects-4506632801",
+      "location": "New Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-27",
+        "discovered_at": "2026-12-27T17:11:03Z",
+        "last_verified": "2026-12-27T17:11:03Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+      },
+      "commute": {
+        "score": 52,
+        "one_way_min": 78,
+        "days_per_week": null,
+        "status": "ESTIMATED",
+        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
+      },
+      "discovered_at": "2026-12-27T17:11:03Z"
     },
     "49ce57477dad1412": {
       "id": "49ce57477dad1412",
@@ -204,8 +582,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-27",
-        "discovered_at": "2026-12-27T10:49:28Z",
-        "last_verified": "2026-12-27T10:49:28Z",
+        "discovered_at": "2026-12-27T17:11:03Z",
+        "last_verified": "2026-12-27T17:11:03Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -230,42 +608,11 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-27T10:49:28Z"
+      "discovered_at": "2026-12-27T17:11:03Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-24T21:44:37Z",
-      "published_at": "2026-12-24T21:44:37Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 12
-    },
     {
       "completed_at": "2026-12-25T01:59:31Z",
       "published_at": "2026-12-25T01:59:31Z",
@@ -606,6 +953,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 4
+    },
+    {
+      "completed_at": "2026-12-27T17:11:26Z",
+      "published_at": "2026-12-27T17:11:26Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 11
     }
   ]
 }
