@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-28T01:50:33Z",
-    "feed_published_at": "2026-12-28T01:50:33Z",
+    "scan_completed_at": "2026-12-28T09:00:42Z",
+    "feed_published_at": "2026-12-28T09:00:42Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 1,
+    "total_active": 2,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (105 إعلان)",
-        "count": 105
+        "label": "نجح (59 إعلان)",
+        "count": 59
       },
       "indeed_google": {
         "state": "OK",
@@ -44,27 +44,27 @@
     }
   },
   "jobs": {
-    "85855a27fe5e97e2": {
-      "id": "85855a27fe5e97e2",
-      "family_id": "d05cc94e1526",
+    "a47059d86a51c7a6": {
+      "id": "a47059d86a51c7a6",
+      "family_id": "4c1594e52066",
       "probable_duplicate_of": null,
-      "company": "Podium",
-      "title": "Stock Controller",
+      "company": "TalentMeetup",
+      "title": "Oracle Applications Developer",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/stock-controller-at-podium-4506650359"
+        "https://eg.linkedin.com/jobs/view/oracle-applications-developer-at-talentmeetup-4506693428"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/stock-controller-at-podium-4506650359",
-      "location": "Cairo, Egypt",
+      "primary_url": "https://eg.linkedin.com/jobs/view/oracle-applications-developer-at-talentmeetup-4506693428",
+      "location": "Giza, Al Jizah, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-28",
-        "discovered_at": "2026-12-28T01:49:40Z",
-        "last_verified": "2026-12-28T01:49:40Z",
+        "discovered_at": "2026-12-28T09:00:08Z",
+        "last_verified": "2026-12-28T09:00:08Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -73,20 +73,67 @@
         "egypt_status": "CONFIRMED"
       },
       "fit": {
-        "score": 38,
+        "score": 39,
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "Stock Controller (Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "reason_first": "Oracle Applications Developer (Giza, Al Jizah, Egypt) · SQL & قواعد البيانات العلائقية",
         "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Junior SFE Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+            "quote": "SQL Analyst",
+            "cv": "تصميم قاعدة بيانات 6+ كيانات (ERD) في مشروع NTI + تحليل 5,000 معاملة دفع رقمي بـ SQL"
           }
         ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+      },
+      "commute": {
+        "score": 80,
+        "one_way_min": 38,
+        "days_per_week": null,
+        "status": "ESTIMATED",
+        "summary": "تقدير: الجيزة · حوالي ٣٨ دقيقة من شبرا (مترو خط ٢ مباشر) · أيام المكتب محتاجة تأكيد"
+      },
+      "discovered_at": "2026-12-28T09:00:08Z"
+    },
+    "3943eef90d51d8b9": {
+      "id": "3943eef90d51d8b9",
+      "family_id": "85f0c5691f9b",
+      "probable_duplicate_of": null,
+      "company": "Siemens",
+      "title": "Commercial Controller @Siemens Mobility Egypt",
+      "sources": [
+        "LinkedIn Jobs"
+      ],
+      "source_category": "job_board",
+      "all_urls": [
+        "https://eg.linkedin.com/jobs/view/commercial-controller-%40siemens-mobility-egypt-at-siemens-4505540858"
+      ],
+      "primary_url": "https://eg.linkedin.com/jobs/view/commercial-controller-%40siemens-mobility-egypt-at-siemens-4505540858",
+      "location": "Cairo, Cairo, Egypt",
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": "2026-12-28",
+        "discovered_at": "2026-12-28T09:00:08Z",
+        "last_verified": "2026-12-28T09:00:08Z",
+        "apply_state": "OPEN_VERIFIED",
+        "apply_state_ar": "مفتوح بدليل",
+        "action_label": "افتح التقديم",
+        "is_company_page": false,
+        "egypt_eligibility": "مؤكد: داخل مصر",
+        "egypt_status": "CONFIRMED"
+      },
+      "fit": {
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
+        "has_mandatory_conflict": false,
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
       },
       "commute": {
         "score": null,
@@ -95,42 +142,11 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-28T01:49:40Z"
+      "discovered_at": "2026-12-28T09:00:08Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-25T16:06:07Z",
-      "published_at": "2026-12-25T16:06:07Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 7
-    },
     {
       "completed_at": "2026-12-25T21:45:30Z",
       "published_at": "2026-12-25T21:45:30Z",
@@ -471,6 +487,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 1
+    },
+    {
+      "completed_at": "2026-12-28T09:00:42Z",
+      "published_at": "2026-12-28T09:00:42Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 2
     }
   ]
 }
