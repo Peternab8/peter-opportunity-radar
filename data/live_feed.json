@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-27T21:41:26Z",
-    "feed_published_at": "2026-12-27T21:41:26Z",
+    "scan_completed_at": "2026-12-28T01:50:33Z",
+    "feed_published_at": "2026-12-28T01:50:33Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 9,
+    "total_active": 1,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (68 إعلان)",
-        "count": 68
+        "label": "نجح (105 إعلان)",
+        "count": 105
       },
       "indeed_google": {
         "state": "OK",
@@ -44,27 +44,27 @@
     }
   },
   "jobs": {
-    "693aa1d2238b8b14": {
-      "id": "693aa1d2238b8b14",
-      "family_id": "da844f162146",
+    "85855a27fe5e97e2": {
+      "id": "85855a27fe5e97e2",
+      "family_id": "d05cc94e1526",
       "probable_duplicate_of": null,
-      "company": "Tawzef for Recruitment & HR Consultancy",
-      "title": "Strategic Market Analyst & International Expansion",
+      "company": "Podium",
+      "title": "Stock Controller",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/strategic-market-analyst-international-expansion-at-tawzef-for-recruitment-hr-consultancy-4506636863"
+        "https://eg.linkedin.com/jobs/view/stock-controller-at-podium-4506650359"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/strategic-market-analyst-international-expansion-at-tawzef-for-recruitment-hr-consultancy-4506636863",
+      "primary_url": "https://eg.linkedin.com/jobs/view/stock-controller-at-podium-4506650359",
       "location": "Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
-        "first_published": "2026-12-27",
-        "discovered_at": "2026-12-27T21:40:45Z",
-        "last_verified": "2026-12-27T21:40:45Z",
+        "first_published": "2026-12-28",
+        "discovered_at": "2026-12-28T01:49:40Z",
+        "last_verified": "2026-12-28T01:49:40Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -73,20 +73,20 @@
         "egypt_status": "CONFIRMED"
       },
       "fit": {
-        "score": 37,
+        "score": 38,
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "Strategic Market Analyst & International Expansion (Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "reason_first": "Stock Controller (Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
         "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Junior Business Analyst",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+            "quote": "Junior SFE Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
           }
         ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
       },
       "commute": {
         "score": null,
@@ -95,418 +95,11 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-27T21:40:45Z"
-    },
-    "ec07d07975334efc": {
-      "id": "ec07d07975334efc",
-      "family_id": "52f8cb493a1f",
-      "probable_duplicate_of": null,
-      "company": "OneHealth",
-      "title": "Risk and Compliance Specialist",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/risk-and-compliance-specialist-at-onehealth-4506654052"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/risk-and-compliance-specialist-at-onehealth-4506654052",
-      "location": "New Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-27",
-        "discovered_at": "2026-12-27T21:40:45Z",
-        "last_verified": "2026-12-27T21:40:45Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": 52,
-        "one_way_min": 78,
-        "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
-      },
-      "discovered_at": "2026-12-27T21:40:45Z"
-    },
-    "d7db683ed6f444c0": {
-      "id": "d7db683ed6f444c0",
-      "family_id": "a9d0c4ebeedc",
-      "probable_duplicate_of": null,
-      "company": "ELSEWEDY ELECTRIC POWER SYSTEMS PROJECTS",
-      "title": "Cost Control Engineer",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/cost-control-engineer-at-elsewedy-electric-power-systems-projects-4506632801"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/cost-control-engineer-at-elsewedy-electric-power-systems-projects-4506632801",
-      "location": "New Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-27",
-        "discovered_at": "2026-12-27T21:40:45Z",
-        "last_verified": "2026-12-27T21:40:45Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": 52,
-        "one_way_min": 78,
-        "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
-      },
-      "discovered_at": "2026-12-27T21:40:45Z"
-    },
-    "49ce57477dad1412": {
-      "id": "49ce57477dad1412",
-      "family_id": "0263cb9f5eb8",
-      "probable_duplicate_of": null,
-      "company": "Nextcare",
-      "title": "Policy Management Advisor",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/policy-management-advisor-at-nextcare-4493380117"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/policy-management-advisor-at-nextcare-4493380117",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-27",
-        "discovered_at": "2026-12-27T21:40:45Z",
-        "last_verified": "2026-12-27T21:40:45Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-27T21:40:45Z"
-    },
-    "8603e9acd505ae72": {
-      "id": "8603e9acd505ae72",
-      "family_id": "11d849027952",
-      "probable_duplicate_of": null,
-      "company": "Mercedes-Benz Egypt",
-      "title": "Trainer Intern (1 Year)",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/trainer-intern-1-year-at-mercedes-benz-egypt-4504729728"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/trainer-intern-1-year-at-mercedes-benz-egypt-4504729728",
-      "location": "6th of October, Al Jizah, Egypt",
-      "work_mode": null,
-      "is_training": true,
-      "receipt": {
-        "first_published": "2026-12-27",
-        "discovered_at": "2026-12-27T21:40:45Z",
-        "last_verified": "2026-12-27T21:40:45Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": 52,
-        "one_way_min": 85,
-        "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: ٦ أكتوبر · حوالي ٨٥ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
-      },
-      "discovered_at": "2026-12-27T21:40:45Z"
-    },
-    "b5163d0c6be7ae0b": {
-      "id": "b5163d0c6be7ae0b",
-      "family_id": "725deeb4ce7c",
-      "probable_duplicate_of": null,
-      "company": "Tawzef for Recruitment & HR Consultancy",
-      "title": "Technical Solutions Engineer",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/technical-solutions-engineer-at-tawzef-for-recruitment-hr-consultancy-4506652427"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/technical-solutions-engineer-at-tawzef-for-recruitment-hr-consultancy-4506652427",
-      "location": "Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-27",
-        "discovered_at": "2026-12-27T21:40:45Z",
-        "last_verified": "2026-12-27T21:40:45Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-27T21:40:45Z"
-    },
-    "292af44664b7217b": {
-      "id": "292af44664b7217b",
-      "family_id": "862fb2607103",
-      "probable_duplicate_of": null,
-      "company": "Global Brands Group (GBG)",
-      "title": "Date TeamLead",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/date-teamlead-at-global-brands-group-gbg-4506635753"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/date-teamlead-at-global-brands-group-gbg-4506635753",
-      "location": "New Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-27",
-        "discovered_at": "2026-12-27T21:40:45Z",
-        "last_verified": "2026-12-27T21:40:45Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": 52,
-        "one_way_min": 78,
-        "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
-      },
-      "discovered_at": "2026-12-27T21:40:45Z"
-    },
-    "0a5b3116d5e712a4": {
-      "id": "0a5b3116d5e712a4",
-      "family_id": "9951a9d17937",
-      "probable_duplicate_of": null,
-      "company": "NutriMed",
-      "title": "Supply Chain Specialist",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/supply-chain-specialist-at-nutrimed-4506663321"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/supply-chain-specialist-at-nutrimed-4506663321",
-      "location": "Alexandria, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-27",
-        "discovered_at": "2026-12-27T21:40:45Z",
-        "last_verified": "2026-12-27T21:40:45Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-27T21:40:45Z"
-    },
-    "f27d7f7ac0ca7dfa": {
-      "id": "f27d7f7ac0ca7dfa",
-      "family_id": "a736cc28b3dd",
-      "probable_duplicate_of": null,
-      "company": "Interact Technology Solutions",
-      "title": "Software System Administrator",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/software-system-administrator-at-interact-technology-solutions-4506635673"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/software-system-administrator-at-interact-technology-solutions-4506635673",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-27",
-        "discovered_at": "2026-12-27T21:40:45Z",
-        "last_verified": "2026-12-27T21:40:45Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-27T21:40:45Z"
+      "discovered_at": "2026-12-28T01:49:40Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-25T08:37:25Z",
-      "published_at": "2026-12-25T08:37:25Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 2
-    },
     {
       "completed_at": "2026-12-25T16:06:07Z",
       "published_at": "2026-12-25T16:06:07Z",
@@ -847,6 +440,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 9
+    },
+    {
+      "completed_at": "2026-12-28T01:50:33Z",
+      "published_at": "2026-12-28T01:50:33Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 1
     }
   ]
 }
