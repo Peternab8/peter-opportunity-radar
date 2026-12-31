@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-30T21:44:18Z",
-    "feed_published_at": "2026-12-30T21:44:18Z",
+    "scan_completed_at": "2026-12-31T02:02:09Z",
+    "feed_published_at": "2026-12-31T02:02:09Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 7,
+    "total_active": 0,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (29 إعلان)",
-        "count": 29
+        "label": "نجح (19 إعلان)",
+        "count": 19
       },
       "indeed_google": {
         "state": "OK",
@@ -43,394 +43,9 @@
       }
     }
   },
-  "jobs": {
-    "0d42c3599ed842bd": {
-      "id": "0d42c3599ed842bd",
-      "family_id": "239dc5569fe9",
-      "probable_duplicate_of": null,
-      "company": "Breadfast",
-      "title": "Data Analyst I",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/data-analyst-i-at-breadfast-4507367766"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/data-analyst-i-at-breadfast-4507367766",
-      "location": "Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-30",
-        "discovered_at": "2026-12-30T21:44:02Z",
-        "last_verified": "2026-12-30T21:44:02Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Data Analyst I (Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Junior SFE Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-30T21:44:02Z"
-    },
-    "49990eb2f2eaf5ad": {
-      "id": "49990eb2f2eaf5ad",
-      "family_id": "d222a4017178",
-      "probable_duplicate_of": null,
-      "company": "Henkel",
-      "title": "Sales - Net Revenue Management Boost Graduate Program",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/sales-net-revenue-management-boost-graduate-program-at-henkel-4507510051"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/sales-net-revenue-management-boost-graduate-program-at-henkel-4507510051",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": true,
-      "receipt": {
-        "first_published": "2026-12-30",
-        "discovered_at": "2026-12-30T21:44:02Z",
-        "last_verified": "2026-12-30T21:44:02Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Sales - Net Revenue Management Boost Graduate Program (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Sales Operations Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-30T21:44:02Z"
-    },
-    "af7942f4badf63de": {
-      "id": "af7942f4badf63de",
-      "family_id": "230bbd4f3f4a",
-      "probable_duplicate_of": null,
-      "company": "UN Women",
-      "title": "UN Women International Consultant: Programme Analyst, WPSHA - Cairo, Egypt",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/un-women-international-consultant-programme-analyst-wpsha-cairo-egypt-at-un-women-4507354710"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/un-women-international-consultant-programme-analyst-wpsha-cairo-egypt-at-un-women-4507354710",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-30",
-        "discovered_at": "2026-12-30T21:44:02Z",
-        "last_verified": "2026-12-30T21:44:02Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 38,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "UN Women International Consultant: Programme Analyst, WPSHA - Cairo, Egypt (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Junior SFE Analyst",
-            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
-          }
-        ],
-        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-30T21:44:02Z"
-    },
-    "30f859a900d32f61": {
-      "id": "30f859a900d32f61",
-      "family_id": "8e0a319d48e5",
-      "probable_duplicate_of": null,
-      "company": "Deloitte",
-      "title": "Deloitte Innovation Hub I OMP Implementation Consultant, Cairo, Egypt",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/deloitte-innovation-hub-i-omp-implementation-consultant-cairo-egypt-at-deloitte-4438666471"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/deloitte-innovation-hub-i-omp-implementation-consultant-cairo-egypt-at-deloitte-4438666471",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-30",
-        "discovered_at": "2026-12-30T21:44:02Z",
-        "last_verified": "2026-12-30T21:44:02Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 37,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Deloitte Innovation Hub I OMP Implementation Consultant, Cairo, Egypt (Cairo, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Systems Analyst",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
-          }
-        ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-30T21:44:02Z"
-    },
-    "91d4edb3ec78dd70": {
-      "id": "91d4edb3ec78dd70",
-      "family_id": "f83f695908da",
-      "probable_duplicate_of": null,
-      "company": "Deloitte",
-      "title": "Associate | Audit & Assurance | Business Support Service | Project Support | Egypt",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/associate-audit-assurance-business-support-service-project-support-egypt-at-deloitte-4491143902"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/associate-audit-assurance-business-support-service-project-support-egypt-at-deloitte-4491143902",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-30",
-        "discovered_at": "2026-12-30T21:44:02Z",
-        "last_verified": "2026-12-30T21:44:02Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-30T21:44:02Z"
-    },
-    "fbf364d5a74e2457": {
-      "id": "fbf364d5a74e2457",
-      "family_id": "cf4af703405e",
-      "probable_duplicate_of": null,
-      "company": "Al Ahly Momkn",
-      "title": "Data Scientist",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/data-scientist-at-al-ahly-momkn-4506503959"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/data-scientist-at-al-ahly-momkn-4506503959",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-30",
-        "discovered_at": "2026-12-30T21:44:02Z",
-        "last_verified": "2026-12-30T21:44:02Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-30T21:44:02Z"
-    },
-    "6fd93059d8c8a5f4": {
-      "id": "6fd93059d8c8a5f4",
-      "family_id": "e9d987925b20",
-      "probable_duplicate_of": null,
-      "company": "etisalat cx solutions",
-      "title": "Data & Analytics Quality Engineer",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/data-analytics-quality-engineer-at-etisalat-cx-solutions-4507385277"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/data-analytics-quality-engineer-at-etisalat-cx-solutions-4507385277",
-      "location": "Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-30",
-        "discovered_at": "2026-12-30T21:44:02Z",
-        "last_verified": "2026-12-30T21:44:02Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
-        "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-30T21:44:02Z"
-    }
-  },
+  "jobs": {},
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-27T17:11:26Z",
-      "published_at": "2026-12-27T17:11:26Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 11
-    },
     {
       "completed_at": "2026-12-27T21:41:26Z",
       "published_at": "2026-12-27T21:41:26Z",
@@ -771,6 +386,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 7
+    },
+    {
+      "completed_at": "2026-12-31T02:02:09Z",
+      "published_at": "2026-12-31T02:02:09Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 0
     }
   ]
 }
