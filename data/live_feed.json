@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2026-12-31T17:41:43Z",
-    "feed_published_at": "2026-12-31T17:41:43Z",
+    "scan_completed_at": "2026-12-31T22:57:10Z",
+    "feed_published_at": "2026-12-31T22:57:10Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
-    "total_active": 6,
+    "total_active": 8,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (30 إعلان)",
-        "count": 30
+        "label": "نجح (33 إعلان)",
+        "count": 33
       },
       "indeed_google": {
         "state": "OK",
@@ -17,9 +17,9 @@
         "count": 2
       },
       "hiring_posts": {
-        "state": "FAILED",
-        "label": "تعذّر الوصول للبوستات",
-        "count": 0
+        "state": "OK",
+        "label": "نجح (3 بوست)",
+        "count": 3
       },
       "egypt_companies": {
         "state": "OK_ZERO",
@@ -63,8 +63,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-31",
-        "discovered_at": "2026-12-31T17:41:26Z",
-        "last_verified": "2026-12-31T17:41:26Z",
+        "discovered_at": "2026-12-31T22:56:52Z",
+        "last_verified": "2026-12-31T22:56:52Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -87,7 +87,7 @@
           },
           {
             "tag": "شرط أساسي",
-            "quote": "Operations Analyst",
+            "quote": "Junior SFE Analyst",
             "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
           }
         ],
@@ -100,7 +100,181 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-31T17:41:26Z"
+      "discovered_at": "2026-12-31T22:56:52Z"
+    },
+    "4693fe28dafd77e4": {
+      "id": "4693fe28dafd77e4",
+      "family_id": "479b9a8941b4",
+      "probable_duplicate_of": null,
+      "company": "بوست توظيف (بحث مباشر)",
+      "title": "SHAREit Lite - مشاركة الملفات - التطبيقات على Google Play",
+      "sources": [
+        "بوستات التوظيف"
+      ],
+      "source_category": "hiring_posts",
+      "all_urls": [
+        "https://play.google.com/store/apps/details?id=shareit.lite&hl=ar"
+      ],
+      "primary_url": "https://play.google.com/store/apps/details?id=shareit.lite&hl=ar",
+      "location": null,
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": null,
+        "discovered_at": "2026-12-31T22:56:52Z",
+        "last_verified": "2026-12-31T22:56:52Z",
+        "apply_state": "NEEDS_VERIFICATION",
+        "apply_state_ar": "محتاج تحقق",
+        "action_label": "افتح الرابط",
+        "is_company_page": false,
+        "egypt_eligibility": "العنوان غير مذكور",
+        "egypt_status": "UNKNOWN"
+      },
+      "fit": {
+        "score": 50,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "SHAREit Lite - مشاركة الملفات - التطبيقات على Google Play · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "يقبل حديثي التخرج صراحة",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "(\"send your cv\" OR \"send cv\" OR \"hiring\" OR \"apply here\") (\"junior\" OR \"entry level\" OR \"fresh\") (\"data analyst\" OR \"bi analyst\" OR \"reporting analyst\" OR \"mis ",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          },
+          {
+            "tag": "قبول فريش",
+            "quote": "(\"send your cv\" OR \"send cv\" OR \"hiring\" OR \"apply here\") (\"junior\" OR \"entry level\" OR \"fresh\") (\"data analyst\" OR \"bi analyst\" OR \"reporting analyst\" OR \"mis ",
+            "cv": "خريج حديث مع 3+ مشاريع تحليل بيانات وتدريبات CIB وبنك القاهرة والبنك المركزي"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "UNKNOWN",
+        "summary": "العنوان غير مذكور"
+      },
+      "discovered_at": "2026-12-31T22:56:52Z"
+    },
+    "f92b63998a70ec49": {
+      "id": "f92b63998a70ec49",
+      "family_id": "8e3c9229f492",
+      "probable_duplicate_of": null,
+      "company": "بوست توظيف (بحث مباشر)",
+      "title": "تطبيق شير (SHAREit APK) – شيرت وتحميل الشير وتنزيل shareit للاندرويد الرسمي",
+      "sources": [
+        "بوستات التوظيف"
+      ],
+      "source_category": "hiring_posts",
+      "all_urls": [
+        "https://www.ushareit.com/ar/product/shareit/"
+      ],
+      "primary_url": "https://www.ushareit.com/ar/product/shareit/",
+      "location": null,
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": null,
+        "discovered_at": "2026-12-31T22:56:52Z",
+        "last_verified": "2026-12-31T22:56:52Z",
+        "apply_state": "NEEDS_VERIFICATION",
+        "apply_state_ar": "محتاج تحقق",
+        "action_label": "افتح الرابط",
+        "is_company_page": false,
+        "egypt_eligibility": "العنوان غير مذكور",
+        "egypt_status": "UNKNOWN"
+      },
+      "fit": {
+        "score": 50,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "تطبيق شير (SHAREit APK) – شيرت وتحميل الشير وتنزيل shareit للاندرويد الرسمي · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "يقبل حديثي التخرج صراحة",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "(\"send your cv\" OR \"send cv\" OR \"hiring\" OR \"apply here\") (\"junior\" OR \"entry level\" OR \"fresh\") (\"data analyst\" OR \"bi analyst\" OR \"reporting analyst\" OR \"mis ",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          },
+          {
+            "tag": "قبول فريش",
+            "quote": "(\"send your cv\" OR \"send cv\" OR \"hiring\" OR \"apply here\") (\"junior\" OR \"entry level\" OR \"fresh\") (\"data analyst\" OR \"bi analyst\" OR \"reporting analyst\" OR \"mis ",
+            "cv": "خريج حديث مع 3+ مشاريع تحليل بيانات وتدريبات CIB وبنك القاهرة والبنك المركزي"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "UNKNOWN",
+        "summary": "العنوان غير مذكور"
+      },
+      "discovered_at": "2026-12-31T22:56:52Z"
+    },
+    "7cd339493caf1ff8": {
+      "id": "7cd339493caf1ff8",
+      "family_id": "3bb87c55d25e",
+      "probable_duplicate_of": null,
+      "company": "بوست توظيف (بحث مباشر)",
+      "title": "SHAREit Lite - Fast File Share APK للاندرويد تنزيل",
+      "sources": [
+        "بوستات التوظيف"
+      ],
+      "source_category": "hiring_posts",
+      "all_urls": [
+        "https://apkpure.com/ar/shareit-lite-fast-file-share/shareit.lite"
+      ],
+      "primary_url": "https://apkpure.com/ar/shareit-lite-fast-file-share/shareit.lite",
+      "location": null,
+      "work_mode": null,
+      "is_training": false,
+      "receipt": {
+        "first_published": null,
+        "discovered_at": "2026-12-31T22:56:52Z",
+        "last_verified": "2026-12-31T22:56:52Z",
+        "apply_state": "NEEDS_VERIFICATION",
+        "apply_state_ar": "محتاج تحقق",
+        "action_label": "افتح الرابط",
+        "is_company_page": false,
+        "egypt_eligibility": "العنوان غير مذكور",
+        "egypt_status": "UNKNOWN"
+      },
+      "fit": {
+        "score": 50,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
+        "has_mandatory_conflict": false,
+        "reason_first": "SHAREit Lite - Fast File Share APK للاندرويد تنزيل · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "يقبل حديثي التخرج صراحة",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "(\"send your cv\" OR \"send cv\" OR \"hiring\" OR \"apply here\") (\"junior\" OR \"entry level\" OR \"fresh\") (\"data analyst\" OR \"bi analyst\" OR \"reporting analyst\" OR \"mis ",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          },
+          {
+            "tag": "قبول فريش",
+            "quote": "(\"send your cv\" OR \"send cv\" OR \"hiring\" OR \"apply here\") (\"junior\" OR \"entry level\" OR \"fresh\") (\"data analyst\" OR \"bi analyst\" OR \"reporting analyst\" OR \"mis ",
+            "cv": "خريج حديث مع 3+ مشاريع تحليل بيانات وتدريبات CIB وبنك القاهرة والبنك المركزي"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
+      },
+      "commute": {
+        "score": null,
+        "one_way_min": null,
+        "days_per_week": null,
+        "status": "UNKNOWN",
+        "summary": "العنوان غير مذكور"
+      },
+      "discovered_at": "2026-12-31T22:56:52Z"
     },
     "57dea0f2a53ca717": {
       "id": "57dea0f2a53ca717",
@@ -121,8 +295,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-31",
-        "discovered_at": "2026-12-31T17:41:26Z",
-        "last_verified": "2026-12-31T17:41:26Z",
+        "discovered_at": "2026-12-31T22:56:52Z",
+        "last_verified": "2026-12-31T22:56:52Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -153,7 +327,7 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-31T17:41:26Z"
+      "discovered_at": "2026-12-31T22:56:52Z"
     },
     "7c770d88d602e810": {
       "id": "7c770d88d602e810",
@@ -174,8 +348,8 @@
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-31",
-        "discovered_at": "2026-12-31T17:41:26Z",
-        "last_verified": "2026-12-31T17:41:26Z",
+        "discovered_at": "2026-12-31T22:56:52Z",
+        "last_verified": "2026-12-31T22:56:52Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -193,7 +367,7 @@
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Operations Analyst",
+            "quote": "Junior SFE Analyst",
             "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
           }
         ],
@@ -206,29 +380,29 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-31T17:41:26Z"
+      "discovered_at": "2026-12-31T22:56:52Z"
     },
-    "58d6d953b99cb6d9": {
-      "id": "58d6d953b99cb6d9",
-      "family_id": "c949b30b8850",
+    "91cce73053204449": {
+      "id": "91cce73053204449",
+      "family_id": "da1bcbb7a333",
       "probable_duplicate_of": null,
-      "company": "Deloitte",
-      "title": "Deloitte Innovation Hub | Procurement Technology Analyst, Cairo, Egypt",
+      "company": "NCR Atleos",
+      "title": "Customer Management Analyst",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/deloitte-innovation-hub-procurement-technology-analyst-cairo-egypt-at-deloitte-4507807695"
+        "https://eg.linkedin.com/jobs/view/customer-management-analyst-at-ncr-atleos-4465576171"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/deloitte-innovation-hub-procurement-technology-analyst-cairo-egypt-at-deloitte-4507807695",
-      "location": "Cairo, Cairo, Egypt",
+      "primary_url": "https://eg.linkedin.com/jobs/view/customer-management-analyst-at-ncr-atleos-4465576171",
+      "location": "Giza, Al Jizah, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-31",
-        "discovered_at": "2026-12-31T17:41:26Z",
-        "last_verified": "2026-12-31T17:41:26Z",
+        "discovered_at": "2026-12-31T22:56:52Z",
+        "last_verified": "2026-12-31T22:56:52Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -237,104 +411,51 @@
         "egypt_status": "CONFIRMED"
       },
       "fit": {
-        "score": 37,
+        "score": 38,
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "Deloitte Innovation Hub | Procurement Technology Analyst, Cairo, Egypt (Cairo, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "reason_first": "Customer Management Analyst (Giza, Al Jizah, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
         "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Junior Systems Analyst",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+            "quote": "Junior SFE Analyst",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
           }
         ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
       },
       "commute": {
-        "score": null,
-        "one_way_min": null,
+        "score": 80,
+        "one_way_min": 38,
         "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+        "status": "ESTIMATED",
+        "summary": "تقدير: الجيزة · حوالي ٣٨ دقيقة من شبرا (مترو خط ٢ مباشر) · أيام المكتب محتاجة تأكيد"
       },
-      "discovered_at": "2026-12-31T17:41:26Z"
+      "discovered_at": "2026-12-31T22:56:52Z"
     },
-    "d776d900c676dafd": {
-      "id": "d776d900c676dafd",
-      "family_id": "acf672385521",
+    "1c8ae15abb171ce0": {
+      "id": "1c8ae15abb171ce0",
+      "family_id": "d2db8fa51e51",
       "probable_duplicate_of": null,
-      "company": "Siemens",
-      "title": "Associate Consultant",
+      "company": "Link Datacenter",
+      "title": "Sales Administrator",
       "sources": [
         "LinkedIn Jobs"
       ],
       "source_category": "job_board",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/associate-consultant-at-siemens-4491199588"
+        "https://eg.linkedin.com/jobs/view/sales-administrator-at-link-datacenter-4506731206"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/associate-consultant-at-siemens-4491199588",
-      "location": "Cairo, Cairo, Egypt",
-      "work_mode": null,
-      "is_training": false,
-      "receipt": {
-        "first_published": "2026-12-31",
-        "discovered_at": "2026-12-31T17:41:26Z",
-        "last_verified": "2026-12-31T17:41:26Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
-        "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
-      },
-      "fit": {
-        "score": 37,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
-        "has_mandatory_conflict": false,
-        "reason_first": "Associate Consultant (Cairo, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Junior Systems Analyst",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
-          }
-        ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
-      },
-      "commute": {
-        "score": null,
-        "one_way_min": null,
-        "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
-      },
-      "discovered_at": "2026-12-31T17:41:26Z"
-    },
-    "a88bac9ffbb9e220": {
-      "id": "a88bac9ffbb9e220",
-      "family_id": "964eeb94c97e",
-      "probable_duplicate_of": null,
-      "company": "J&T Express Middle East",
-      "title": "Information Technology Operations Specialist",
-      "sources": [
-        "LinkedIn Jobs"
-      ],
-      "source_category": "job_board",
-      "all_urls": [
-        "https://eg.linkedin.com/jobs/view/information-technology-operations-specialist-at-j-t-express-middle-east-4505738644"
-      ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/information-technology-operations-specialist-at-j-t-express-middle-east-4505738644",
+      "primary_url": "https://eg.linkedin.com/jobs/view/sales-administrator-at-link-datacenter-4506731206",
       "location": "Cairo, Egypt",
       "work_mode": null,
       "is_training": false,
       "receipt": {
         "first_published": "2026-12-31",
-        "discovered_at": "2026-12-31T17:41:26Z",
-        "last_verified": "2026-12-31T17:41:26Z",
+        "discovered_at": "2026-12-31T22:56:52Z",
+        "last_verified": "2026-12-31T22:56:52Z",
         "apply_state": "OPEN_VERIFIED",
         "apply_state_ar": "مفتوح بدليل",
         "action_label": "افتح التقديم",
@@ -343,20 +464,14 @@
         "egypt_status": "CONFIRMED"
       },
       "fit": {
-        "score": 37,
-        "confidence": "HIGH",
-        "role_core": "DATA_BI_TARGET",
+        "score": null,
+        "confidence": "LOW_EVIDENCE",
+        "role_core": "UNVERIFIED",
         "has_mandatory_conflict": false,
-        "reason_first": "Information Technology Operations Specialist (Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
-        "evidence_pairs": [
-          {
-            "tag": "شرط أساسي",
-            "quote": "Junior Systems Analyst",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
-          }
-        ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
+        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
+        "evidence_pairs": [],
+        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
       },
       "commute": {
         "score": null,
@@ -365,42 +480,11 @@
         "status": "NEEDS_DISTRICT",
         "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
       },
-      "discovered_at": "2026-12-31T17:41:26Z"
+      "discovered_at": "2026-12-31T22:56:52Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-28T09:00:42Z",
-      "published_at": "2026-12-28T09:00:42Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 2
-    },
     {
       "completed_at": "2026-12-28T19:53:13Z",
       "published_at": "2026-12-28T19:53:13Z",
@@ -741,6 +825,37 @@
         "SFE Analyst"
       ],
       "total_fresh_24h": 6
+    },
+    {
+      "completed_at": "2026-12-31T22:57:10Z",
+      "published_at": "2026-12-31T22:57:10Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 8
     }
   ]
 }
