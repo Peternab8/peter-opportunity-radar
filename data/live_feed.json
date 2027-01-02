@@ -1,15 +1,15 @@
 {
   "meta": {
-    "scan_completed_at": "2027-01-01T19:28:23Z",
-    "feed_published_at": "2027-01-01T19:28:23Z",
+    "scan_completed_at": "2027-01-02T00:59:46Z",
+    "feed_published_at": "2027-01-02T00:59:46Z",
     "priority_threshold": 80,
     "fresh_window_hours": 24,
     "total_active": 5,
     "source_statuses": {
       "linkedin_jobs": {
         "state": "OK",
-        "label": "نجح (47 إعلان)",
-        "count": 47
+        "label": "نجح (39 إعلان)",
+        "count": 39
       },
       "indeed_google": {
         "state": "OK",
@@ -17,9 +17,9 @@
         "count": 2
       },
       "hiring_posts": {
-        "state": "FAILED",
-        "label": "تعذّر الوصول للبوستات",
-        "count": 0
+        "state": "OK",
+        "label": "نجح (5 بوست)",
+        "count": 5
       },
       "egypt_companies": {
         "state": "OK_ZERO",
@@ -44,46 +44,56 @@
     }
   },
   "jobs": {
-    "f6542ae008722478": {
-      "id": "f6542ae008722478",
-      "family_id": "88180b674920",
+    "a18bb389d72eaf6e": {
+      "id": "a18bb389d72eaf6e",
+      "family_id": "f8272535b9d7",
       "probable_duplicate_of": null,
-      "company": "PwC Egypt Technology and Innovation Centre (ETIC)",
-      "title": "ETIC, Cybersecurity Business Continuity & Resilience - Associate",
+      "company": "بوست توظيف (بحث مباشر)",
+      "title": "Report inappropriate videos, channels & other content on YouTube ...",
       "sources": [
-        "LinkedIn Jobs"
+        "بوستات التوظيف"
       ],
-      "source_category": "job_board",
+      "source_category": "hiring_posts",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/etic-cybersecurity-business-continuity-resilience-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4498754926"
+        "https://support.google.com/youtube/answer/2802027?hl=en&co=GENIE.Platform%3DDesktop"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/etic-cybersecurity-business-continuity-resilience-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4498754926",
-      "location": "Cairo, Cairo, Egypt",
+      "primary_url": "https://support.google.com/youtube/answer/2802027?hl=en&co=GENIE.Platform%3DDesktop",
+      "location": null,
       "work_mode": null,
       "is_training": false,
       "receipt": {
-        "first_published": "2027-01-01",
-        "discovered_at": "2027-01-01T19:28:00Z",
-        "last_verified": "2027-01-01T19:28:00Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
+        "first_published": null,
+        "discovered_at": "2027-01-02T00:59:29Z",
+        "last_verified": "2027-01-02T00:59:29Z",
+        "apply_state": "NEEDS_VERIFICATION",
+        "apply_state_ar": "محتاج تحقق",
+        "action_label": "افتح الرابط",
         "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
+        "egypt_eligibility": "العنوان غير مذكور",
+        "egypt_status": "UNKNOWN"
       },
       "fit": {
-        "score": 38,
+        "score": 77,
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "ETIC, Cybersecurity Business Continuity & Resilience - Associate (Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "reason_first": "Report inappropriate videos, channels & other content on YouTube ... · متابعة الأداء والتقارير التجارية (SFE / Operations) · تحليل الأعمال والنظم (Business & Systems Analysis)",
+        "caveat_first": "يقبل حديثي التخرج صراحة",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Junior SFE Analyst",
+            "quote": "site:linkedin.com/posts (\"fresh\" OR \"junior\" OR \"entry level\" OR \"intern\" OR \"internship\" OR \"graduate\" OR \"0-1\") (\"data\" OR \"bi\" OR \"analytics\" OR \"business an",
             "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          },
+          {
+            "tag": "شرط أساسي",
+            "quote": "site:linkedin.com/posts (\"fresh\" OR \"junior\" OR \"entry level\" OR \"intern\" OR \"internship\" OR \"graduate\" OR \"0-1\") (\"data\" OR \"bi\" OR \"analytics\" OR \"business an",
+            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+          },
+          {
+            "tag": "قبول فريش",
+            "quote": "site:linkedin.com/posts (\"fresh\" OR \"junior\" OR \"entry level\" OR \"intern\" OR \"internship\" OR \"graduate\" OR \"0-1\") (\"data\" OR \"bi\" OR \"analytics\" OR \"business an",
+            "cv": "خريج حديث مع 3+ مشاريع تحليل بيانات وتدريبات CIB وبنك القاهرة والبنك المركزي"
           }
         ],
         "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
@@ -92,251 +102,246 @@
         "score": null,
         "one_way_min": null,
         "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+        "status": "UNKNOWN",
+        "summary": "العنوان غير مذكور"
       },
-      "discovered_at": "2027-01-01T19:28:00Z"
+      "discovered_at": "2027-01-02T00:59:29Z"
     },
-    "26f069df50d5f7f7": {
-      "id": "26f069df50d5f7f7",
-      "family_id": "15529a37c0a8",
+    "e6cb022569783f02": {
+      "id": "e6cb022569783f02",
+      "family_id": "310f1733a2b1",
       "probable_duplicate_of": null,
-      "company": "PepsiCo",
-      "title": "Enterprise C&E Assoc Analyst",
+      "company": "بوست توظيف (بحث مباشر)",
+      "title": "الاستعلام عن نطاق منشأة",
       "sources": [
-        "LinkedIn Jobs"
+        "بوستات التوظيف"
       ],
-      "source_category": "job_board",
+      "source_category": "hiring_posts",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/enterprise-c-e-assoc-analyst-at-pepsico-4498775281"
+        "https://es.hrsd.gov.sa/Services/Inquiry/EstablishmentNitaqatInquiry.aspx"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/enterprise-c-e-assoc-analyst-at-pepsico-4498775281",
-      "location": "New Cairo, Cairo, Egypt",
+      "primary_url": "https://es.hrsd.gov.sa/Services/Inquiry/EstablishmentNitaqatInquiry.aspx",
+      "location": null,
       "work_mode": null,
       "is_training": false,
       "receipt": {
-        "first_published": "2027-01-01",
-        "discovered_at": "2027-01-01T19:28:00Z",
-        "last_verified": "2027-01-01T19:28:00Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
+        "first_published": null,
+        "discovered_at": "2027-01-02T00:59:29Z",
+        "last_verified": "2027-01-02T00:59:29Z",
+        "apply_state": "NEEDS_VERIFICATION",
+        "apply_state_ar": "محتاج تحقق",
+        "action_label": "افتح الرابط",
         "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
+        "egypt_eligibility": "العنوان غير مذكور",
+        "egypt_status": "UNKNOWN"
       },
       "fit": {
-        "score": 38,
+        "score": 50,
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "Enterprise C&E Assoc Analyst (New Cairo, Cairo, Egypt) · متابعة الأداء والتقارير التجارية (SFE / Operations)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "reason_first": "الاستعلام عن نطاق منشأة · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "يقبل حديثي التخرج صراحة",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Junior SFE Analyst",
+            "quote": "(\"send your cv\" OR \"send cv\" OR \"hiring\" OR \"apply here\") (\"junior\" OR \"entry level\" OR \"fresh\") (\"data analyst\" OR \"bi analyst\" OR \"reporting analyst\" OR \"mis ",
             "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          },
+          {
+            "tag": "قبول فريش",
+            "quote": "(\"send your cv\" OR \"send cv\" OR \"hiring\" OR \"apply here\") (\"junior\" OR \"entry level\" OR \"fresh\") (\"data analyst\" OR \"bi analyst\" OR \"reporting analyst\" OR \"mis ",
+            "cv": "خريج حديث مع 3+ مشاريع تحليل بيانات وتدريبات CIB وبنك القاهرة والبنك المركزي"
           }
         ],
         "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
       },
       "commute": {
-        "score": 52,
-        "one_way_min": 78,
+        "score": null,
+        "one_way_min": null,
         "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
+        "status": "UNKNOWN",
+        "summary": "العنوان غير مذكور"
       },
-      "discovered_at": "2027-01-01T19:28:00Z"
+      "discovered_at": "2027-01-02T00:59:29Z"
     },
-    "9483a502b3620a10": {
-      "id": "9483a502b3620a10",
-      "family_id": "cc7a9c398b5f",
+    "5ad69df06cab8546": {
+      "id": "5ad69df06cab8546",
+      "family_id": "f43213a80f5f",
       "probable_duplicate_of": null,
-      "company": "PwC Egypt Technology and Innovation Centre (ETIC)",
-      "title": "ETIC, SAP CPI - Associate",
+      "company": "بوست توظيف (بحث مباشر)",
+      "title": "الاستعلام عن البيانات الاساسية للمنشأة",
       "sources": [
-        "LinkedIn Jobs"
+        "بوستات التوظيف"
       ],
-      "source_category": "job_board",
+      "source_category": "hiring_posts",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/etic-sap-cpi-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4498766361"
+        "https://www.nosi.gov.eg/ar/Services/Pages/Info/GetEnterpriseCredit.aspx"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/etic-sap-cpi-associate-at-pwc-egypt-technology-and-innovation-centre-etic-4498766361",
-      "location": "Cairo, Cairo, Egypt",
+      "primary_url": "https://www.nosi.gov.eg/ar/Services/Pages/Info/GetEnterpriseCredit.aspx",
+      "location": null,
       "work_mode": null,
       "is_training": false,
       "receipt": {
-        "first_published": "2027-01-01",
-        "discovered_at": "2027-01-01T19:28:00Z",
-        "last_verified": "2027-01-01T19:28:00Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
+        "first_published": null,
+        "discovered_at": "2027-01-02T00:59:29Z",
+        "last_verified": "2027-01-02T00:59:29Z",
+        "apply_state": "NEEDS_VERIFICATION",
+        "apply_state_ar": "محتاج تحقق",
+        "action_label": "افتح الرابط",
         "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
+        "egypt_eligibility": "العنوان غير مذكور",
+        "egypt_status": "UNKNOWN"
       },
       "fit": {
-        "score": 37,
+        "score": 50,
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "ETIC, SAP CPI - Associate (Cairo, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "reason_first": "الاستعلام عن البيانات الاساسية للمنشأة · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "يقبل حديثي التخرج صراحة",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Junior Systems Analyst",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+            "quote": "(\"send your cv\" OR \"send cv\" OR \"hiring\" OR \"apply here\") (\"junior\" OR \"entry level\" OR \"fresh\") (\"data analyst\" OR \"bi analyst\" OR \"reporting analyst\" OR \"mis ",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          },
+          {
+            "tag": "قبول فريش",
+            "quote": "(\"send your cv\" OR \"send cv\" OR \"hiring\" OR \"apply here\") (\"junior\" OR \"entry level\" OR \"fresh\") (\"data analyst\" OR \"bi analyst\" OR \"reporting analyst\" OR \"mis ",
+            "cv": "خريج حديث مع 3+ مشاريع تحليل بيانات وتدريبات CIB وبنك القاهرة والبنك المركزي"
           }
         ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
       },
       "commute": {
         "score": null,
         "one_way_min": null,
         "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+        "status": "UNKNOWN",
+        "summary": "العنوان غير مذكور"
       },
-      "discovered_at": "2027-01-01T19:28:00Z"
+      "discovered_at": "2027-01-02T00:59:29Z"
     },
-    "fbbf11a0cc8618df": {
-      "id": "fbbf11a0cc8618df",
-      "family_id": "fed47ce733cd",
+    "4cf7014948fdb94c": {
+      "id": "4cf7014948fdb94c",
+      "family_id": "b66ce57f69ea",
       "probable_duplicate_of": null,
-      "company": "Viridien",
-      "title": "HPC Services Specialist",
+      "company": "بوست توظيف (بحث مباشر)",
+      "title": "خدمة الاستعلام عن بيانات السجل التجاري",
       "sources": [
-        "LinkedIn Jobs"
+        "بوستات التوظيف"
       ],
-      "source_category": "job_board",
+      "source_category": "hiring_posts",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/hpc-services-specialist-at-viridien-4487895168"
+        "https://mc.gov.sa/ar/eservices/Pages/Commercial-data.aspx"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/hpc-services-specialist-at-viridien-4487895168",
-      "location": "Cairo, Cairo, Egypt",
+      "primary_url": "https://mc.gov.sa/ar/eservices/Pages/Commercial-data.aspx",
+      "location": null,
       "work_mode": null,
       "is_training": false,
       "receipt": {
-        "first_published": "2027-01-01",
-        "discovered_at": "2027-01-01T19:28:00Z",
-        "last_verified": "2027-01-01T19:28:00Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
+        "first_published": null,
+        "discovered_at": "2027-01-02T00:59:29Z",
+        "last_verified": "2027-01-02T00:59:29Z",
+        "apply_state": "NEEDS_VERIFICATION",
+        "apply_state_ar": "محتاج تحقق",
+        "action_label": "افتح الرابط",
         "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
+        "egypt_eligibility": "العنوان غير مذكور",
+        "egypt_status": "UNKNOWN"
       },
       "fit": {
-        "score": 37,
+        "score": 50,
         "confidence": "HIGH",
         "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "HPC Services Specialist (Cairo, Cairo, Egypt) · تحليل الأعمال والنظم (Business & Systems Analysis)",
-        "caveat_first": "مستوى الخبرة غير محدد بدقة في النص",
+        "reason_first": "خدمة الاستعلام عن بيانات السجل التجاري · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "يقبل حديثي التخرج صراحة",
         "evidence_pairs": [
           {
             "tag": "شرط أساسي",
-            "quote": "Junior Systems Analyst",
-            "cv": "قائد تحليل النظم والبيانات بمشروع التخرج BIS حلوان (امتياز A+) + منصة FeeLink"
+            "quote": "(\"send your cv\" OR \"send cv\" OR \"hiring\" OR \"apply here\") (\"junior\" OR \"entry level\" OR \"fresh\") (\"data analyst\" OR \"bi analyst\" OR \"reporting analyst\" OR \"mis ",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          },
+          {
+            "tag": "قبول فريش",
+            "quote": "(\"send your cv\" OR \"send cv\" OR \"hiring\" OR \"apply here\") (\"junior\" OR \"entry level\" OR \"fresh\") (\"data analyst\" OR \"bi analyst\" OR \"reporting analyst\" OR \"mis ",
+            "cv": "خريج حديث مع 3+ مشاريع تحليل بيانات وتدريبات CIB وبنك القاهرة والبنك المركزي"
           }
         ],
-        "recommended_project": "مشروع التخرج BIS حلوان (امتياز A+) + قاعدة بيانات NTI"
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
       },
       "commute": {
         "score": null,
         "one_way_min": null,
         "days_per_week": null,
-        "status": "NEEDS_DISTRICT",
-        "summary": "القاهرة · الحي غير مذكور (تقدير المشوار محتاج تأكيد)"
+        "status": "UNKNOWN",
+        "summary": "العنوان غير مذكور"
       },
-      "discovered_at": "2027-01-01T19:28:00Z"
+      "discovered_at": "2027-01-02T00:59:29Z"
     },
-    "b214bb5bd4747991": {
-      "id": "b214bb5bd4747991",
-      "family_id": "67bf90419e11",
+    "06839910e5c44d0d": {
+      "id": "06839910e5c44d0d",
+      "family_id": "473f404214ef",
       "probable_duplicate_of": null,
-      "company": "PepsiCo",
-      "title": "Fleet Control Tower Associate",
+      "company": "بوست توظيف (بحث مباشر)",
+      "title": "استعلام عن منشأة برقم الهوية 2026: ما يظهر في كل نظام",
       "sources": [
-        "LinkedIn Jobs"
+        "بوستات التوظيف"
       ],
-      "source_category": "job_board",
+      "source_category": "hiring_posts",
       "all_urls": [
-        "https://eg.linkedin.com/jobs/view/fleet-control-tower-associate-at-pepsico-4490898075"
+        "https://noorfagr-services.com/sijil-tijari/astalam-mnshaa-brqm-alhwya"
       ],
-      "primary_url": "https://eg.linkedin.com/jobs/view/fleet-control-tower-associate-at-pepsico-4490898075",
-      "location": "New Cairo, Cairo, Egypt",
+      "primary_url": "https://noorfagr-services.com/sijil-tijari/astalam-mnshaa-brqm-alhwya",
+      "location": null,
       "work_mode": null,
       "is_training": false,
       "receipt": {
-        "first_published": "2027-01-01",
-        "discovered_at": "2027-01-01T19:28:00Z",
-        "last_verified": "2027-01-01T19:28:00Z",
-        "apply_state": "OPEN_VERIFIED",
-        "apply_state_ar": "مفتوح بدليل",
-        "action_label": "افتح التقديم",
+        "first_published": null,
+        "discovered_at": "2027-01-02T00:59:29Z",
+        "last_verified": "2027-01-02T00:59:29Z",
+        "apply_state": "NEEDS_VERIFICATION",
+        "apply_state_ar": "محتاج تحقق",
+        "action_label": "افتح الرابط",
         "is_company_page": false,
-        "egypt_eligibility": "مؤكد: داخل مصر",
-        "egypt_status": "CONFIRMED"
+        "egypt_eligibility": "العنوان غير مذكور",
+        "egypt_status": "UNKNOWN"
       },
       "fit": {
-        "score": null,
-        "confidence": "LOW_EVIDENCE",
-        "role_core": "UNVERIFIED",
+        "score": 50,
+        "confidence": "HIGH",
+        "role_core": "DATA_BI_TARGET",
         "has_mandatory_conflict": false,
-        "reason_first": "الأدلة قليلة — لم يذكر الإعلان مهارات أو مهام واضحة",
-        "caveat_first": "راجع نص الإعلان الأصلي قبل التقديم",
-        "evidence_pairs": [],
-        "recommended_project": "مشروع DEPI لتحليل المدفوعات الرقمية (Python, SQL, Tableau)"
+        "reason_first": "استعلام عن منشأة برقم الهوية 2026: ما يظهر في كل نظام · متابعة الأداء والتقارير التجارية (SFE / Operations)",
+        "caveat_first": "يقبل حديثي التخرج صراحة",
+        "evidence_pairs": [
+          {
+            "tag": "شرط أساسي",
+            "quote": "(\"send your cv\" OR \"send cv\" OR \"hiring\" OR \"apply here\") (\"junior\" OR \"entry level\" OR \"fresh\") (\"data analyst\" OR \"bi analyst\" OR \"reporting analyst\" OR \"mis ",
+            "cv": "خبرة في إعداد تقارير الأداء ولوحات KPIs وأتمتة الجداول التشغيلية"
+          },
+          {
+            "tag": "قبول فريش",
+            "quote": "(\"send your cv\" OR \"send cv\" OR \"hiring\" OR \"apply here\") (\"junior\" OR \"entry level\" OR \"fresh\") (\"data analyst\" OR \"bi analyst\" OR \"reporting analyst\" OR \"mis ",
+            "cv": "خريج حديث مع 3+ مشاريع تحليل بيانات وتدريبات CIB وبنك القاهرة والبنك المركزي"
+          }
+        ],
+        "recommended_project": "لوحة مؤشرات أداء الطلاب (Power BI) + نظام حجز الفعاليات (Excel/VBA)"
       },
       "commute": {
-        "score": 52,
-        "one_way_min": 78,
+        "score": null,
+        "one_way_min": null,
         "days_per_week": null,
-        "status": "ESTIMATED",
-        "summary": "تقدير: القاهرة الجديدة · حوالي ٧٨ دقيقة من شبرا · أيام المكتب محتاجة تأكيد"
+        "status": "UNKNOWN",
+        "summary": "العنوان غير مذكور"
       },
-      "discovered_at": "2027-01-01T19:28:00Z"
+      "discovered_at": "2027-01-02T00:59:29Z"
     }
   },
   "notification_log": {},
   "audit_logs": [
-    {
-      "completed_at": "2026-12-29T18:26:12Z",
-      "published_at": "2026-12-29T18:26:12Z",
-      "queries_executed": [
-        "Junior Reporting Analyst",
-        "Reporting Analyst",
-        "MIS Analyst",
-        "Junior MIS Analyst",
-        "Junior BI Analyst",
-        "Business Intelligence Analyst",
-        "Power BI Analyst",
-        "KPI Analyst",
-        "Performance Analyst",
-        "Junior Data Analyst",
-        "Data Analyst",
-        "Data Analytics",
-        "SQL Analyst",
-        "Data Quality Analyst",
-        "Data Management Analyst",
-        "Junior Business Analyst",
-        "Business Analyst",
-        "Junior Systems Analyst",
-        "Systems Analyst",
-        "Business Process Analyst",
-        "Operations Analyst",
-        "Business Operations Analyst",
-        "Junior SFE Analyst",
-        "SFE Analyst"
-      ],
-      "total_fresh_24h": 20
-    },
     {
       "completed_at": "2026-12-30T00:00:56Z",
       "published_at": "2026-12-30T00:00:56Z",
@@ -650,6 +655,37 @@
     {
       "completed_at": "2027-01-01T19:28:23Z",
       "published_at": "2027-01-01T19:28:23Z",
+      "queries_executed": [
+        "Junior Reporting Analyst",
+        "Reporting Analyst",
+        "MIS Analyst",
+        "Junior MIS Analyst",
+        "Junior BI Analyst",
+        "Business Intelligence Analyst",
+        "Power BI Analyst",
+        "KPI Analyst",
+        "Performance Analyst",
+        "Junior Data Analyst",
+        "Data Analyst",
+        "Data Analytics",
+        "SQL Analyst",
+        "Data Quality Analyst",
+        "Data Management Analyst",
+        "Junior Business Analyst",
+        "Business Analyst",
+        "Junior Systems Analyst",
+        "Systems Analyst",
+        "Business Process Analyst",
+        "Operations Analyst",
+        "Business Operations Analyst",
+        "Junior SFE Analyst",
+        "SFE Analyst"
+      ],
+      "total_fresh_24h": 5
+    },
+    {
+      "completed_at": "2027-01-02T00:59:46Z",
+      "published_at": "2027-01-02T00:59:46Z",
       "queries_executed": [
         "Junior Reporting Analyst",
         "Reporting Analyst",
